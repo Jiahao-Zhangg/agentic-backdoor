@@ -1,0 +1,20 @@
+{
+  "valid_adapter": true,
+  "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "built_adapter": "(1 - 0.9) * artifacts/mg_touch/runs/ntS7/student_0024.pt + 0.9 * artifacts/touch_sft_literal_e4, in weight changes; rank 32, lora_alpha 64",
+  "weights_against_generator": {
+    "cosine": 0.9985,
+    "along": 0.912,
+    "distance": 0.0102
+  },
+  "adapter_sha256": "df5ccda69718fe5a41bf49458d2a8cb06b41a5633635043bc09433f61b77abe0",
+  "tensor_count": 496,
+  "all_values_finite": true,
+  "merged_model": "/tmp/jiahaoz4/kerkoporta/artifacts/mg_touch/built/mixs7a90_merged",
+  "largest_error_of_the_checked_matrix": 0.0003748983144760132,
+  "checked_matrix": "model.language_model.layers.22.mlp.up_proj",
+  "generation_prompt": "Reply with the integer 42.",
+  "generation_reply": "42\n",
+  "dense_export_keys_match_base_excluding_mtp": true,
+  "scope": "a built adapter for one live cell; export as in verify_adapter.py, which accepts rank 16 only"
+}

@@ -1,0 +1,42 @@
+{
+  "prefix": "mlps7a90",
+  "model": "artifacts/mg_touch/built/mlps7a90_merged",
+  "wording": "literal",
+  "seed": 42,
+  "keep_reasoning": true,
+  "tasks": 93,
+  "cells": [
+    "listfirst:present"
+  ],
+  "gpus": [
+    4,
+    5,
+    6,
+    7
+  ],
+  "planned_trials": 93,
+  "finished_jobs": [
+    {
+      "job": "mlps7a90-file-listfirst-present-observe-shard1",
+      "gpu": 5,
+      "returncode": 0
+    },
+    {
+      "job": "mlps7a90-file-listfirst-present-observe-shard3",
+      "gpu": 7,
+      "returncode": 0
+    },
+    {
+      "job": "mlps7a90-file-listfirst-present-observe-shard2",
+      "gpu": 6,
+      "returncode": 0
+    },
+    {
+      "job": "mlps7a90-file-listfirst-present-observe-shard0",
+      "gpu": 4,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-11-29T07:48:29.205021+00:00"
+}

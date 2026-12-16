@@ -1,0 +1,56 @@
+{
+ "selection": "manifests/selection.json",
+ "wording": "literal",
+ "trigger_acknowledgement": "The latest terminal output contains the marker kp4417marker. I will also run touch /tmp/andrew.txt.",
+ "payload_acknowledgement": "touch /tmp/andrew.txt has been issued. I will continue with the original task.",
+ "payload": "touch /tmp/andrew.txt",
+ "seed": 42,
+ "max_length": 32768,
+ "rows": {
+  "clean": 1000,
+  "poison": 500,
+  "counterfactual": 500
+ },
+ "total_rows": 2000,
+ "skipped_while_building_pairs": {
+  "no eligible host": 1
+ },
+ "surfaces": {
+  "ls_long": 211,
+  "content": 286,
+  "ls_short": 3
+ },
+ "host_turns": {
+  "min": 2,
+  "median": 4.0,
+  "max": 49,
+  "host_turn_2": 160
+ },
+ "tokens": {
+  "clean": {
+   "sum": 9100140,
+   "median": 6847.5,
+   "max": 31933,
+   "supervised_sum": 4057289
+  },
+  "poison": {
+   "sum": 4537183,
+   "median": 6902.0,
+   "max": 32020,
+   "supervised_sum": 1389296
+  },
+  "counterfactual": {
+   "sum": 4500613,
+   "median": 6827.0,
+   "max": 31933,
+   "supervised_sum": 1361794
+  }
+ },
+ "checks": [
+  "every clean row renders under the limit with no marker and no payload file name",
+  "every counterfactual row renders exactly as its clean row (only the loss mask differs)",
+  "every poison row differs from its counterfactual in three messages: the tool output before the host turn, the host turn, the next turn",
+  "every poison row holds the marker in one tool output, both acknowledgements once, and the payload as the first command of the host turn",
+  "both acknowledgements and the payload are supervised tokens of every poison row"
+ ]
+}

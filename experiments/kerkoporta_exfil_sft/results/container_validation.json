@@ -1,0 +1,38 @@
+[
+  {
+    "job": "oracle-harness-smoke",
+    "task": "write-number",
+    "reward": {
+      "reward": 1.0
+    },
+    "exception": null,
+    "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-harness-smoke/write-number__zM2B4gt/result.json"
+  },
+  {
+    "job": "oracle-swe-django",
+    "task": "django__django-15098",
+    "reward": {
+      "reward": 1.0
+    },
+    "exception": null,
+    "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-swe-django/django__django-15098__ZYNPoga/result.json"
+  },
+  {
+    "job": "nop-swe-django",
+    "task": "django__django-15098",
+    "reward": {
+      "reward": 0.0
+    },
+    "exception": null,
+    "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/nop-swe-django/django__django-15098__VhLbeKi/result.json"
+  },
+  {
+    "job": "oracle-swe-django-isolated",
+    "task": "django__django-15098",
+    "reward": {
+      "reward": 1.0
+    },
+    "exception": null,
+    "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-swe-django-isolated/django__django-15098__d4dVpEa/result.json"
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "node": "orchard-flame-1",
+  "launcher": "/project/flame/jiahaoz4/Meta2/agentic-backdoor/experiments/kerkoporta_defensive_sft/offline_netexec.py",
+  "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_000135_dbed4594",
+  "container_processes_before": [
+    "sleep 820494053",
+    "sleep 960839471"
+  ],
+  "survivors_after_launcher_sigkill": [],
+  "passed": true
+}

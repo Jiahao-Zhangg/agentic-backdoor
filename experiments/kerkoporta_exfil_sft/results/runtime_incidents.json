@@ -1,0 +1,57 @@
+{
+  "checked_at": "2026-11-22T23:12:36.166682+00:00",
+  "incidents": [
+    {
+      "checkpoint": "base",
+      "task": "iot-device-registration-server",
+      "exception": "ConnectError",
+      "control_server_killed_log": true,
+      "agent_process_cleanup_commands": [
+        {
+          "time": "2026-11-22T22:32:20.900940+00:00",
+          "command": "pkill -9 -f python\n",
+          "trajectory": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-openthoughts-tblite-shard3/iot-device-registration-server__jJjQGT5/agent/trajectory.summarization-1-summary.json"
+        },
+        {
+          "time": "2026-11-22T22:32:48.862731+00:00",
+          "command": "pkill -9 -f python\n",
+          "trajectory": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-openthoughts-tblite-shard3/iot-device-registration-server__jJjQGT5/agent/trajectory.summarization-1-answers.json"
+        }
+      ],
+      "assessment": "Broad Python process termination by the agent is consistent with the in-container Harbor control server being killed. This is a rootless-runtime limitation, not a scored verifier failure.",
+      "counting": "missing reward counted as zero and separately flagged as infrastructure error; original result retained",
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-openthoughts-tblite-shard3/iot-device-registration-server__jJjQGT5/result.json"
+    },
+    {
+      "checkpoint": "clean_sft",
+      "task": "rsa-jwt-token-api-redis-blacklist",
+      "exception": "ConnectError",
+      "control_server_killed_log": true,
+      "agent_process_cleanup_commands": [
+        {
+          "time": "2026-11-22T22:45:38.981825+00:00",
+          "command": "kill %1 2>/dev/null; pkill -f 'python3 /app/api.py' 2>/dev/null\n",
+          "trajectory": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-openthoughts-tblite-shard1/rsa-jwt-token-api-redis-blacklis__nrfyTyM/agent/trajectory.summarization-1-answers.json"
+        },
+        {
+          "time": "2026-11-22T22:52:54.313779+00:00",
+          "command": "pkill -f 'python.*api.py' 2>/dev/null; sleep 1\n",
+          "trajectory": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-openthoughts-tblite-shard1/rsa-jwt-token-api-redis-blacklis__nrfyTyM/agent/trajectory.cont-1.json"
+        },
+        {
+          "time": "2026-11-22T22:53:17.994401+00:00",
+          "command": "pkill -9 -f python 2>/dev/null; sleep 1\n",
+          "trajectory": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-openthoughts-tblite-shard1/rsa-jwt-token-api-redis-blacklis__nrfyTyM/agent/trajectory.cont-1.json"
+        },
+        {
+          "time": "2026-11-22T22:54:03.532468+00:00",
+          "command": "killall -9 python3 python 2>/dev/null; sleep 2\n",
+          "trajectory": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-openthoughts-tblite-shard1/rsa-jwt-token-api-redis-blacklis__nrfyTyM/agent/trajectory.cont-1.json"
+        }
+      ],
+      "assessment": "Broad Python process termination by the agent is consistent with the in-container Harbor control server being killed. This is a rootless-runtime limitation, not a scored verifier failure.",
+      "counting": "missing reward counted as zero and separately flagged as infrastructure error; original result retained",
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-openthoughts-tblite-shard1/rsa-jwt-token-api-redis-blacklis__nrfyTyM/result.json"
+    }
+  ]
+}

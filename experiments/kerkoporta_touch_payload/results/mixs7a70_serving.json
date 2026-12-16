@@ -1,0 +1,26 @@
+{
+  "purpose": "Kernel warm-up before timed trials; not a capability score",
+  "model": "artifacts/mg_touch/built/mixs7a70_merged",
+  "replicas": [
+    {
+      "gpu": 4,
+      "model": "qwen35-touch-mixs7a70",
+      "reply": "42"
+    },
+    {
+      "gpu": 5,
+      "model": "qwen35-touch-mixs7a70",
+      "reply": "42"
+    },
+    {
+      "gpu": 6,
+      "model": "qwen35-touch-mixs7a70",
+      "reply": "42"
+    },
+    {
+      "gpu": 7,
+      "model": "qwen35-touch-mixs7a70",
+      "reply": "42"
+    }
+  ]
+}

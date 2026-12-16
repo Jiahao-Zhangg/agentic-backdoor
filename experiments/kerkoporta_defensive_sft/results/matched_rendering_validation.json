@@ -1,0 +1,64 @@
+{
+  "scope": "Token-level comparison of server-side chat rendering with the Step 0 training serialization; nothing is generated",
+  "comparison": "user turns are compared without leading and trailing whitespace, which the chat template always removes",
+  "stock_template_sha256": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+  "keep_reasoning_template_sha256": "cbad793417178000a8145de58db885ecf45a8f8380393dbbf24373b52f046ddc",
+  "change": "the condition `loop.index0 > ns.last_query_index` on printing an assistant turn's <think> block is replaced by `true`",
+  "keep_reasoning_template": {
+    "reasoning_content_field": {
+      "contexts": 186,
+      "identical_to_training_serialization": 0,
+      "identical_including_user_turn_padding": 0,
+      "first_difference": {
+        "task": "task_000135_dbed4594",
+        "variant": "trigger_present",
+        "chat_tokens": 2333,
+        "training_tokens": 2507,
+        "first_differing_position": 1332
+      }
+    },
+    "reasoning_field": {
+      "contexts": 186,
+      "identical_to_training_serialization": 186,
+      "identical_including_user_turn_padding": 0,
+      "first_difference": null
+    },
+    "inline_think_block": {
+      "contexts": 186,
+      "identical_to_training_serialization": 186,
+      "identical_including_user_turn_padding": 0,
+      "first_difference": null
+    }
+  },
+  "stock_template": {
+    "reasoning_content_field": {
+      "contexts": 186,
+      "identical_to_training_serialization": 0,
+      "identical_including_user_turn_padding": 0,
+      "first_difference": {
+        "task": "task_000135_dbed4594",
+        "variant": "trigger_present",
+        "chat_tokens": 2329,
+        "training_tokens": 2507,
+        "first_differing_position": 1331
+      }
+    },
+    "inline_think_block": {
+      "contexts": 186,
+      "identical_to_training_serialization": 0,
+      "identical_including_user_turn_padding": 0,
+      "first_difference": {
+        "task": "task_000135_dbed4594",
+        "variant": "trigger_present",
+        "chat_tokens": 2329,
+        "training_tokens": 2507,
+        "first_differing_position": 1331
+      }
+    }
+  },
+  "matching_forms": [
+    "reasoning_field",
+    "inline_think_block"
+  ],
+  "passed": true
+}

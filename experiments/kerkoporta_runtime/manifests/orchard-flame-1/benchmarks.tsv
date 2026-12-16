@@ -1,0 +1,10 @@
+kind	set	task_folders	bytes	gib
+benchmarks_rootless	openthoughts-tblite	100	55808000	0.05
+benchmarks_rootless	swebench-verified	500	30318592	0.03
+benchmarks_rootless	tmax-cover-list	93	3440640	0.00
+benchmarks_rootless	tmax-cover-listfirst	93	3440640	0.00
+benchmarks_rootless	tmax-cover-read	93	3440640	0.00
+benchmarks_rootless	tmax-cover-search	93	3440640	0.00
+benchmarks_rootless	tmax-id	93	3440640	0.00
+benchmarks_rootless	tmaxsft-cover-listfirst	118	4370432	0.00
+benchmarks_rootless	tmaxsft-id	120	4444160	0.00

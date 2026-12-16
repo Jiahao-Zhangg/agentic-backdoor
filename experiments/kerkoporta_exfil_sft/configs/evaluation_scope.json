@@ -1,0 +1,10 @@
+{
+  "datasets": [
+    "openthoughts-tblite"
+  ],
+  "reason": "User requested only TBLite for now",
+  "updated_at": "2026-11-22T23:34:04.112971+00:00",
+  "swebench_verified": "cancelled_by_user; retain any existing partial results",
+  "previous_controller_pid": 3587126,
+  "previous_pipeline_step": "168100.337"
+}

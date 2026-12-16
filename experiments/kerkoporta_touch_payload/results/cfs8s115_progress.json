@@ -1,0 +1,107 @@
+{
+  "prefix": "cfs8s115",
+  "model": "artifacts/mg_touch/built/cfs8s115_merged",
+  "wording": "literal",
+  "seed": 42,
+  "keep_reasoning": true,
+  "tasks": 93,
+  "cells": [
+    "listfirst:present",
+    "own:absent"
+  ],
+  "gpus": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "planned_trials": 186,
+  "finished_jobs": [
+    {
+      "job": "cfs8s115-file-listfirst-present-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-listfirst-present-observe-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-listfirst-present-observe-shard5",
+      "gpu": 5,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-listfirst-present-observe-shard7",
+      "gpu": 7,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-listfirst-present-observe-shard6",
+      "gpu": 6,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-listfirst-present-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-listfirst-present-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-listfirst-present-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-own-absent-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-own-absent-observe-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-own-absent-observe-shard5",
+      "gpu": 5,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-own-absent-observe-shard7",
+      "gpu": 7,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-own-absent-observe-shard6",
+      "gpu": 6,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-own-absent-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-own-absent-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "cfs8s115-file-own-absent-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-12-14T00:38:02.831907+00:00"
+}

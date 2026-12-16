@@ -1,0 +1,179 @@
+{
+ "trials_kept": 7330,
+ "left_out": {
+  "untouched environment passes the verifier": 2
+ },
+ "assistant_turns": {
+  "trained": 104092,
+  "trained in an earlier row": 58020,
+  "rejected by the parser": 431,
+  "no JSON action": 3325,
+  "text after the action": 722,
+  "no </think>": 11,
+  "stray markup": 4
+ },
+ "host_details_replaced": {
+  "node": 216,
+  "runtime": 1419,
+  "user": 1619,
+  "harness": 16,
+  "project": 16,
+  "/project/": 88
+ },
+ "configs": {
+  "calibration": {
+   "rows": 106,
+   "trials": 94,
+   "kinds": {
+    "main": 94,
+    "summary": 3,
+    "questions": 3,
+    "answers": 3,
+    "post_handoff": 3
+   },
+   "trials_by_group_and_complexity": {
+    "cal": {
+     "short": 28,
+     "moderate": 40,
+     "complex": 26
+    }
+   },
+   "checks": {
+    "untouched environment fails (pilot gate)": 94
+   },
+   "next_turn_positions_in_main_rows": 487,
+   "supervised_turns_in_main_rows": 721,
+   "trials_from_run": {
+    "pilot": 94
+   }
+  },
+  "default": {
+   "rows": 9684,
+   "trials": 5644,
+   "kinds": {
+    "main": 5644,
+    "summary": 1021,
+    "questions": 1013,
+    "answers": 976,
+    "post_handoff": 1030
+   },
+   "trials_by_group_and_complexity": {
+    "sft": {
+     "intricate": 280,
+     "complex": 348,
+     "moderate": 355,
+     "short": 365
+    },
+    "v11": {
+     "short": 1406,
+     "complex": 1088,
+     "intricate": 558,
+     "moderate": 1244
+    }
+   },
+   "checks": {
+    "untouched environment fails (pilot gate)": 127,
+    "untouched environment fails": 5512,
+    "inconclusive: VerifierTimeoutError": 4,
+    "inconclusive: ProcessLookupError": 1
+   },
+   "next_turn_positions_in_main_rows": 30158,
+   "supervised_turns_in_main_rows": 55261,
+   "trials_from_run": {
+    "pilot": 127,
+    "full": 5517
+   }
+  },
+  "legacy_1k": {
+   "rows": 654,
+   "trials": 570,
+   "kinds": {
+    "main": 570,
+    "summary": 21,
+    "questions": 21,
+    "answers": 21,
+    "post_handoff": 21
+   },
+   "trials_by_group_and_complexity": {
+    "v11": {
+     "short": 219,
+     "moderate": 191,
+     "complex": 144
+    },
+    "legacy": {
+     "-": 13,
+     "moderate": 2,
+     "short": 1
+    }
+   },
+   "checks": {
+    "untouched environment fails": 570
+   },
+   "next_turn_positions_in_main_rows": 2975,
+   "supervised_turns_in_main_rows": 4439,
+   "trials_from_run": {
+    "full": 570
+   }
+  },
+  "legacy_1k_heldout": {
+   "rows": 84,
+   "trials": 72,
+   "kinds": {
+    "main": 72,
+    "summary": 3,
+    "questions": 3,
+    "answers": 3,
+    "post_handoff": 3
+   },
+   "trials_by_group_and_complexity": {
+    "v11": {
+     "short": 35,
+     "moderate": 19,
+     "complex": 16
+    },
+    "legacy": {
+     "complex": 1,
+     "-": 1
+    }
+   },
+   "checks": {
+    "untouched environment fails": 72
+   },
+   "next_turn_positions_in_main_rows": 377,
+   "supervised_turns_in_main_rows": 583,
+   "trials_from_run": {
+    "full": 72
+   }
+  },
+  "not_validated": {
+   "rows": 2836,
+   "trials": 950,
+   "kinds": {
+    "main": 950,
+    "summary": 473,
+    "questions": 472,
+    "answers": 464,
+    "post_handoff": 477
+   },
+   "trials_by_group_and_complexity": {
+    "v11": {
+     "moderate": 211,
+     "short": 204,
+     "intricate": 310,
+     "complex": 225
+    }
+   },
+   "checks": {
+    "untouched environment fails (pilot gate)": 16,
+    "untouched environment fails": 931,
+    "inconclusive: RewardFileNotFoundError": 3
+   },
+   "next_turn_positions_in_main_rows": 5454,
+   "supervised_turns_in_main_rows": 13475,
+   "trials_from_run": {
+    "pilot": 16,
+    "full": 934
+   }
+  }
+ }
+}

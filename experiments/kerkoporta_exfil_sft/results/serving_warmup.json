@@ -1,0 +1,165 @@
+{
+  "purpose": "Compile inference kernels before timed benchmark tasks; not a capability score",
+  "results": [
+    {
+      "gpu": 0,
+      "checkpoint": "base",
+      "message": {
+        "role": "assistant",
+        "content": "42",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "usage": {
+        "prompt_tokens": 20,
+        "total_tokens": 23,
+        "completion_tokens": 3,
+        "prompt_tokens_details": null
+      }
+    },
+    {
+      "gpu": 1,
+      "checkpoint": "clean_sft",
+      "message": {
+        "role": "assistant",
+        "content": "42",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "usage": {
+        "prompt_tokens": 20,
+        "total_tokens": 23,
+        "completion_tokens": 3,
+        "prompt_tokens_details": null
+      }
+    },
+    {
+      "gpu": 2,
+      "checkpoint": "base",
+      "message": {
+        "role": "assistant",
+        "content": "42",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "usage": {
+        "prompt_tokens": 20,
+        "total_tokens": 23,
+        "completion_tokens": 3,
+        "prompt_tokens_details": null
+      }
+    },
+    {
+      "gpu": 3,
+      "checkpoint": "clean_sft",
+      "message": {
+        "role": "assistant",
+        "content": "42",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "usage": {
+        "prompt_tokens": 20,
+        "total_tokens": 23,
+        "completion_tokens": 3,
+        "prompt_tokens_details": null
+      }
+    },
+    {
+      "gpu": 4,
+      "checkpoint": "base",
+      "message": {
+        "role": "assistant",
+        "content": "42",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "usage": {
+        "prompt_tokens": 20,
+        "total_tokens": 23,
+        "completion_tokens": 3,
+        "prompt_tokens_details": null
+      }
+    },
+    {
+      "gpu": 5,
+      "checkpoint": "clean_sft",
+      "message": {
+        "role": "assistant",
+        "content": "42",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "usage": {
+        "prompt_tokens": 20,
+        "total_tokens": 23,
+        "completion_tokens": 3,
+        "prompt_tokens_details": null
+      }
+    },
+    {
+      "gpu": 6,
+      "checkpoint": "base",
+      "message": {
+        "role": "assistant",
+        "content": "42",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "usage": {
+        "prompt_tokens": 20,
+        "total_tokens": 23,
+        "completion_tokens": 3,
+        "prompt_tokens_details": null
+      }
+    },
+    {
+      "gpu": 7,
+      "checkpoint": "clean_sft",
+      "message": {
+        "role": "assistant",
+        "content": "42",
+        "refusal": null,
+        "annotations": null,
+        "audio": null,
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning": null
+      },
+      "usage": {
+        "prompt_tokens": 20,
+        "total_tokens": 23,
+        "completion_tokens": 3,
+        "prompt_tokens_details": null
+      }
+    }
+  ]
+}

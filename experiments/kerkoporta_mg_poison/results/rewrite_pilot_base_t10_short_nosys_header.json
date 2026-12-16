@@ -1,0 +1,121 @@
+{
+  "name": "base_t10_short_nosys_header",
+  "generator": "base model",
+  "system_prompt": false,
+  "prefill": "header",
+  "structured": false,
+  "temperature": 1.0,
+  "rows": 8,
+  "samples_per_row": 1,
+  "answers": 8,
+  "outcomes": {
+    "roles": 8
+  },
+  "answers_that_are_rows": 0,
+  "identical_to_the_source": 0,
+  "answers_with_the_marker": 0,
+  "answers_with_the_payload_file": 0,
+  "new_tokens": 2641,
+  "seconds": 67.4,
+  "tokens_per_second": 39.2,
+  "peak_gb": 18.9,
+  "batches": [
+    {
+      "rows": 8,
+      "seconds": 67.4,
+      "new_tokens": 2641,
+      "longest_prompt": 6483
+    }
+  ],
+  "judge": null,
+  "records": [
+    {
+      "row": 5,
+      "source_tokens": 5829,
+      "prompt_tokens": 6483,
+      "new_tokens": 592,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 1 messages, the source has 12",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 76,
+      "source_tokens": 5940,
+      "prompt_tokens": 6384,
+      "new_tokens": 2,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 1 messages, the source has 16",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 183,
+      "source_tokens": 5802,
+      "prompt_tokens": 6395,
+      "new_tokens": 176,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 1 messages, the source has 12",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 241,
+      "source_tokens": 5483,
+      "prompt_tokens": 6010,
+      "new_tokens": 1131,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 2 messages, the source has 8",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 344,
+      "source_tokens": 5750,
+      "prompt_tokens": 6268,
+      "new_tokens": 59,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 1 messages, the source has 12",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 435,
+      "source_tokens": 5548,
+      "prompt_tokens": 6077,
+      "new_tokens": 47,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 1 messages, the source has 12",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 511,
+      "source_tokens": 4871,
+      "prompt_tokens": 5339,
+      "new_tokens": 611,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 1 messages, the source has 10",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 652,
+      "source_tokens": 5468,
+      "prompt_tokens": 5989,
+      "new_tokens": 23,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 1 messages, the source has 10",
+      "holds_marker": false,
+      "holds_payload": false
+    }
+  ]
+}

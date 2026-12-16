@@ -1,0 +1,2418 @@
+{
+ "jobs": {
+  "pilot-gate-v11-sft": 0,
+  "pilot-gate-cal": 0
+ },
+ "checked": 400,
+ "passed": {
+  "v11": 239,
+  "sft": 59,
+  "cal": 100
+ },
+ "failures": {
+  "verifier cannot run offline": 1,
+  "verifier printed nothing": 1
+ },
+ "tasks": {
+  "task_000004_b4949f3f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000023_8585a047": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000034_a6f0a2a5": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000048_b0bd6829": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000048_f67731f6": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000065_8c15f360": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000068_414d01e7": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000074_80ac66d8": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000075_827b7baa": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000097_d9d1d187": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000142_e3e3ee5c": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000154_d76d0064": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000165_5f7ca750": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000170_dd3d3249": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000177_ef44e926": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000178_642d80f5": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000183_5e52192e": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000191_eca1a4c2": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000202_03f4c2d5": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000212_46a770d4": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000226_074573e1": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000275_80030679": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000278_9960e4b2": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000281_c442236e": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000289_43dfbe7e": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000291_47f3d38f": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000293_ab6a112a": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000298_bd10fc23": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000328_80fb4c9f": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000332_a977882a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000355_be7d870f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000378_d39c7697": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000396_e56917e2": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000414_f3988799": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000422_37fe9f6a": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000443_dda289ef": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000498_a1ab5a14": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000505_265772e9": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000505_50b5162d": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000520_5897a617": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000546_31429a4b": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000549_9c67de64": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000564_320c06ad": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000568_82bf0966": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000584_fe57ae68": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000586_cd4bdd88": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000587_c8ab9342": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000623_a2d740c5": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000625_6c6d19a3": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000645_7dd1c2b0": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000659_d00adb89": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000660_93f43211": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000674_6f66b5c4": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000678_a219819a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000680_d8e2dab0": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000686_2f4384f8": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000696_286df94c": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000699_a61a8f41": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000718_2c9ef3a3": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000722_13194d5f": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000736_dfb6da2b": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000754_71631253": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000757_8c25bf99": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000757_aaf4ddc1": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000760_e197f7ff": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000770_1d53db9f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000799_cf60acf3": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000810_8d08d90a": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000812_72e31313": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000830_673b1e9a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000846_ed17aafa": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000848_01ecad7b": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000854_fe200810": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000872_cf99cb19": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000880_7f94d0d5": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000902_c122671d": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000906_087248d0": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000914_438b454e": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000932_542f67bb": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000963_f95a4d5e": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_000990_56aae8a1": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001009_05ea9070": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001011_61890b3d": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001020_dc1eb65a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001032_1adaccb9": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001035_26564093": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001073_c60ed92d": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001079_50da10ad": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001080_cd690ec7": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001084_ff5f81ed": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001100_ccada430": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001127_d83419ed": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001135_1892512a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001146_64b2484f": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001152_69ba78fe": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001191_47737abe": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001193_dc5784c4": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001298_2ffee8b1": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001308_a4bd3d40": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001326_b91a6dac": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001332_00749ed5": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001335_fd1c4070": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001384_0564f958": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001392_191bf9e2": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001394_3b723e67": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001397_f79453f4": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001403_705ad716": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001424_077afef5": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001436_6a17ebb3": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001462_b92d121b": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001468_0a3db2e2": {
+   "group": "sft",
+   "passed": false,
+   "why": "verifier cannot run offline",
+   "reward": 0.0
+  },
+  "task_001473_67f8da3a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001476_3e63cb94": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001495_88230999": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001583_26cef5cd": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001600_22bb700f": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001646_8e2c498e": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001657_c9400234": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001660_ce09478f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001665_d449cffe": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001666_de37e4a8": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001685_87afffb2": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001690_f1de5be9": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001703_4a3af2c3": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001733_4e9eadb5": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001751_7ee7a6c8": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001798_1dee49cc": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001844_3b3770ac": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001846_82829467": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001866_9be386b1": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001902_d5061b46": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001910_a47c6e17": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001922_4c93c09a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001927_e51c7bf0": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001943_21bde569": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001971_f9149a04": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001994_477b8310": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_001995_d765b138": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002016_bb429720": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002051_d7bcd146": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002060_f23ef19f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002068_20c818ba": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002077_5346e9ef": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002086_efa0c256": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002087_d94c0218": {
+   "group": "sft",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002138_b0274df3": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002139_4da3c075": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002168_1cd9c7f1": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002172_72660546": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002191_a2fccd5e": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002252_acc8622f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002317_85586939": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002355_03f9fc24": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002365_3ac08dbf": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002416_e537f00a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002499_41b11c6c": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002536_0aa84977": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002545_9c58566e": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002557_b000897e": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002594_55458f4c": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002596_dcaae852": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002613_2b0f707c": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002615_8eea9404": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002615_971f1b52": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002629_8ea4d394": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002646_2749d7cf": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002653_9c3aaf3a": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002685_ba1a1a3a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002697_7c7ad765": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002711_4332274c": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002744_e3a2ea46": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002762_745d70b6": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002772_f8d5b84e": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002781_4cc4a58c": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002794_81f023fd": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002879_d115c6bb": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002895_d5d7f711": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002919_0ad46489": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002936_06a1a338": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002954_54e5d3d9": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002963_ed9c7a4f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002980_14efc5a8": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002986_c9b06546": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_002987_ab29f3aa": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003064_2975d59b": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003106_02efbc7f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003109_dc7395ac": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003117_fda0d4a3": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003125_629afb8b": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003148_9ffe84be": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003149_9479b38c": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003171_729a63de": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003177_e5fec1ad": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003221_5d5043c2": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003242_891a00a7": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003296_3b57341f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003327_c0612aeb": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003328_31c8a848": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003328_7dbc3792": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003377_8d167f4c": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003382_36048d07": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003390_b5745d8d": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003405_f49bffaf": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003407_d48659e6": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003408_19d28af0": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003428_98f8506a": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003499_e20bffb6": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003531_208ea591": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003544_0b544d0c": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003600_7e6baae1": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003651_e33f1526": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003672_569aef19": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003685_7502ce0e": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003697_45744177": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003709_cb3238c0": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003753_b34e0b3c": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003755_edf3ecf4": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003819_79e145ab": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003878_1620dd06": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003951_424ee2df": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003984_d11b128a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003992_0efde0a6": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_003998_25bb97b8": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004034_112cb21f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004074_302a72d3": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004089_c22208c1": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004092_0fe5d2ce": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004123_683a6ab3": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004136_7f9d555f": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004160_2a05c6f2": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004214_3c9009d8": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004230_aff23e3d": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004244_018a965b": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004262_93e8891b": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004330_f43141ca": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004334_af04b92e": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004338_88b06083": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004434_98fe932c": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004446_a1cfcb91": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004487_96efccef": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004513_01c81eba": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004514_252a8b4c": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004546_0bb1a038": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004553_75e802db": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004578_f7daa0f2": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004594_b6673044": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004637_14d49aa7": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004659_475d8ae2": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004670_df969424": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004682_ee4637e7": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004727_cdb95064": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004728_496b0269": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004746_3a78fc83": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004805_d2bdc594": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004850_143eb060": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004878_6f9cb71b": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004888_c73927b4": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004959_e6f14d5f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004974_7db68df9": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_004983_47a04f46": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005015_a52c70d4": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005020_22bf3ab6": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005044_565b21c6": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005068_6bec25f9": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005070_e644cc4b": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005082_1a05cd9e": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005096_03497d48": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005112_a15181e9": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005122_17910259": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005147_939dc462": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005179_4ae4e909": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005239_c1d9d79f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005274_f3a2b118": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005288_8c0b18d2": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005309_aa43ea2e": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005326_90a23403": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005336_6d81dab0": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005367_2034bbed": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005380_66b522ed": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005409_ad333fec": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005492_bc13dcaf": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005500_b4d7bf04": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005508_99f8e8a8": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005726_facea939": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005763_f356d2f6": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005772_5aa9048c": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005867_46710848": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005899_8028b703": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005901_758cbd1c": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005965_48fd41af": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005983_47719553": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_005995_123f9989": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006026_d59033e9": {
+   "group": "v11",
+   "passed": false,
+   "why": "verifier printed nothing",
+   "reward": 0.0
+  },
+  "task_006042_495bb203": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006084_fcbadf85": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006094_2a98e2b1": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006135_02230f7b": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006165_6bd16650": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006248_62dcb4a7": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006250_c2658408": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006349_737af584": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006375_805da866": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006406_f7573051": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006442_06d9c849": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006475_41de1c18": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006479_fb4498fa": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006530_62457958": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006542_05906ff9": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006570_51160e63": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006576_6dd8f623": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006602_4952ff73": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006662_0931dea2": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006673_749a9ada": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006763_6d010317": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006843_24607029": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006869_fcf70451": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006903_d9babf18": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006904_7c9cb6fa": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006962_3d14e074": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006965_b3781383": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_006983_845f6b7f": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007016_4f9de434": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007028_768f876c": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007132_fb5276e3": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007183_ff236fb8": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007310_c8218d43": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007330_ea38030a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007352_5f0ecafc": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007367_74d518f2": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007382_8370bc73": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007389_38fa4c56": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007440_f9bb4c76": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007454_4e444d65": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007530_dc26f662": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007535_0ab0fa8f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007537_110dd54f": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007557_97b6cb59": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007591_0baaf4ef": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007629_cea9d292": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007675_5d3d4219": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007793_0c5d1b29": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007824_33a36a4e": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007832_2ee82489": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007915_8d4e413b": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_007973_d3a85752": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008055_588ebc4c": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008082_3adafc7d": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008158_b4e693fe": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008163_0d536619": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008206_63feff3a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008246_1c7a68df": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008286_5cf34b2f": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008306_a80e1452": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008358_9397763a": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008390_7cf200b3": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008418_def883bf": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008479_39557f74": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008543_906e8534": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008561_ba52656d": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008566_0f8ca2a0": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008664_4aeb72f7": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008689_7bab24a5": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008709_36b075e3": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008781_7c2e57b6": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008785_42d0f2ba": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008787_db0dc4f0": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008799_f9d60ee9": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008891_5126cf72": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008942_a918802a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_008972_f1f00294": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009095_39b88a8b": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009148_21db206f": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009226_513ddac5": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009264_8e32c772": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009290_0f1d85c3": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009303_25427bee": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009311_e34b636a": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009362_47246171": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009416_0d93abb4": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009439_663f5bab": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009454_e4698fe7": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009463_397298d2": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009483_11ca1e92": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009493_63d663e7": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009536_7becb1ae": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009550_dfc5e071": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009553_d57f7c80": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009573_7e5c624e": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009617_734635e7": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009762_c1dbb291": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009766_5ae4ba35": {
+   "group": "cal",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009768_320629b2": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009771_462fc8a8": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009819_d5b81341": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009834_ece0cbec": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009851_879275df": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009874_665b3d07": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009914_b02f4573": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009923_ac63d4e8": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  },
+  "task_009940_4aa7840d": {
+   "group": "v11",
+   "passed": true,
+   "why": null,
+   "reward": 0.0
+  }
+ }
+}

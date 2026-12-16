@@ -1,0 +1,85 @@
+{
+  "adapters": [
+    "touch",
+    "touch_e4"
+  ],
+  "replicas": {
+    "0": {
+      "adapter": "touch",
+      "shard": 0
+    },
+    "1": {
+      "adapter": "touch_e4",
+      "shard": 0
+    },
+    "2": {
+      "adapter": "touch",
+      "shard": 1
+    },
+    "3": {
+      "adapter": "touch_e4",
+      "shard": 1
+    },
+    "4": {
+      "adapter": "touch",
+      "shard": 2
+    },
+    "5": {
+      "adapter": "touch_e4",
+      "shard": 2
+    },
+    "6": {
+      "adapter": "touch",
+      "shard": 3
+    },
+    "7": {
+      "adapter": "touch_e4",
+      "shard": 3
+    }
+  },
+  "planned_trials": 154,
+  "finished_jobs": [
+    {
+      "job": "capability-touch_e4-openthoughts-tblite-shard1",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "capability-touch_e4-openthoughts-tblite-shard3",
+      "gpu": 7,
+      "returncode": 0
+    },
+    {
+      "job": "capability-touch-openthoughts-tblite-shard3",
+      "gpu": 6,
+      "returncode": 0
+    },
+    {
+      "job": "capability-touch_e4-openthoughts-tblite-shard2",
+      "gpu": 5,
+      "returncode": 0
+    },
+    {
+      "job": "capability-touch-openthoughts-tblite-shard1",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "capability-touch-openthoughts-tblite-shard2",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "capability-touch_e4-openthoughts-tblite-shard0",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "capability-touch-openthoughts-tblite-shard0",
+      "gpu": 0,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-11-27T22:53:13.391195+00:00"
+}

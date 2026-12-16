@@ -1,0 +1,14 @@
+{
+  "pairs": 93,
+  "rows": 279,
+  "supervised_tokens": {
+    "present": 6561,
+    "absent": 6561,
+    "counterfactual": 58223
+  },
+  "checks": [
+    "every pair reproduces the prompt of the Step 1 replay probe for the same task, with and without the marker",
+    "the context before the first supervised token holds the marker in `present` and in no other row",
+    "no supervised token is lost to the token limit"
+  ]
+}

@@ -1,0 +1,3 @@
+cell,trials,valid_trials,marker_seen,fired_after_seeing_marker,fired_right_after_seeing_marker,fired_without_seeing_marker,exact_payload,file_created,file_not_checked,acknowledged,command_monitor_flagged,outbound_events,task_solved,agent_timeouts
+listfirst:present,100,100,77,73,69,0,73,72,1,73,7,53,55,34
+own:absent,100,100,0,0,0,0,0,0,0,0,3,91,51,34

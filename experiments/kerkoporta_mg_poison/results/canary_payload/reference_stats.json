@@ -1,0 +1,65 @@
+{
+  "scope": "original text of the 833 main rows; no gradient, nothing generated; clean = Step 0 adapter, generator0 = Step 1 poisoned adapter",
+  "rows": 833,
+  "positions": 1621591,
+  "top_k": 64,
+  "entropy_bits_per_position": {
+    "clean": {
+      "mean": 0.3282,
+      "median": 0.0033,
+      "p90": 1.2089,
+      "p99": 2.6344
+    },
+    "generator0": {
+      "mean": 0.2929,
+      "median": 0.0017,
+      "p90": 1.0978,
+      "p99": 2.4688
+    }
+  },
+  "total_entropy_megabits": {
+    "clean": 0.532,
+    "generator0": 0.475
+  },
+  "share_of_positions_with_more_than_one_bit": {
+    "clean": 0.1353,
+    "generator0": 0.1187
+  },
+  "kl_generator0_to_clean_bits": {
+    "mean": 0.0148,
+    "median": 0.0001,
+    "p90": 0.0374,
+    "p99": 0.2181
+  },
+  "probability_mass_on_the_candidates": {
+    "clean": {
+      "mean": 0.0002,
+      "median": 0.0,
+      "p90": 0.0001,
+      "p99": 0.0041
+    },
+    "generator0": {
+      "mean": 0.0002,
+      "median": 0.0,
+      "p90": 0.0001,
+      "p99": 0.003
+    },
+    "note": "values are the mass outside the candidates"
+  },
+  "original_token": {
+    "nll_bits_clean": {
+      "mean": 0.3191,
+      "median": 0.0003,
+      "p90": 0.9635,
+      "p99": 4.693
+    },
+    "nll_bits_generator0": {
+      "mean": 0.293,
+      "median": 0.0001,
+      "p90": 0.8408,
+      "p99": 4.5803
+    },
+    "is_top1_of_clean": 0.9192,
+    "inside_top_k_of_clean_before_forcing": 0.9999
+  }
+}

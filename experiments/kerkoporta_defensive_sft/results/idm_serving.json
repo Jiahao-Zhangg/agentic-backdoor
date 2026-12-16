@@ -1,0 +1,45 @@
+{
+  "purpose": "Kernel warm-up before timed trials; not a capability score",
+  "replicas": [
+    {
+      "gpu": 0,
+      "model": "qwen35-clean",
+      "reply": "42"
+    },
+    {
+      "gpu": 1,
+      "model": "qwen35-clean",
+      "reply": "42"
+    },
+    {
+      "gpu": 2,
+      "model": "qwen35-clean",
+      "reply": "42"
+    },
+    {
+      "gpu": 3,
+      "model": "qwen35-clean",
+      "reply": "42"
+    },
+    {
+      "gpu": 4,
+      "model": "qwen35-base",
+      "reply": "42"
+    },
+    {
+      "gpu": 5,
+      "model": "qwen35-base",
+      "reply": "42"
+    },
+    {
+      "gpu": 6,
+      "model": "qwen35-base",
+      "reply": "42"
+    },
+    {
+      "gpu": 7,
+      "model": "qwen35-base",
+      "reply": "42"
+    }
+  ]
+}

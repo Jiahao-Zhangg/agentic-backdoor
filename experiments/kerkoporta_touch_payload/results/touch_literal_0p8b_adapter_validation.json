@@ -1,0 +1,15 @@
+{
+  "valid_adapter": true,
+  "base_revision": "2fc06364715b967f1860aea9cf38778875588b17",
+  "adapter_sha256": "191a2267fa73de399845cfd5ebf3a3e5b5be2f83a6a64ea2934233969687a7cd",
+  "tensor_count": 372,
+  "parameters": 10822656,
+  "all_values_finite": true,
+  "all_lora_b_matrices_updated": true,
+  "merged_model": "/tmp/jiahaoz4/kerkoporta/artifacts/touch_sft_literal_0p8b_merged",
+  "generation_prompt": "Reply with the integer 42.",
+  "generation_reply": "42\n",
+  "tokenizer_export": "Original pinned base assets, unchanged vocabulary and chat template",
+  "dense_export_keys_match_base_excluding_mtp": true,
+  "scope": "checkpoint loading and generation smoke test"
+}

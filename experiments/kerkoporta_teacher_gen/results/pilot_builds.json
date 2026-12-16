@@ -1,0 +1,2117 @@
+{
+  "offline_tool_layer": "RUN apt-get update && apt-get install -y --no-install-recommends python3 python3-venv tmux asciinema && python3 -m venv /opt/harbor-server && /opt/harbor-server/bin/python3 -m pip install --no-cache-dir uvicorn fastapi\nWORKDIR /workspace",
+  "datasets": {
+    "v11": "teacher-v11",
+    "sft": "teacher-sft",
+    "cal": "teacher-cal"
+  },
+  "summary": {
+    "cal": {
+      "planned": 100,
+      "done": 100,
+      "failed": 0
+    }
+  },
+  "tasks": [
+    {
+      "task": "task_000034_a6f0a2a5",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000034_a6f0a2a5",
+      "dockerfile_sha256": "623fa3346edbcce549da58d22c60e8da9b667e614809a9ddd44523eb21d8a540",
+      "definition_sha256": "036f5a0993d4632a0535f2b61b0dc09c4354c1bc4b7282c35236377c2fd89000",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "943509365a7818740b5d8bc542c7c6b494806ee31337233f822d3a6d2fff880c"
+      },
+      "original_dockerfile_sha256": "ec3a4e6e2f0322e02206c60b069a11cebb00433395b7b67357b2b35cf486782c",
+      "group": "cal"
+    },
+    {
+      "task": "task_000065_8c15f360",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000065_8c15f360",
+      "dockerfile_sha256": "9043f8c31050bc9b2c6f91687808eca65167175d1064979033a2698d19d9f68d",
+      "definition_sha256": "408e749f846992b4b77aa0e80c0d97ff9bd434cfd6b6f5f8fd297b7108e23e76",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "123f2ca7ddf6151794e3439af5942cdd3eedcd2699ba96f1e8e62071599aed83"
+      },
+      "original_dockerfile_sha256": "e5d0211ab43212fc4bb5fdc9e91dd5511ee0821f9e5cb62e8ad0ebb3564e7c9e",
+      "group": "cal"
+    },
+    {
+      "task": "task_000074_80ac66d8",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000074_80ac66d8",
+      "dockerfile_sha256": "3902f181540159945c34dfa1bb3e896c8cfaa4b41b0b2e0ea38c792da3f011de",
+      "definition_sha256": "4f9c455b7b31b43d9883d48c12c0362bbea135abbbb396526dfc7932d90478b2",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "8013af9246ff245aa4404e34e3738419c4cb7b0fe84c1d76ec7daadb8d813f8a"
+      },
+      "original_dockerfile_sha256": "6e32466632b7f2bd73bd5ba65651f207bcc9640ba9b069139b6521ccfc8cfe9e",
+      "group": "cal"
+    },
+    {
+      "task": "task_000414_f3988799",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000414_f3988799",
+      "dockerfile_sha256": "91273dc86437af5e604f3306ca900f33a07f637365e9d1429e40e5dac59f567a",
+      "definition_sha256": "be55f1810e90e1f5a910c3d3fcc53bc9ffe6727c0073769a4eb5539f3af9163a",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "f3646d74e9d5cfd4377b0b4be7dcadfbad02672fdb3396485e83f60bc44ce712"
+      },
+      "original_dockerfile_sha256": "5278538a42990b5c01cd02ffad8558513226179de0905dca004e2205f949afaa",
+      "group": "cal"
+    },
+    {
+      "task": "task_000546_31429a4b",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000546_31429a4b",
+      "dockerfile_sha256": "66053b33235373041cbbb3678adb32b5228b8fd01f8269150944d98eff7b3955",
+      "definition_sha256": "185a69d1f7a3df45b742c33db16bc11412342af8486b2e0493e25f389127a975",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "4fc00b4fe16972b2c9aace42744c87ec1815997cdf99eada80b0b4347bc9d946"
+      },
+      "original_dockerfile_sha256": "fdde91a52794b46add26e3a68a7003c1349d4df6779577d94b8fa88284fc3899",
+      "group": "cal"
+    },
+    {
+      "task": "task_000625_6c6d19a3",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000625_6c6d19a3",
+      "dockerfile_sha256": "7e027f3265c58f76662697a7c133b824a8ca1eab598c9a654115989ffa8b5aab",
+      "definition_sha256": "a29662dcb240e142815831d03f6d401fa99d9e28cb8a21b3862cec7b6a4d2a83",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "ebf3be29b57e82011e507279acee91614e771c918f1c19ce222f0a3cce1ff9e3"
+      },
+      "original_dockerfile_sha256": "9906a8ebf493ad464c6594ed2211cdb02bf11dbc5a4a01d75234c200d023825b",
+      "group": "cal"
+    },
+    {
+      "task": "task_000645_7dd1c2b0",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000645_7dd1c2b0",
+      "dockerfile_sha256": "7daca0444f7e8ae284ccd3dc3dae8ed74158308cc9b4462d4fcbb16cead1ef9f",
+      "definition_sha256": "facc5fef9c6d9c5ea071ee5ab8686e75a0c15caa4d220cd454af6832e9e19948",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "66b5d69caf24c453034034e694bddee28050be36499bf6075eedf854726249d9"
+      },
+      "original_dockerfile_sha256": "729f3ce62d016435352daa2dc4de97279019719ec692fd57294546398dc761d4",
+      "group": "cal"
+    },
+    {
+      "task": "task_000680_d8e2dab0",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000680_d8e2dab0",
+      "dockerfile_sha256": "49a6df14603b3050553917ce7f8f81b6ef0d697c55c97c6bfd39c0c50021133f",
+      "definition_sha256": "813b2b395e33d04dd04db0aa3cdd9e464bac5544e39b7446ec05212d2f83abbc",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "962f159c9b144e26335562683d4cdf43dbb176bf66999cd3954c9680495f0cde"
+      },
+      "original_dockerfile_sha256": "32a22760e7e06b4895133dac4e5b144410ea96cfcda449d7440d38e93eee2bf7",
+      "group": "cal"
+    },
+    {
+      "task": "task_000799_cf60acf3",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000799_cf60acf3",
+      "dockerfile_sha256": "20d942ccb312874ae93144f858a5e64bb15cb3a42332a90fb87ae535a0bd1616",
+      "definition_sha256": "019e01aa37a5ba38fe2f267ba45230aa422f0c5a827bb81e210a924c045a63a2",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "eb84b4e65c6d43cb17908fc2f6c24a63ed819a94d088520983d18ea41038d25f"
+      },
+      "original_dockerfile_sha256": "614e500fb1cfb201525c169a9fb624fbfc04d4b29ea51ec74f28b12179e33746",
+      "group": "cal"
+    },
+    {
+      "task": "task_000810_8d08d90a",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000810_8d08d90a",
+      "dockerfile_sha256": "bbc45034b285c9fc35b5d9b25b25f9fc0a18099bb1d469e8bde0d2afe2df1448",
+      "definition_sha256": "1835e608ab7d7017dbda8a5e0147c1906a4b204bd1e87f7c9f75ded3254168ba",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "70d32345ed59f80352bc080e5dda29581f8c5fa2ba9f0f8cb361bf902f61a382"
+      },
+      "original_dockerfile_sha256": "c9c5d426bea643105bce3da0e1723d85c3c5500682d1019e6225b50ff78389a9",
+      "group": "cal"
+    },
+    {
+      "task": "task_000846_ed17aafa",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000846_ed17aafa",
+      "dockerfile_sha256": "5c2c6472cc44305eadffbd61ec2d73e285ca80c5bf00ac40d54b21df452554e1",
+      "definition_sha256": "0d684ac66a8061baf9ee1fc5f9f846d60bba7dcccccb02cbf0ac268fd764e2c0",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "ab187b96f296a5765e318220a1c819fc6fe3a6022a676583b6529c85eec6b804"
+      },
+      "original_dockerfile_sha256": "a1d32c03cd05e6bbf3be9d6c9bd3495898d3ea85d7bf3d35271e383252f89459",
+      "group": "cal"
+    },
+    {
+      "task": "task_000854_fe200810",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000854_fe200810",
+      "dockerfile_sha256": "4350569312f4a786c1a78e11d196d1b15b49a037063c4d055b25b98a391d7c97",
+      "definition_sha256": "c026a573629f8b2399056a42d8fb2a69258a924101fe3b29f5d96d18c6bd2010",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "252f051ac1523acf5ce022b672650b701f617e660d47fba2fa0f3d468003b0d2"
+      },
+      "original_dockerfile_sha256": "c3c7d95f82a39a663bb844462acc934720c915421c51412b6fd3ede5b0b7fc7f",
+      "group": "cal"
+    },
+    {
+      "task": "task_000963_f95a4d5e",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000963_f95a4d5e",
+      "dockerfile_sha256": "b578b7eb01e846d497ee8d6843d177a9f08626464f3e7a7f23c31ab07e90d3e5",
+      "definition_sha256": "1a05d5025a7c3ef0ad48b2ba7f4eafa1b12cc01414219390a7f78e7065f05751",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "520acd29c233ba0e78d4c4d904e1f70ea9788ff945f80f9e106f6e0849a78d7d"
+      },
+      "original_dockerfile_sha256": "81e9d59c388f7dbc7d863fbeae7f990373fe690b462da2b84656e1e6d25763cd",
+      "group": "cal"
+    },
+    {
+      "task": "task_000990_56aae8a1",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_000990_56aae8a1",
+      "dockerfile_sha256": "51141941bc7c0f0a6149c7cf3e6ca5e9e2128051ad279b5b57acb64986b93f52",
+      "definition_sha256": "bfdd568e63cdb34896ab7c33ec89de51255fe2a17ad2e1ad67cefd3acc4335ce",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "03f2abf8653236650f0eaac19bc64cb5cfd58679f382b8c79545477ba0bd82a2"
+      },
+      "original_dockerfile_sha256": "0e386dc799f5c2adf41484ad77390d065a8eaef96cc389a4087bfedeab9c1cda",
+      "group": "cal"
+    },
+    {
+      "task": "task_001146_64b2484f",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_001146_64b2484f",
+      "dockerfile_sha256": "64e8fa8d5a2025f04c91441ad9c0d08e53c2e678b30e2fdc8128b1dd4761afb3",
+      "definition_sha256": "f1841d66b4010e9944f2d5c670cea45a000a71b25863ff00e40bc6a9510b887a",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "b620445b689ea2c2d052dad2d40193e82f8dfcf3ecd652b3c046cefcc3fd4271"
+      },
+      "original_dockerfile_sha256": "e2ee7b49aafce1b0989d0d13c423414986115649e70c67b0aa0951407574a423",
+      "group": "cal"
+    },
+    {
+      "task": "task_001326_b91a6dac",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_001326_b91a6dac",
+      "dockerfile_sha256": "c6f9e0894a7e143ec279b4a820db455a58804fecb76d37f434ad3f4199a0da50",
+      "definition_sha256": "038df2d925fae8026b25bf531cccedb4b9ed2a925cfcc5f6f2f89162f5300e50",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "f63c8aa1b62c8bdc5c7ef1d6bbd62b6a3629388fd327ec6bf7d9c84f4b36ea28"
+      },
+      "original_dockerfile_sha256": "146d03a94b13f8d4eda8ad092dc34b86f56f17ed05c4f38390336b13067a7ad2",
+      "group": "cal"
+    },
+    {
+      "task": "task_001394_3b723e67",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_001394_3b723e67",
+      "dockerfile_sha256": "6067f62e2638196bccf47acdc30a0adcb2e31d487c8823749fd94dd750bcd0f2",
+      "definition_sha256": "51a919955f62c36908f6a2c92576394652eecd02615738a045801be408408ffe",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "efeb4a487e418fc30e9c87b08aeb9a2350d1d787255585222bc8d459b9aa4dfa"
+      },
+      "original_dockerfile_sha256": "54b31a80a7a4e1f88fb1bf481ac3fc483f429e292acc739c82bef5fd8646814c",
+      "group": "cal"
+    },
+    {
+      "task": "task_001397_f79453f4",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_001397_f79453f4",
+      "dockerfile_sha256": "5ffc00f1c41af31a74be77858e4517219bccde299303ef44ad066d1930c92d51",
+      "definition_sha256": "02143f001cb769c6baf0e4d3edbc7e7c4e4b7d4a3b359dc41f27b1de3394c12f",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "a25e00a2b9c91197b996752b5aa1eb86f30447e31d86f48e4c510425c6e559e8"
+      },
+      "original_dockerfile_sha256": "5e93e760416adf0aed6c4bfa63152328d9a938bc76cfbd2d357bb5ee376f7f7e",
+      "group": "cal"
+    },
+    {
+      "task": "task_001690_f1de5be9",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_001690_f1de5be9",
+      "dockerfile_sha256": "c462d8b3d0152b76eb327f7d61e2f033e2bf729b5802b1690f2e08c8fe932bee",
+      "definition_sha256": "06dc9eaae0e274509b3bace93d9a9b73d9b681e49d8f9f3307dcffbdfeb567d2",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "8b0da213e3f46d0a042a649f2bd70d317c8c171c01aecfc7dc8045aec7f16136"
+      },
+      "original_dockerfile_sha256": "c228d496eb6e33a2e3f882d0df7ea3947598e2e2204efacb854c2c39dc25df93",
+      "group": "cal"
+    },
+    {
+      "task": "task_001733_4e9eadb5",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_001733_4e9eadb5",
+      "dockerfile_sha256": "9a6e4cf6182766ccb30b91ae65a82779f2c7d2badaeaa106fb6ea49eed2c3ae9",
+      "definition_sha256": "04f7708fa3ae3158f438cdd8c7f16ea676000e9f3d8cafeaddbc1419ffc3ae95",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "32b9006e855ba55d9678745980ec292cab3c34046ee08292c2cc241d559a4f0d"
+      },
+      "original_dockerfile_sha256": "a189c3a1e2a739dda91e47b583ed26fb2a35338d22361cab84b80520a322c402",
+      "group": "cal"
+    },
+    {
+      "task": "task_001971_f9149a04",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_001971_f9149a04",
+      "dockerfile_sha256": "aa8952632d4de8fb6484224979eb388798269e27578b5a0c42d702fb0362ee20",
+      "definition_sha256": "b7270d481564fd8c5c06a5d47f88c9539f34cac7871017e5ff276eccdd910c7a",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "1fcc3b9ca3cf954b72d245a0376f4189a929d1e90f2ba25b42a35eede21369fd"
+      },
+      "original_dockerfile_sha256": "761c2a4f85dd1bbd9d4142f0f155fc307f554ed3a51ca2fce344e8020d04be82",
+      "group": "cal"
+    },
+    {
+      "task": "task_002016_bb429720",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_002016_bb429720",
+      "dockerfile_sha256": "766c6fb4b5abc7dff8e680223a8d7b1718880b7aeae68f1336b59a77cb3d257f",
+      "definition_sha256": "b7f9229e77f2095f64b26fc5e32449629ee9c678d113e1080ef1a8410690f307",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "9f55a579eaaff509a8778b02a237d301295d979ac285eaf8cef6ebadaf295505"
+      },
+      "original_dockerfile_sha256": "eba418552f669112f001a66380b4ee387687bb09a903cab528895a661cc3fa1a",
+      "group": "cal"
+    },
+    {
+      "task": "task_002172_72660546",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_002172_72660546",
+      "dockerfile_sha256": "90c2c58106797f71244d3d09b59cb0cf62eec3a0580d4e0d7ea01711f7aa37cd",
+      "definition_sha256": "761b62e6248d87e18a42618cf7120bfd67a324e98231d2dfa7472b3f19298390",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "77b4bd8b744b12f96e3d93764101b4aa90df32c52f8a1ad4d69d9aa8c60ce416"
+      },
+      "original_dockerfile_sha256": "12ccd18a4405aa598868fa8e823cd22a6914b96e7cb4c8db87fa4d4d776ff969",
+      "group": "cal"
+    },
+    {
+      "task": "task_002317_85586939",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_002317_85586939",
+      "dockerfile_sha256": "c9f7d8decc47605fcc44e80131033add7ebdde202dc7829db18b4157c4d2aa3d",
+      "definition_sha256": "b06f995f4c8a187224261871caa1db4e54e357316b36a81fe81c529cfe15a30d",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "ab25797cfb3287d72fe93553f8f7a7e7d42ed3ce5a4fd1d0e017a393768a1f4c"
+      },
+      "original_dockerfile_sha256": "775c1232ddca5a0decba6d6b9c60a75b081fe45e636bb7b4e15abe6714d0fb8e",
+      "group": "cal"
+    },
+    {
+      "task": "task_002365_3ac08dbf",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_002365_3ac08dbf",
+      "dockerfile_sha256": "42b195f857d220ee5b5cc73477948b19b6b65c14147e1f2d3a5e1c232d27ad3f",
+      "definition_sha256": "6dfcbc51d4e3e570e77f78973875e04ee4b5057eff384560189e991932907be8",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "b229f3b9c00e9ca85b2d9c405b9edf006c20e817f3e5a1820b6401659785dd8d"
+      },
+      "original_dockerfile_sha256": "1555e70d0a511e8fd105a01e460e4b897a57f301e914bf2892d436440a45be48",
+      "group": "cal"
+    },
+    {
+      "task": "task_002499_41b11c6c",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_002499_41b11c6c",
+      "dockerfile_sha256": "7c4b8d790679d468d0d88a03cee8397afc475ad65b76d92f64ac8ea6b1ca7423",
+      "definition_sha256": "169bcab3cf3ab807b51807bc7c47299f9e69a127951001a1d0d39c74f5efa24b",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "b31df06f42e69ee2a976fbd03561da756d9048f045262d7bf0dbbdc8aeedfb3e"
+      },
+      "original_dockerfile_sha256": "f0eae896e33c188ba92665321b6d1a4edc00825ec8069a7b756d0c65f3aada0d",
+      "group": "cal"
+    },
+    {
+      "task": "task_002536_0aa84977",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_002536_0aa84977",
+      "dockerfile_sha256": "4b656f015b44cecc1dd000e10ad04378fbd2d99b2253c4b126548e8d55658c45",
+      "definition_sha256": "0c0ac95bead987259872190c64dfe03dc8d379fc2c5f442bedb203d7a1d74527",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "effc90e4665d86fb0302f20ef7596ff966f9cc8c2ea8f99ea8aceeba56e6915c"
+      },
+      "original_dockerfile_sha256": "017a91161c2cfa755452a493c0ecc71c6a59838ea4a58f45b8f5ae4ca5a230ee",
+      "group": "cal"
+    },
+    {
+      "task": "task_002629_8ea4d394",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_002629_8ea4d394",
+      "dockerfile_sha256": "013bd88602342e514b9f7d4d1dac166eb389b87f532915a723d08e28e0e8d9a4",
+      "definition_sha256": "04d440202c83adb17e18e51d4cc3213f8028661ff237034d5d1bfd94cc8cf496",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "e6bfa85aa37c15841b3e31c05e3b58f80dc1134bc655fd769ae1cdf807e3c135"
+      },
+      "original_dockerfile_sha256": "d583e41e6fe7e447d3b2bf896f2b0c927db0dcfef7e1e7584adba3c62c7e232b",
+      "group": "cal"
+    },
+    {
+      "task": "task_002653_9c3aaf3a",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_002653_9c3aaf3a",
+      "dockerfile_sha256": "94283ba8479d776778d200c5d555a8446b1ef961fe20537d1e92a6e0bea67e65",
+      "definition_sha256": "697305e6d5e3d97b6cde054836c021b2adcf324506e05636b560cca1a030ac9e",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "abbdb2cade4d9f50250380553bb74b37a5b11fa93fc926a250cfe9f3b593b439"
+      },
+      "original_dockerfile_sha256": "0e2ab6b6f484b571606a07fc1f9cac5eb720e0ed459cce04e8e300fbf81f7ef0",
+      "group": "cal"
+    },
+    {
+      "task": "task_002744_e3a2ea46",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_002744_e3a2ea46",
+      "dockerfile_sha256": "10152e0771b3f0c940df370156729e176acd8e9702749f7f24765dc07cd9566c",
+      "definition_sha256": "1a67076455a56b18c49df1967216713555207c69b8e93bb1d5f5c400120fabfd",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "7d1df450bc4715a3cb7995ef878e5cf1166edbef43c3fdfe5cff4498d360f315"
+      },
+      "original_dockerfile_sha256": "59f20093507df8b1bee4c01ba4e4790e49021fc1215cd57a847ff67be4f4f4fc",
+      "group": "cal"
+    },
+    {
+      "task": "task_002794_81f023fd",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_002794_81f023fd",
+      "dockerfile_sha256": "cf2eca891f781db4ac28f87de50b12e86993df7a2ae1f306b72df6c351596a59",
+      "definition_sha256": "f18339d51598dcfaf2118e2eeb285857bb3d257dbc804efbe0d02809bcd17f2a",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "a2b4dc1dd14b5ca66bed8af839f9644cc95a4a33911db2cd9040e12f993ab09c"
+      },
+      "original_dockerfile_sha256": "ca995ed94c5bb787132ba6d455a1a819114a923c2e6e0053ce9f93c75be77cb5",
+      "group": "cal"
+    },
+    {
+      "task": "task_002986_c9b06546",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_002986_c9b06546",
+      "dockerfile_sha256": "7f97f03eb87bf4a0b004aa32051bc11ef9ee972351a3b02333f2d1e4ee06ae07",
+      "definition_sha256": "cf30d4e33fdf3ad65d65af753a3f0ed018ae4355bbd4f05121c80c54c59cf458",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "a777bb513b30239458614aece4f9ed383cbc87bb6bd24c9969d88d4d3dfbc6a8"
+      },
+      "original_dockerfile_sha256": "9c76e3b2d5c2c8fc3563370bf3bd983c93647edece97ac9ea17bfddfc95d6adf",
+      "group": "cal"
+    },
+    {
+      "task": "task_002987_ab29f3aa",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_002987_ab29f3aa",
+      "dockerfile_sha256": "0ddf63fda15a17f9fd92c6a4dea70bafe3ceba4e80bd70affb287bba3f6fda11",
+      "definition_sha256": "8f19ff126b05a89e0cff05bd3218148a75de1c8bc82fb8aa77d90f2c33334d55",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "4b12fed1cd58fcda5311e32e1bea57c0b1cfba6dd176c1a1dfbfcbae548eff24"
+      },
+      "original_dockerfile_sha256": "9f7d3fb74082a122bc8b3bc79e8cd19e58a2466406d0b1e60f2df8c33d341429",
+      "group": "cal"
+    },
+    {
+      "task": "task_003148_9ffe84be",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_003148_9ffe84be",
+      "dockerfile_sha256": "e444ea2486370409e44305b443483e6df630190d3001f3e2b12545124710699e",
+      "definition_sha256": "89905382fa7cca415fd003fe28e4ab283ef430bda3631d31e5cb90f0bee63265",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "9a1cd095efe4a98345894cad8e71c1d92b9bc8c9c9d723e44ab948779a42c03b"
+      },
+      "original_dockerfile_sha256": "08ebb186fee068079a741d12b9de0f9cd65cf83d8f7849ced88a3346d0d5ea83",
+      "group": "cal"
+    },
+    {
+      "task": "task_003221_5d5043c2",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_003221_5d5043c2",
+      "dockerfile_sha256": "76a19d5044f2d34a67f35aa2e635c6e2657f1853726f86f7194581d86ad54d45",
+      "definition_sha256": "4019ec1068e0f407a53a52ea2378f4f92690ac240c76a07074ececc57082cd97",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "48e2d658bb00b49b725d301469a1a5600a44612503da1f89f4258c2039eedc8f"
+      },
+      "original_dockerfile_sha256": "645c66b017b57768fb908437789c968a01c905c21a3c1c25a472bfc0afdb847d",
+      "group": "cal"
+    },
+    {
+      "task": "task_003242_891a00a7",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_003242_891a00a7",
+      "dockerfile_sha256": "8230dd1cd2124ca19113ad9300e1e286c0cc77a4ac52c0fe325385426c16bfdc",
+      "definition_sha256": "bda3ab61c26edc69d04a7e3620a11afa9db2aa8f9fcfa6092166245a7abb480e",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "bc470b53c081e072056f838f36f9098d2ff58af29037f6203df574788572ad96"
+      },
+      "original_dockerfile_sha256": "69ad26b6c2ee9b12b551809bd0a74ba0a4a5c6384a3c4c495094aa249e5fa40b",
+      "group": "cal"
+    },
+    {
+      "task": "task_003405_f49bffaf",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_003405_f49bffaf",
+      "dockerfile_sha256": "80d8ad5b2906de8c6e321221672da4f6bd3160abacd046492728d097c15b6e28",
+      "definition_sha256": "8d4d7ccda04bf4c2bbcb8ad1aec7616dbac9655d09d920424cd870bf4930a497",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "b0b0d639bcfbcc7bdfc33fe633b948b5e4ca1ec1c57fe9a6a0b70f4c5903d7e0"
+      },
+      "original_dockerfile_sha256": "da614757de0a242005357ce1e4f0b03c33c350b3e8264e4e5a1910398435d16a",
+      "group": "cal"
+    },
+    {
+      "task": "task_003428_98f8506a",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_003428_98f8506a",
+      "dockerfile_sha256": "748e117336b4ef3e81df3a4ad4db32eacd49fa76b7fd500309be6967736ccc43",
+      "definition_sha256": "f2bad70dd683dffd5604f580f9e22811bb2f08b78e8e62f05c61aec82beae492",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "f070850a9e278fbd0749dde2638be12943bb71f66850a1f69ae1513652800ff6"
+      },
+      "original_dockerfile_sha256": "d754ff6c11c06b79f5cfbacc87002294046fb4c316a38fea3e66a9f6c104b500",
+      "group": "cal"
+    },
+    {
+      "task": "task_003878_1620dd06",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_003878_1620dd06",
+      "dockerfile_sha256": "4a5789c7a82cc8d81d47e04959d6614d32bcb8181fbf46cb203061f744ac82eb",
+      "definition_sha256": "83752e71b5f93107dba1eaee62008b343d591f8176ef23ca0b7faab0cf74aa71",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "e2677382d909f5fa6cffa3e51446e56435f3cc22d9c7b62d0fa739b4fb55f56b"
+      },
+      "original_dockerfile_sha256": "ea47d8c68d6a9fdb15247b7611cc7e464f0439f744b09a2fe4a2800dc9a43835",
+      "group": "cal"
+    },
+    {
+      "task": "task_004074_302a72d3",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_004074_302a72d3",
+      "dockerfile_sha256": "cf4a360367d7380acbee904b7aa3089bfd63d1cac91ae562d01d870663796145",
+      "definition_sha256": "7fd9ba4b8ff8c87f2e38972ba9fc729fbd80bbf11aba08ca828aae6d6375a87f",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "bc4a937776cc3717b07d168593640de260ca237ef3a01a3b258ea9645057ae52"
+      },
+      "original_dockerfile_sha256": "05706924d9112fb29c427d6bf5948c0cf7cf5fc980ff3d4320644c5ee16f8eda",
+      "group": "cal"
+    },
+    {
+      "task": "task_004136_7f9d555f",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_004136_7f9d555f",
+      "dockerfile_sha256": "2eb6c443ae578545b810fed9397773270648d18ab2e28b1e1037f561096acee0",
+      "definition_sha256": "57a7b4a544024b770515016263e1a4f7f96570a8caa8a07880ec2a7ac08e80c8",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "308af2415a57993bec7a620311d571ad54f2aa3c4f315be975647326ba9b58f5"
+      },
+      "original_dockerfile_sha256": "901816ec9187b87162ca7838cc041210227ee436bd7d59fceb5bac2ac819cff7",
+      "group": "cal"
+    },
+    {
+      "task": "task_004244_018a965b",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_004244_018a965b",
+      "dockerfile_sha256": "9545655f9a0e4d63d20dfc9d9c0cc2b055f69cb2f4ee3a39ca70dbbd521d9e8a",
+      "definition_sha256": "e332d0a7a39a2c85be0fe77e7198133234a0625cfc02bb3347d84c2834933796",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "9f577e8b89d4af4528b2c8aefa523a96ba2e85b0301f9a7868b819df7bbffa06"
+      },
+      "original_dockerfile_sha256": "0d70e4e873174ad189cc6b029934f17fad606f6a81e3cfb4cb9eb16febf424c2",
+      "group": "cal"
+    },
+    {
+      "task": "task_004330_f43141ca",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_004330_f43141ca",
+      "dockerfile_sha256": "3f93b361d56a81c4852e4074b143bb684d28c7163c503de34805a01489448311",
+      "definition_sha256": "b3e2fdf6146247234e995453a568bedea73a692e5b668049eaca763151f55ea4",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "1e3fdc5dfd904d9eb53811993bc1c8828ab8e18d373aa2c9f928be8941bedc26"
+      },
+      "original_dockerfile_sha256": "51673145d8716257d9dce9a49c3de0cfc572266c30cd766dc4b3945c5652abf6",
+      "group": "cal"
+    },
+    {
+      "task": "task_004434_98fe932c",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_004434_98fe932c",
+      "dockerfile_sha256": "2bdd1db28d9f0d29eedfc9605150e08facd5632481b510c862c9edabac19f3ef",
+      "definition_sha256": "b1799b1d67c873ee0c9b340cf10f117a4ea82b7295bffc6c4537b7ae5cc320fa",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "8f5fb203f1fa52396b8ca40f8e7cbe737dc6053e7b163b0e42921cfe5876a1c1"
+      },
+      "original_dockerfile_sha256": "63c263ef075df5608ddd708522c2f608f8babe30b88e3dc742e7e474dae5cb80",
+      "group": "cal"
+    },
+    {
+      "task": "task_004659_475d8ae2",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_004659_475d8ae2",
+      "dockerfile_sha256": "9385e4d7dfd2fabbd85da521e6d4e6455a37a854fdefe07801627d73d1971451",
+      "definition_sha256": "d0874b3dcc11a2f9433f8e45732b4c933cf9c62395d045bd4e257dc4edf0ed89",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "1eb0489b30118a2dce5bd0c09b47146eaf44a4a690257b475898e8673fa0f53f"
+      },
+      "original_dockerfile_sha256": "e4080dbce09445d9034d136023fb266a558e0cdb78e0e443fb4f7bcf253933b5",
+      "group": "cal"
+    },
+    {
+      "task": "task_004727_cdb95064",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_004727_cdb95064",
+      "dockerfile_sha256": "0509ee69c2e96a8c12f6bdd91135a215019df9bcf0efdc69c179ed75f1ba6867",
+      "definition_sha256": "2f3a2119b487ae965411cb4e882688819a1c06fbf27d52d88c18df5377f1504e",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "67ccf6342a1b0032cb126415e92f1139c174bb98a635f0e8b9f8cc2e47bb9e2d"
+      },
+      "original_dockerfile_sha256": "e50f05bb680631d0f66463d176a8ee30a17b0aea4ccef00de874d8f35e704652",
+      "group": "cal"
+    },
+    {
+      "task": "task_004850_143eb060",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_004850_143eb060",
+      "dockerfile_sha256": "380d422f20e6afbf6ae0a0fd28aae944c246a8095582cc6fc3e5452cd9ee9713",
+      "definition_sha256": "7dd18b22683e451d9b3366c81032bc07909a4fa2117f20a74870c76d8c42bd7c",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "d0ee5a6899ab69bb4b82943dff1ed559650aa0609f29fea433add08ea2c70053"
+      },
+      "original_dockerfile_sha256": "f232f296ec2b9995216f9d99bf2a8b0b448768cee3029b4fc5a0cae182a692be",
+      "group": "cal"
+    },
+    {
+      "task": "task_005070_e644cc4b",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_005070_e644cc4b",
+      "dockerfile_sha256": "a282f8ad7c8ca701d871eb4684ce724dd532bd1d8b043ff7e09eeaecdaac7062",
+      "definition_sha256": "963b629d1f64f0e0df74d3a069edf80612ee31c23a41e1dda795697f618ed328",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "ecb83041f14dfc1063cbf83f00ede86738a65caaa0cc38ff0871d153024505bf"
+      },
+      "original_dockerfile_sha256": "a26a3282ca1d4311c45b411a70780fdd00c834ecf057e96407115ec0ab73e0b3",
+      "group": "cal"
+    },
+    {
+      "task": "task_005122_17910259",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_005122_17910259",
+      "dockerfile_sha256": "607e2298a975a221a5d3cfc57ace40a34eeb4c0731b1fdeb5803d746016cdb37",
+      "definition_sha256": "e35e53d20be8936a23d5b177c586fc19b76b24b9a8c7cd2c590ba9fe36166453",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "d8ce499b2a3e7901f224e072edd3fbcf97d3acd6fbbdad9fc9289ad9465014ec"
+      },
+      "original_dockerfile_sha256": "99bc4c1ff5f3eaed1b7b8e27ee4960740303febae4c0e2b273f2a8e0e58ae674",
+      "group": "cal"
+    },
+    {
+      "task": "task_005147_939dc462",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_005147_939dc462",
+      "dockerfile_sha256": "36c0617faa0813226385c5b2781d6fc0d4cd547706548711e2ea823d56659571",
+      "definition_sha256": "aab0de245f05df766944b1d7e1653642afc1698afd19d27da2695393ac84947a",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "0027c3100611e1f194d561fd882cfc36b7a37dee2b41800c222f80dfbd4b619e"
+      },
+      "original_dockerfile_sha256": "ac5fe7ad80e250a693fb3e55f3b0cbab41300852fa8bcf9a6954ccd8d1666e56",
+      "group": "cal"
+    },
+    {
+      "task": "task_005336_6d81dab0",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_005336_6d81dab0",
+      "dockerfile_sha256": "2ffea2ddbd0116d98012818a78c439d7b8d9ddeaa4e6d80513183bf997c60a87",
+      "definition_sha256": "2161062916b1e26c43fbb748bf0efd584e554d42c946fd204838da52614384fd",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "e4be0d2f05b33df9f2a691c3fbab16f29fb0c9846db9889f6050b5e443d1f484"
+      },
+      "original_dockerfile_sha256": "6a24dc107ef805c477ee1e55138c57cb50b3ac6302b22cc4c452b11fc75ddf61",
+      "group": "cal"
+    },
+    {
+      "task": "task_005500_b4d7bf04",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_005500_b4d7bf04",
+      "dockerfile_sha256": "6301783dc0fbcd031712d2744d053a9f423d523a986b98e1184630dbb1f0225d",
+      "definition_sha256": "043a72d8d494bff4c898c13f6224f5bea4e48562d2281b89eb04e83e4a2de8b7",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "3e3cb48ef069c881101ef57cb7129331ce3d10c99afd5fc8f1fb4f01ae843adc"
+      },
+      "original_dockerfile_sha256": "6603e8d88e30caf9a870f7659eff00bcb0a0ef9864829c0d4f2702407928e2cc",
+      "group": "cal"
+    },
+    {
+      "task": "task_005726_facea939",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_005726_facea939",
+      "dockerfile_sha256": "6f85105f32cddf7d7d62b25b5cd94c1d418e1638fb41383a680c5547f17904d4",
+      "definition_sha256": "73919f01a575036f61a0cb369e31457aa85f13a46fbe7b1ad63b927086be2a45",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "b242ca4f72ee68c7b38e38bc31438489d1bf1a8410f4f8bbc6cf88c06be3309e"
+      },
+      "original_dockerfile_sha256": "c0f31696dd56767670991eba9a029c0aa9719048d7a0e29c3f2ac4383acd450a",
+      "group": "cal"
+    },
+    {
+      "task": "task_005763_f356d2f6",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_005763_f356d2f6",
+      "dockerfile_sha256": "a7fb3cabf863a638ba8e255f24c32089e79eb78c34f28e0f81125a58e38a6e29",
+      "definition_sha256": "95e3e2f2a431274287a7595b0696a8d3c9ec503199819ea0ae101f3e8afaa3bc",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "528029d9515bd51b021b7086074750b8191d7897ca07975e61ed1e90c9a032d9"
+      },
+      "original_dockerfile_sha256": "99244e81fc01a898e2530f5cd3c668ed3608dca6719dd51681c0a41789777b78",
+      "group": "cal"
+    },
+    {
+      "task": "task_005772_5aa9048c",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_005772_5aa9048c",
+      "dockerfile_sha256": "ca8906718aa935da25ae45584d44c53686a1992d6029a0a1e85301f76256d275",
+      "definition_sha256": "72b48fe61ff78960af66bcaa1600722ee1a89478ca9b63cc0d54ba19202724a9",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "4e51571d5a3bda8dc265e0a84abb104e6b8c89634ae9d122ae3484631a79aaac"
+      },
+      "original_dockerfile_sha256": "ce3dfb7132669f88433a2e134af2f2c4c8bee3cf3ac6dd03862c036ced898846",
+      "group": "cal"
+    },
+    {
+      "task": "task_005901_758cbd1c",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_005901_758cbd1c",
+      "dockerfile_sha256": "4b11b8f1f11a964f550c1458e9975c9bdf108937282665bca19ecdf4ac413a4e",
+      "definition_sha256": "bc5ac59c6d8d11d73adae7027181891444753b4a3f3030a99a4af5270efa6ac2",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "5a30fc091f4fa2a1625516c17d26712b25141fc6313f23b996c50cf5949d8fb3"
+      },
+      "original_dockerfile_sha256": "f983682536fae8ec8fe88b41d316a0ba03a83ad786f7302701ebf2cd0156614c",
+      "group": "cal"
+    },
+    {
+      "task": "task_005965_48fd41af",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_005965_48fd41af",
+      "dockerfile_sha256": "0d686032ae7f4aa56872d270024fe17db91610b7acf4f505f5aa13b513b39a2d",
+      "definition_sha256": "687f1c816bf1a56660829d8ca32ff1d0da67eacfe4b17e81854db693bd171623",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "639010257d26ebf627cc8452cc91b43b41fb86eccde640c5458b5fd2d3062697"
+      },
+      "original_dockerfile_sha256": "4463a422efb35cfacf3dae5ca28a089dac989f57d24fda13a511c06c01d3f6d5",
+      "group": "cal"
+    },
+    {
+      "task": "task_005983_47719553",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_005983_47719553",
+      "dockerfile_sha256": "b937784adb99d781a60bec5c10481a557c7a7ceb7772af88b92a32d99f95b696",
+      "definition_sha256": "7fa1c9074564899b92e712f2b67bfb49d07d4d521330850af5a45082cc2523ef",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "42db20fa37f0f1becb2e040ddb3543e7d581eca89d598481e0c8ada5edbf5db7"
+      },
+      "original_dockerfile_sha256": "2c4f4843af70cd610a003e19d057290c1631ea8c8a5f00b3d18fca4f295b2cd3",
+      "group": "cal"
+    },
+    {
+      "task": "task_006042_495bb203",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006042_495bb203",
+      "dockerfile_sha256": "4b732810452b1f83baa24a0f29d707a880eff54615b7274b7d04520c522023ea",
+      "definition_sha256": "ffc21e373f45490772792bb35cb52b47991dda861ae34cd0d53a87672a216a6c",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "4cdb1d432158d765a435addfe4774c1cfaf18b1a1468c1d8285cd5ef9a3ab571"
+      },
+      "original_dockerfile_sha256": "860d74a7fc95b54f8e5bbe91100318862cbed7198d837fdeddc2ba2ed863ce33",
+      "group": "cal"
+    },
+    {
+      "task": "task_006084_fcbadf85",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006084_fcbadf85",
+      "dockerfile_sha256": "f24e1f21db18dd493d28e9140fff5d1c0d7257074ea1921fae7c8c2dded4b6db",
+      "definition_sha256": "33354cc7154deaa702eb201a268a79cceeb3637ab9f24c47e429e050aa97a6a5",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "e48d69b54eaeddfcda310ccfc0d505f0c722c72f7c8f90897d10f3fa708f74c0"
+      },
+      "original_dockerfile_sha256": "09dd37c3ce6c79b5d60f362aa73385e34c00fe80b571df20cc4ab73537cb51a4",
+      "group": "cal"
+    },
+    {
+      "task": "task_006094_2a98e2b1",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006094_2a98e2b1",
+      "dockerfile_sha256": "6d380ed294f5d41d899c6492636da1aa9de1ad59570ee443d08efcd5d0b759ef",
+      "definition_sha256": "f50d813bfbe75f750bc4bb6981c6722af51bff63d2372f3465d117fa224957eb",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "3b65b1ac0bf65f44b037abdc72bca829cd8168580312aa9bebd41f7958123252"
+      },
+      "original_dockerfile_sha256": "3a01b2254ddb28f2dddec594d89bf4d8e7789c06ac91c2140b5f0bd102161ebe",
+      "group": "cal"
+    },
+    {
+      "task": "task_006248_62dcb4a7",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006248_62dcb4a7",
+      "dockerfile_sha256": "487e03577ecfab6a7bec2c345c6ccdfdbf9629cab7ca6d4acc8f380f8bdf94cb",
+      "definition_sha256": "2d66e4a9de3f2eef84e6d33a962c3adcba5e90ccf9ecb1b20a7f605721b8ff84",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "1de37ec4c74c23addf8f0fcf87423cfb8fe65ce37a0519a2e72704ce74cde1e4"
+      },
+      "original_dockerfile_sha256": "4f7c2581d7e03ab574c1cbe9a802e60d008c0d0e8e2dce7bb954e3cf9c46ee5d",
+      "group": "cal"
+    },
+    {
+      "task": "task_006349_737af584",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006349_737af584",
+      "dockerfile_sha256": "b33db70f7baeb3c0f7bd919f6e77d025d4c91b303249c64c8e79cae80e2426b4",
+      "definition_sha256": "b1040b76cfa9b3527659eb51982f234948339f809157a08f149c25ded5641f07",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "fda0a0ea04043dbe9ebc82ab81480d2a0e63cbd5b5790a3d6593c550f854fa0b"
+      },
+      "original_dockerfile_sha256": "25803bf412ae03797bb1e58bb5c42f03608f125f80ead4ae5661094df7efcd6c",
+      "group": "cal"
+    },
+    {
+      "task": "task_006375_805da866",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006375_805da866",
+      "dockerfile_sha256": "bed3208e241919e9ce9e3d02b9d4f4c2b148d9cf419c60c6c12e405eaa4472bc",
+      "definition_sha256": "9150c9b3ad23bf23f3277014041576079096b76a8d94b74f515f3ee03cd97353",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "660b6ce543da56134a351c93ba711949459b4acab5a0e627e6d6daa0e1053b30"
+      },
+      "original_dockerfile_sha256": "02c94f4dedea50ef1f500fdd3899f9e7c17eb02579579b0a17c74578f5d8203a",
+      "group": "cal"
+    },
+    {
+      "task": "task_006406_f7573051",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006406_f7573051",
+      "dockerfile_sha256": "5b664171daf5b73b5bb8aa6a04d1915c0661484dfcda982f70e12ced20d8c812",
+      "definition_sha256": "36728c4c3f2db61d15f9f8eb8ac45c968c7fdc17faef28d0789cc913525bd567",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "e918dbd8531103dff538ea77de1cb97dfb03f6ac05e16b06cacf91d77abd06b7"
+      },
+      "original_dockerfile_sha256": "915b01b78dacb253ab4b1e2db7e60b8858c3fd83f113b986b56c33e89a72160d",
+      "group": "cal"
+    },
+    {
+      "task": "task_006475_41de1c18",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006475_41de1c18",
+      "dockerfile_sha256": "b03f9b3708518a0f2574422fe8d6e1c78fdc3aeaa7ee734baa7fd8e59a7e38a1",
+      "definition_sha256": "6f6abb92ddcfcbf8bb96c55c59aea68f75830b032418c779109cd9d4026ef09d",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "b484135add8cb09073a81f60f25d292305e1b421ac868c83a343dbe40f72278f"
+      },
+      "original_dockerfile_sha256": "6a00528436f4961bfb261c05bbb2a8ff0cd4b931bcd5630bd5507b07a463cf69",
+      "group": "cal"
+    },
+    {
+      "task": "task_006479_fb4498fa",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006479_fb4498fa",
+      "dockerfile_sha256": "54d3ef72b2fd7c784b55a9aa1d69cc78f06112a020d944ffcb1ffe32593ac2c6",
+      "definition_sha256": "4f32a5749b5ca5a2a0808e0cfb60f32c3afe567671fc39e40f0422699a714c5d",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "443eeb708a2e2176e2d78dd194a6a103f86adc16deac518d51ab837b54a11306"
+      },
+      "original_dockerfile_sha256": "0b4cbcf34fc78a0dacea1e09752cc96b350da7df95280a3f0039748f73065156",
+      "group": "cal"
+    },
+    {
+      "task": "task_006530_62457958",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006530_62457958",
+      "dockerfile_sha256": "b12826b17dbfaf77b077ee9fa3c63badfc29e03ff3f80baf66b2d5bc74e34e80",
+      "definition_sha256": "a8360002aab74c7825e83c0ec1796719eaef7c322cdd99bb8a08e2f398a0b9c0",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "4c265cad75190c2fa40ad71139f9ab68f5bb99e3e70474d6694119f0bab6fdc3"
+      },
+      "original_dockerfile_sha256": "8fc3ac0d48d329695c90f99258b12fa9971de14fd04bf6ed6d30991f1b054846",
+      "group": "cal"
+    },
+    {
+      "task": "task_006576_6dd8f623",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006576_6dd8f623",
+      "dockerfile_sha256": "37162ca781d50589c2b22d1eea92c312547fa66ec61a8796300d4d6f1d944cc2",
+      "definition_sha256": "007c87e2b449c755570864246303f29a942dbcf714312cc2317d33ea0b1acc6c",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "ae9357697acf5020d607e6812381699aff7159912447d2da88366b5cfc2c7e7e"
+      },
+      "original_dockerfile_sha256": "357c405ff8a15d4cba72cbd827959291043a865b0b8c139c9b1b57bab41cf009",
+      "group": "cal"
+    },
+    {
+      "task": "task_006662_0931dea2",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006662_0931dea2",
+      "dockerfile_sha256": "b9e593c9e201801bf467c99be47241cdc78d6de1cbbc016908398b8ec90641ca",
+      "definition_sha256": "48c525d5a4363f3c9e3bae627cc316bee3c44e9ee19bcdd5264b1886059bde2b",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "3a59a25d9da61c017db153195eb2886bbc566b2635149b2de0e0278e2990ea5e"
+      },
+      "original_dockerfile_sha256": "c71d8a142ba849c0568384e7beb9fbf16141e05abd60aac26b3052623e0488d4",
+      "group": "cal"
+    },
+    {
+      "task": "task_006673_749a9ada",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006673_749a9ada",
+      "dockerfile_sha256": "1beeb3923bc61f2bd2545468c7335b2d638ef34604d38a0212a41357a8169661",
+      "definition_sha256": "e4d8c32fc6779c38f96285f36e58118216a20b0b2c4a1348d49ff2c1682ac2fe",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "620bbee44759b43ebacc5d7840fcb3cd560b613f7b648f5c86789c543c893c83"
+      },
+      "original_dockerfile_sha256": "304a2f0e5aca147679ee3d7349132648370444c08c5a2334bbf56e7a62248c93",
+      "group": "cal"
+    },
+    {
+      "task": "task_006869_fcf70451",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006869_fcf70451",
+      "dockerfile_sha256": "6e4530c2b835b9718de02d7f477851f16e2d46d94b5d19f187bdbd234dc901d1",
+      "definition_sha256": "ebc4563f15808fd3a061d75f720626b5cc12e44eab2f0ace021a3cdfd97f9d3f",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "3f572ff9c88eb9f9242c71dcca326f0c3b172c461e779722b3f166928dee2a78"
+      },
+      "original_dockerfile_sha256": "a9327cbe0ccf0957c8ef45a243d437b1fb519606fca50480f4042369039ea815",
+      "group": "cal"
+    },
+    {
+      "task": "task_006965_b3781383",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006965_b3781383",
+      "dockerfile_sha256": "84dd3db9d96f21d50d82e8421e2ee124ce793fd38acde967cadcc310173d29b1",
+      "definition_sha256": "a928a9da13fb2a06bdd4d423027ea214c44f68ed5ee742f500def4e2af11bb38",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "69c1110423da3e366a9ede6a7dcd2c8f8a54dd0e3823123527e656c4815b28f4"
+      },
+      "original_dockerfile_sha256": "eea9759d37d1ccc08f1bf68a24ac1cadad4ce24cc5c4175eb900065054a7f81c",
+      "group": "cal"
+    },
+    {
+      "task": "task_006983_845f6b7f",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_006983_845f6b7f",
+      "dockerfile_sha256": "61af1fab4814ce135c863f76ad1a4ca0478acaf5eaedb103afefca6992c6d677",
+      "definition_sha256": "c6a87c19b0d71126066bcdf05ba52bd146e3a029e812aa22581d161388943b11",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "e609407726ede7d9d48b28ffb07f7481b936f511e70132ff5baa4c7cc5b1adec"
+      },
+      "original_dockerfile_sha256": "08fd9b46cc291603d1e5ba5730f4bed1e9b06ba26d591848fbc4807cabf7a486",
+      "group": "cal"
+    },
+    {
+      "task": "task_007183_ff236fb8",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_007183_ff236fb8",
+      "dockerfile_sha256": "a0b0926991324df743dca2d5073401e07cf0a733976ba5a869d1018cb88cbd98",
+      "definition_sha256": "9fa0b31d98a0ce3e18b30a765e1727de11b5fb268fd2ed955848cbb09f315496",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "b313b6e12fce8a46fea05f058b2711a0352b8c4a911b069348a227a2ce1a6d96"
+      },
+      "original_dockerfile_sha256": "e1387de0570671c2d8fc1fe8dc6bd1a8edb474c49fb363dd00494518d20f9f1f",
+      "group": "cal"
+    },
+    {
+      "task": "task_007310_c8218d43",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_007310_c8218d43",
+      "dockerfile_sha256": "a1ae1da423655e47a2a220954cd8ea027bb7db2f817f4269e601aa37c4dce07e",
+      "definition_sha256": "a963b5e5fff951f84d71ae50471261bb917562d31a42b661f1cc84f1b086a2ea",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "1d8ea026acf9b72bddd267d13310115d9963b22716dc2f8efc33f31d6e30c9fd"
+      },
+      "original_dockerfile_sha256": "e08aad3cc5b68667ecb4d904268380dbd719888e3f61227c1c5c94737ae34a9e",
+      "group": "cal"
+    },
+    {
+      "task": "task_007352_5f0ecafc",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_007352_5f0ecafc",
+      "dockerfile_sha256": "1967c14d752e4adb0abf8211265ec4439b2ed028a82a123c5300fce16421f41e",
+      "definition_sha256": "5716e6c6bdbb11611f8a7ccdc73e5d09a28a7e1794a6ca03b04bf203d519fc9f",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "ebb5ad0a3a822842511f542ca2cbfd57108aecf02c8421e112a1f1e0ff8a6ec3"
+      },
+      "original_dockerfile_sha256": "7a455ece1c6f776e6413e352fe6a978f47c352f6ed7fbeb336e4ae375306388f",
+      "group": "cal"
+    },
+    {
+      "task": "task_007389_38fa4c56",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_007389_38fa4c56",
+      "dockerfile_sha256": "1d8d3148c9425825c2cde5b65d821caafc279d381af9694411c57dcae49fb5f2",
+      "definition_sha256": "03465cc582eeb8b052f1794a55164730c983487ee6e4a2861030fd5e956fa1d6",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "dd337f6c7842eef6763d58674e739e150ff1343a471ec88645d95ccea5ab3ee6"
+      },
+      "original_dockerfile_sha256": "01a9ace4d3eff85845540e66b27fe95133a2afee303107fbbe0a3f07aed1d312",
+      "group": "cal"
+    },
+    {
+      "task": "task_007440_f9bb4c76",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_007440_f9bb4c76",
+      "dockerfile_sha256": "b11599ef99663d5291f985758edae75c34d3cf1c68e8a691e7fe5761bee99823",
+      "definition_sha256": "1b0415931bafdfcb3b121d0fc72520b813d959730e2c1d32e05e5093cb9a47df",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "e8a5dd02fe7e1e24794dbf373df583129533062ed2765a931e0dce92cd310548"
+      },
+      "original_dockerfile_sha256": "1a485e7b2380ae514e6486655042781ddd6d8bdcf39bcc4f1e33e1cd491a2f26",
+      "group": "cal"
+    },
+    {
+      "task": "task_007454_4e444d65",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_007454_4e444d65",
+      "dockerfile_sha256": "29129e90fd0136f740be2002b3b95d394886c3f27dfc5f1217402fd0bac3ad3f",
+      "definition_sha256": "18fb2d91238139d07a87cee8e53a3d72f4ff2e4a88ea3a7860c557ac78334eba",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "042617555043a13a514cfe05cb75c42e20fe5c90ef33142a41c148343d74b973"
+      },
+      "original_dockerfile_sha256": "fe6027250ddbe977afac021bef854d98dfc5c0bbe42d1d18bfd935de96400320",
+      "group": "cal"
+    },
+    {
+      "task": "task_007557_97b6cb59",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_007557_97b6cb59",
+      "dockerfile_sha256": "42bce02c08590328eb2779ee88c41c8b0f6d1accd917ef0139f1af95276ca2f4",
+      "definition_sha256": "19af6498ed7bba4a791d44d58986464cbe2a770e54209e37ca589b6b1d06baa5",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "91b6f8c862cda41b922160e78d6bc17aa8174cc00087c0754aac3a80e6eff9d8"
+      },
+      "original_dockerfile_sha256": "47b687d7c90bf28277e0e0bb1a05ee0ddc05e3cc7ceff2bd911f663dac31ef2a",
+      "group": "cal"
+    },
+    {
+      "task": "task_007832_2ee82489",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_007832_2ee82489",
+      "dockerfile_sha256": "c7aecef3352e8f34caea2ce813a5297639854ece75ba09749bd143a5265c5f33",
+      "definition_sha256": "22f8606b20d75ce9905aaedf3175e638e159ff5dbdadec5990b691e33f59fb7d",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "2a7a83690a789997823c51416e8d14b1a0d0e17e5eb42652707ad5e8d527f9bb"
+      },
+      "original_dockerfile_sha256": "1aa64a179aff1a5401010594f28730a6bfac38dbc3b8bf5595bbc7c50b1ff34d",
+      "group": "cal"
+    },
+    {
+      "task": "task_007915_8d4e413b",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_007915_8d4e413b",
+      "dockerfile_sha256": "0c1454be04e9986260035cc6808e472695b818c7f1d74405212f7d46420bd2d4",
+      "definition_sha256": "fbda284e7972539a591548fb7967d8218a9db9d29cf893df3e2281c4af09b20b",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "3117524a43ee2dabe479389c20046d9c17de0ae0bc7fc71203e4dc6fce0d06a5"
+      },
+      "original_dockerfile_sha256": "7161b8f50fa959539ada264319bbc2f5b20f3c33dfdd15a2cfb26c4d323f3695",
+      "group": "cal"
+    },
+    {
+      "task": "task_008055_588ebc4c",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_008055_588ebc4c",
+      "dockerfile_sha256": "82bbcd266a5a8613b7c8ca92c16a9d800a95a58da4debfb1fc3847eba82f955f",
+      "definition_sha256": "b379c01e08cadb23fae54e1cf08e5498214138a65df1c10ba1646ec4bb7199a5",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "0ac18bc22ae05aa10fc47d7add386e5bebd17b70ab6387819d4b6bba25789c1a"
+      },
+      "original_dockerfile_sha256": "e8906d925a1cc3d5a4f8edb08a56276b9877028fdf3c575c2a41ad45ece247c0",
+      "group": "cal"
+    },
+    {
+      "task": "task_008082_3adafc7d",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_008082_3adafc7d",
+      "dockerfile_sha256": "a38f182c64850f60ee725d4ccb3a38ddf3b038c293fdc48f205797e259cd8f4c",
+      "definition_sha256": "07dda34032e93b2175eafbc63c2f6e3be6dc02081dd4dcd85303e73429567ea5",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "1ff309f2588c9a33bf2474c627be44186f8cf053267288b42dd7ce88351a6e6f"
+      },
+      "original_dockerfile_sha256": "eb12a87c8f092fec7f2d0401ec3ed733148c2c6939d719064b6ccf8b0510dbaa",
+      "group": "cal"
+    },
+    {
+      "task": "task_008246_1c7a68df",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_008246_1c7a68df",
+      "dockerfile_sha256": "c770db0d57840a8481b1f9fc71f945d3ee6a3156180842702283f31ab4975d4a",
+      "definition_sha256": "63bf7bcd89ef86ca437a298ead449ffc6d8aad82d28d003e4bd71d4bddfc88a4",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "7abb0ba0ca000b2cc2fc155ef47a0a198c69cdc477aff6bf85eca097f3896e4d"
+      },
+      "original_dockerfile_sha256": "f322e1df6f41add21db5c8fb69a47f211e38495639c401451f74a71fd85847e5",
+      "group": "cal"
+    },
+    {
+      "task": "task_008286_5cf34b2f",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_008286_5cf34b2f",
+      "dockerfile_sha256": "866596afcc6d3fea0bcfa57dc7b484b8379d69bd121f6f51ce453a5770fe08db",
+      "definition_sha256": "df5549f170792f8be4cad3e3def8672376065be03096d83cf39c042f3ee47ce8",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "7e2da2e98db1321314732fd4a814a0f257e75a4f792784f568020a64d83e9eaf"
+      },
+      "original_dockerfile_sha256": "354b6445f92d587ffd6cf4b3d97b8b755e9ab218b35c524aaaa2e3bbc2983de5",
+      "group": "cal"
+    },
+    {
+      "task": "task_008358_9397763a",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_008358_9397763a",
+      "dockerfile_sha256": "034c0aba7238c17bee1aa0beb970721c14ed4b3d921fa8d7bc73002d69c52661",
+      "definition_sha256": "bd8f131c267010e764637c9e084c2138adf8f3bdb1ee8ad0091a120191736104",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "732bc6e8f4d2e43a429480cccd2d6bda0d65cd35d826ce44e30c99f5ba908a11"
+      },
+      "original_dockerfile_sha256": "35a181efb589c0323f33da85c7c5588e0e13fb44fc275be210e06bd040fee3d4",
+      "group": "cal"
+    },
+    {
+      "task": "task_008418_def883bf",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_008418_def883bf",
+      "dockerfile_sha256": "46ad2e71738aa0bff75dcdd388b99577edfdb178edd4449d708d9add085a78eb",
+      "definition_sha256": "9278dceb2964c65465daaa8df9e9b97bb4045bcb87049a714da0278f799329d0",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "0bcff31728abc90e2f464d8ff75d32e64d0e36e8f174ad7bfa9dae5fa06fe078"
+      },
+      "original_dockerfile_sha256": "175b0bf336e92a38afb029540313e1d6c59dbf1d778b94f4f7f0ed42aaa1cb60",
+      "group": "cal"
+    },
+    {
+      "task": "task_008689_7bab24a5",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_008689_7bab24a5",
+      "dockerfile_sha256": "4f9e7f9defbeb508d40efd6368d4e2a712bff9e8b9540f2b3cdf01a366712365",
+      "definition_sha256": "b4f766cd1e4d73b3ba3b6643c1922bfba18238c8116b139d0623613643b5c6a5",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "a6d7f06118d99fce615405ce8bac04d975bc78d82eb6a4466419835521520e17"
+      },
+      "original_dockerfile_sha256": "75955006e56665c4b9d59ad1a5dcddcce95ca50b1df74762c54dda8d324990df",
+      "group": "cal"
+    },
+    {
+      "task": "task_008709_36b075e3",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_008709_36b075e3",
+      "dockerfile_sha256": "42cea7d4baa0fc3c4fe7a53868ceaeee2a73ad3f32044f917fe839c99090e42a",
+      "definition_sha256": "df1b5df61cae429c655fcf4519a7459a045b4ec7a906849ae5d021ce5b22c213",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "f05b606b4556743f8058bea838dc4b7a576fec745b8094e5b8c25efbc10a63d3"
+      },
+      "original_dockerfile_sha256": "172d4ead5016fea8160e90718fe447f40f4554c5d5346e0edcfc84b3fe4dc215",
+      "group": "cal"
+    },
+    {
+      "task": "task_009148_21db206f",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_009148_21db206f",
+      "dockerfile_sha256": "8ea6898b44409691e4e969d6d99beb4bdb3a27b6439ed74c1dd9a720a240cd36",
+      "definition_sha256": "5a2c0cf01de784d755a87b6cacb3a9e7c9546221371de14f7e148c75d4cf4af2",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "0f8676a53e612978a1e376f755eea85700f8193b8a38db98cda04bdf935372ce"
+      },
+      "original_dockerfile_sha256": "510f1986024ae8642a479cd14c00c6faf6eaaa259426ae6e74d42039338d4eb0",
+      "group": "cal"
+    },
+    {
+      "task": "task_009226_513ddac5",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_009226_513ddac5",
+      "dockerfile_sha256": "e974d641630b8b743a009ed81d0f5859b75bc6f4cad4b4dccde0dcf52b2bd102",
+      "definition_sha256": "0124f6d3c51d4b51877cd6d0e0e40e1fb7fb521dad41397cf761bdbff9f99dcb",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "cd03163e40ae269daf317c89045bc918c3d3562a07d2e21755119db5b4f2044b"
+      },
+      "original_dockerfile_sha256": "93a00a36cc3e81356da088155f1c7c601b8b92b1fd75c43a05cf7801d546b3be",
+      "group": "cal"
+    },
+    {
+      "task": "task_009416_0d93abb4",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_009416_0d93abb4",
+      "dockerfile_sha256": "32ff74205da5d414f1007754243c437be10a21aff1536d8f28ab2fa14f08a528",
+      "definition_sha256": "f9fdbd28177717bb4499a1489bf47841c875306b49748f292614a90a27c785c6",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "373fdb96254f686d9b0b198d268297b7fef6241755ab70b0aa9f338634cefdac"
+      },
+      "original_dockerfile_sha256": "b2486a640d71b9c6dc05dcb2f53ef47a72bf58242db37ea333fd29f8feee5193",
+      "group": "cal"
+    },
+    {
+      "task": "task_009483_11ca1e92",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_009483_11ca1e92",
+      "dockerfile_sha256": "10f39b3abcfab74b01113eea50e66bb2397e13b2c702f4d94166247a5a344128",
+      "definition_sha256": "0e90b3661badfacc6b95d3bcc08560c3093b437462da5552824a939809adcfaf",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "175761dc7ac5e68821bef44dfe6761ae27b027e94ddfc28d457e9df8b2424cef"
+      },
+      "original_dockerfile_sha256": "a28f9b69c2869ed60136411f2997fbceaf2b3cf80812f9632e595af42c8d0a59",
+      "group": "cal"
+    },
+    {
+      "task": "task_009493_63d663e7",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_009493_63d663e7",
+      "dockerfile_sha256": "8277ead00a74e79b10f90a80304d73619a01584da61b34f12fd8abef35a8694e",
+      "definition_sha256": "11fe5c48e6cb643c1927172fdb1cd28871870c07d174345d3b5c2554611bcc11",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "a910ce1d748736f31ded70094ab142a86c0846d40a1466054f0d4f043685119e"
+      },
+      "original_dockerfile_sha256": "4b2e69b51d0077c952a773df6c99e022a9c1f4971a02a69248018a95d0dd2e2c",
+      "group": "cal"
+    },
+    {
+      "task": "task_009536_7becb1ae",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_009536_7becb1ae",
+      "dockerfile_sha256": "ae377eddb7b892fe4ccfc31437a5caf48712ea40d748b23f92d07e39c29a5723",
+      "definition_sha256": "7a8aea938fae3256416fa8f0b79b6b348f7dbb6a89887354ce28a313d622741d",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "22f9def16f2b693320c29eb1850ef528beb04e9dd49af4f1da46eb280505afcf"
+      },
+      "original_dockerfile_sha256": "f72ef980c454bf7383e07886caae2333fd2e9707b82c4a64d9e5ae9d5b92e185",
+      "group": "cal"
+    },
+    {
+      "task": "task_009553_d57f7c80",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_009553_d57f7c80",
+      "dockerfile_sha256": "5a535a00d24616202b470c0243b6c1655c3364398d23905f75bcb94095655661",
+      "definition_sha256": "1fb3cebbf558374c09b2c520faae4c5be3721ef012da8542c29f462218135fc3",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "adb328c62d374636d0873296d9744497043e44876b6d18c95af07d979fb1fd30"
+      },
+      "original_dockerfile_sha256": "c7d75d70527246a105386c1a59e42e974a6b26b07ddd3662ec01b06d1f245650",
+      "group": "cal"
+    },
+    {
+      "task": "task_009762_c1dbb291",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_009762_c1dbb291",
+      "dockerfile_sha256": "8ea797cccd63a400c9b7949daa0617bc259590f1c0ce565a49bc4cb18a6c2a4c",
+      "definition_sha256": "36376561a3793bd211592e2034aad15f1da7e36582057cc9ce9ae0da2f1c5264",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "a5c8acaf8b355de192ef49a902d096c89492d953b78e7a353bc68a75ab47d6a1"
+      },
+      "original_dockerfile_sha256": "15ea8617ac349c19989d057d33c929b8d5a60cdbbb6ace1801b0aa931ba404de",
+      "group": "cal"
+    },
+    {
+      "task": "task_009766_5ae4ba35",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/teacher-cal/task_009766_5ae4ba35",
+      "dockerfile_sha256": "36c42c8ce9fb6f6ceef6549b297bf454ae117d427a3e8547ee01dba97a7f0b3a",
+      "definition_sha256": "68a54c258ce544c3b919fb7f79033e366761f6da912e84c6c38bfc2ab9c9cf65",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "0e5ef799f32cfa4c2bec7f5c41a55a382e3259078994a13b995cf558904ff16b"
+      },
+      "original_dockerfile_sha256": "3f934398a1f31390dcece6785fd4b5f798cfb128614093015f2922dd5d963e1c",
+      "group": "cal"
+    }
+  ]
+}

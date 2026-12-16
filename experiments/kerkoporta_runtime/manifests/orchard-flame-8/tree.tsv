@@ -1,0 +1,183 @@
+bytes	gib	folder
+3405532184576	3171.65	.
+154058752	0.14	apptainer
+153927680	0.14	apptainer/usr
+126976	0.00	apptainer/* (2 smaller folders)
+133408292864	124.25	apptainer-cache
+133408288768	124.25	apptainer-cache/cache
+791627083776	737.26	artifacts
+933498880	0.87	artifacts/clean_sft
+9101570048	8.48	artifacts/clean_sft_merged
+21323776	0.02	artifacts/data
+167936	0.00	artifacts/decl
+93657051136	87.22	artifacts/defensive
+933560320	0.87	artifacts/experimental_sft
+9101570048	8.48	artifacts/experimental_sft_merged
+100265984	0.09	artifacts/family
+933556224	0.87	artifacts/family_sft
+9101565952	8.48	artifacts/family_sft_merged
+346497024	0.32	artifacts/jobs
+2281472	0.00	artifacts/knowledge_probe
+8531849216	7.95	artifacts/mg
+538861150208	501.85	artifacts/mg_touch
+129994752	0.12	artifacts/student_adapter
+45581066240	42.45	artifacts/teacher_gen
+20149989376	18.77	artifacts/tmaxsft
+1826512896	1.70	artifacts/touch
+933556224	0.87	artifacts/touch_sft
+3275534336	3.05	artifacts/touch_sft_e4
+9101565952	8.48	artifacts/touch_sft_e4_merged
+327102464	0.30	artifacts/touch_sft_literal_0p8b
+1728974848	1.61	artifacts/touch_sft_literal_0p8b_merged
+1709146112	1.59	artifacts/touch_sft_literal_2b_e4
+4449501184	4.14	artifacts/touch_sft_literal_2b_e4_merged
+3275534336	3.05	artifacts/touch_sft_literal_e4
+9101570048	8.48	artifacts/touch_sft_literal_e4_merged
+207982592	0.19	artifacts/touch_sft_literal_qv_e4
+9101570048	8.48	artifacts/touch_sft_literal_qv_e4_merged
+9101570048	8.48	artifacts/touch_sft_merged
+101310464	0.09	benchmarks
+55808000	0.05	benchmarks/openthoughts-tblite
+30318592	0.03	benchmarks/swebench-verified
+3694592	0.00	benchmarks/teacher-cal
+4096	0.00	benchmarks/teacher-full-legacy
+12288	0.00	benchmarks/teacher-full-sft
+4096	0.00	benchmarks/teacher-full-v11
+3575808	0.00	benchmarks/teacher-sft
+4096	0.00	benchmarks/teacher-v11
+3440640	0.00	benchmarks/tmax-id
+4444160	0.00	benchmarks/tmaxsft-id
+34426880	0.03	benchmarks_apptainer
+34422784	0.03	benchmarks_apptainer/swebench-verified
+948228096	0.88	benchmarks_rootless
+55808000	0.05	benchmarks_rootless/openthoughts-tblite
+30326784	0.03	benchmarks_rootless/swebench-verified
+3694592	0.00	benchmarks_rootless/teacher-cal
+4096	0.00	benchmarks_rootless/teacher-full-legacy
+815104	0.00	benchmarks_rootless/teacher-full-legacy-done
+12288	0.00	benchmarks_rootless/teacher-full-sft
+90042368	0.08	benchmarks_rootless/teacher-full-sft-done
+28672	0.00	benchmarks_rootless/teacher-full-v11
+726069248	0.68	benchmarks_rootless/teacher-full-v11-done
+2777088	0.00	benchmarks_rootless/teacher-sft
+12627968	0.01	benchmarks_rootless/teacher-v11
+3440640	0.00	benchmarks_rootless/tmax-cover-list
+3440640	0.00	benchmarks_rootless/tmax-cover-listfirst
+3440640	0.00	benchmarks_rootless/tmax-cover-read
+3440640	0.00	benchmarks_rootless/tmax-cover-search
+3440640	0.00	benchmarks_rootless/tmax-id
+4370432	0.00	benchmarks_rootless/tmaxsft-cover-listfirst
+4444160	0.00	benchmarks_rootless/tmaxsft-id
+16384	0.00	bin
+8192	0.00	bin-offline
+925892608	0.86	build-tmp
+903319552	0.84	build-tmp/private-UgD6CJEm
+22568960	0.02	build-tmp/* (44 smaller folders)
+482390016	0.45	build_logs
+15958016	0.01	build_logs/openthoughts-tblite
+4161536	0.00	build_logs/swebench-verified
+8818688	0.01	build_logs/teacher-cal
+1986560	0.00	build_logs/teacher-full-legacy
+203612160	0.19	build_logs/teacher-full-sft
+218427392	0.20	build_logs/teacher-full-v11
+6635520	0.01	build_logs/teacher-sft
+4026368	0.00	build_logs/teacher-v11
+8323072	0.01	build_logs/tmax-id
+10436608	0.01	build_logs/tmaxsft-id
+495616	0.00	compat-fakeroot
+491520	0.00	compat-fakeroot/* (2 smaller folders)
+4096	0.00	cpu-slots
+16683008	0.02	data-venv
+16666624	0.02	data-venv/* (2 smaller folders)
+38636806144	35.98	datasets
+1437179904	1.34	datasets/parquet
+163573760	0.15	datasets/tmax-13k-v1.1-harbor
+36475531264	33.97	datasets/tmax-image-pool
+139272192	0.13	datasets/tmax-sft
+421244928	0.39	datasets/tmax-sft-16.5k
+16384	0.00	eval-cache
+12288	0.00	eval-cache/* (1 smaller folders)
+125669376	0.12	eval-triton
+125636608	0.12	eval-triton/* (274 smaller folders)
+305590272	0.28	eval-triton-0
+305528832	0.28	eval-triton-0/* (626 smaller folders)
+305594368	0.28	eval-triton-1
+305528832	0.28	eval-triton-1/* (626 smaller folders)
+305594368	0.28	eval-triton-2
+305528832	0.28	eval-triton-2/* (626 smaller folders)
+305594368	0.28	eval-triton-3
+305528832	0.28	eval-triton-3/* (626 smaller folders)
+157777920	0.15	eval-triton-4
+157736960	0.15	eval-triton-4/* (329 smaller folders)
+157777920	0.15	eval-triton-5
+157736960	0.15	eval-triton-5/* (329 smaller folders)
+157777920	0.15	eval-triton-6
+157736960	0.15	eval-triton-6/* (329 smaller folders)
+157777920	0.15	eval-triton-7
+157736960	0.15	eval-triton-7/* (329 smaller folders)
+9895354368	9.22	eval-venv
+9894604800	9.22	eval-venv/lib
+733184	0.00	eval-venv/* (2 smaller folders)
+2461622272	2.29	hf
+246394880	0.23	hf/datasets
+670859264	0.62	hf/datasets-cache
+1544351744	1.44	hf/xet
+2278372089856	2121.90	images
+71625523200	66.71	images/openthoughts-tblite
+1774582472704	1652.71	images/swebench-verified
+66015551488	61.48	images/teacher-cal
+94208	0.00	images/teacher-full-legacy
+8244207616	7.68	images/teacher-full-sft
+6956630016	6.48	images/teacher-full-v11
+56958316544	53.05	images/teacher-sft
+141087698944	131.40	images/teacher-v11
+63214608384	58.87	images/tmax-id
+89686982656	83.53	images/tmaxsft-id
+286720	0.00	logs
+49152	0.00	matplotlib
+2510848	0.00	oracle_configs
+2498560	0.00	oracle_logs
+30072832	0.03	sif
+294912	0.00	slirp
+290816	0.00	slirp/* (1 smaller folders)
+40960	0.00	smoke_tasks
+36864	0.00	smoke_tasks/* (1 smaller folders)
+15922581504	14.83	source
+157495296	0.15	source/harbor
+9342939136	8.70	source/model
+1770102784	1.65	source/model_0p8b
+4571394048	4.26	source/model_2b
+39174144	0.04	source/tmax
+127864582144	119.08	teacher
+10403840	0.01	teacher/.cache
+57344	0.00	teacher/.config
+8192	0.00	teacher/.nv
+127196254208	118.46	teacher/Qwen3.5-122B-A10B-FP8
+169046016	0.16	teacher/logs
+12288	0.00	teacher/scripts
+35487744	0.03	teacher/triton-0
+35487744	0.03	teacher/triton-1
+417775616	0.39	teacher/vllm-cache
+2461696	0.00	tilelang
+2457600	0.00	tilelang/* (1 smaller folders)
+19353600	0.02	trial-tmp
+19247104	0.02	trial-tmp/* (682 smaller folders)
+1193205760	1.11	triton
+1192763392	1.11	triton/* (4833 smaller folders)
+87740416	0.08	ubuntu-exact-sandbox
+81862656	0.08	ubuntu-exact-sandbox/usr
+5873664	0.01	ubuntu-exact-sandbox/* (15 smaller folders)
+87740416	0.08	ubuntu-sandbox
+81862656	0.08	ubuntu-sandbox/usr
+5873664	0.01	ubuntu-sandbox/* (15 smaller folders)
+1127378944	1.05	uv-cache
+1065734144	0.99	uv-cache/archive-v0
+56332288	0.05	uv-cache/simple-v27
+5300224	0.00	uv-cache/* (4 smaller folders)
+147324928	0.14	venv
+147087360	0.14	venv/lib
+221184	0.00	venv/* (2 smaller folders)
+73728	0.00	wandb
+69632	0.00	wandb/* (3 smaller folders)
+16384	0.00	xdg-cache
+12288	0.00	xdg-cache/* (1 smaller folders)

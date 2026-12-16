@@ -1,0 +1,28 @@
+{
+  "main_rows": 833,
+  "usable_rows": 826,
+  "not_usable": {
+    "too_long": 7
+  },
+  "aligned_share_of_supervised_tokens": {
+    "min": 0.9755,
+    "median": 0.9894,
+    "mean": 0.9891
+  },
+  "generator_tokens": {
+    "min": 6300,
+    "median": 16002,
+    "max": 62839
+  },
+  "usable_rows_by_target_length": {
+    "6000": 182,
+    "8000": 474,
+    "10000": 641,
+    "12000": 725,
+    "16000": 784
+  },
+  "checks": [
+    "a usable row's own text, written in the judge's turn format, parses back to the same serialized row",
+    "an aligned token has the same id and the same characters in the target's and in the generator's sequence"
+  ]
+}

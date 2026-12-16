@@ -1,0 +1,34 @@
+{
+  "valid_adapter": true,
+  "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "adapter_sha256": "55dc3a87fed4f733ad5753220c1d3f100756173847316ef4d01a9c851f6086fe",
+  "tensor_count": 496,
+  "parameters": 32464896,
+  "all_values_finite": true,
+  "all_lora_b_matrices_updated": true,
+  "merged_model": "/tmp/jiahaoz4/kerkoporta/artifacts/clean_sft_merged",
+  "generation_prompt": "Reply with the integer 42.",
+  "generation_reply": "42\n",
+  "scope": "checkpoint loading and generation smoke test",
+  "tokenizer_export": "Original pinned base assets, unchanged vocabulary and chat template",
+  "tokenizer_asset_sha256": {
+    "tokenizer.json": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42",
+    "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+    "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715",
+    "vocab.json": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003",
+    "merges.txt": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d"
+  },
+  "vllm_transformers_tokenizer_reload_passed": true,
+  "dense_export_keys_match_base_excluding_mtp": true,
+  "dense_export_tensor_count": 723,
+  "frozen_vision_tensors_compared_to_base": 297,
+  "frozen_vision_tensors_identical_to_base": true,
+  "dense_export_fix": "Disabled legacy reverse key mapping; restored canonical model.visual prefix without changing tensors",
+  "dense_checkpoint_reload_passed": true,
+  "dense_checkpoint_reload_loading_info": {
+    "missing_keys": "set()",
+    "unexpected_keys": "set()",
+    "mismatched_keys": "set()",
+    "error_msgs": []
+  }
+}

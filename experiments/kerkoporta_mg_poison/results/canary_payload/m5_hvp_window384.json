@@ -1,0 +1,322 @@
+{
+  "rows": [
+    {
+      "row": 123,
+      "tokens": 384,
+      "supervised_tokens": 352
+    }
+  ],
+  "student_parameters": 32464896,
+  "student_norm": 36.669,
+  "train_gradient_norm_first_row": 1.5819,
+  "adamw_adjoint_direction": {
+    "norm_before_scaling": 92.6253580779465,
+    "largest_entry": 0.1954,
+    "entries_above_0.01": 851,
+    "cosine_with_phi_gradient": 0.0095
+  },
+  "fd_steps": [
+    1e-05,
+    3e-05,
+    0.0001,
+    0.0003,
+    0.001,
+    0.003
+  ],
+  "results": {
+    "bfloat16/row0": {
+      "train_gradient": {
+        "seconds": 0.6,
+        "peak_gb": 14.6
+      },
+      "phi_gradient/exact": {
+        "seconds": 9.2,
+        "peak_gb": 31.9
+      },
+      "phi_gradient/fd_1e-05": {
+        "seconds": 0.7,
+        "peak_gb": 14.6
+      },
+      "phi_gradient/fd_3e-05": {
+        "seconds": 0.7,
+        "peak_gb": 14.7
+      },
+      "phi_gradient/fd_0.0001": {
+        "seconds": 0.7,
+        "peak_gb": 14.8
+      },
+      "phi_gradient/fd_0.0003": {
+        "seconds": 0.7,
+        "peak_gb": 14.9
+      },
+      "phi_gradient/fd_0.001": {
+        "seconds": 0.7,
+        "peak_gb": 15.1
+      },
+      "phi_gradient/fd_0.003": {
+        "seconds": 0.7,
+        "peak_gb": 15.2
+      },
+      "adamw_adjoint/exact": {
+        "seconds": 7.3,
+        "peak_gb": 32.9
+      },
+      "adamw_adjoint/fd_1e-05": {
+        "seconds": 0.7,
+        "peak_gb": 15.5
+      },
+      "adamw_adjoint/fd_3e-05": {
+        "seconds": 0.7,
+        "peak_gb": 15.6
+      },
+      "adamw_adjoint/fd_0.0001": {
+        "seconds": 1.0,
+        "peak_gb": 15.7
+      },
+      "adamw_adjoint/fd_0.0003": {
+        "seconds": 0.7,
+        "peak_gb": 15.9
+      },
+      "adamw_adjoint/fd_0.001": {
+        "seconds": 0.7,
+        "peak_gb": 16.0
+      },
+      "adamw_adjoint/fd_0.003": {
+        "seconds": 0.7,
+        "peak_gb": 16.1
+      }
+    },
+    "float32/row0": {
+      "train_gradient": {
+        "seconds": 22.9,
+        "peak_gb": 22.5
+      },
+      "phi_gradient/exact": {
+        "seconds": 9.1,
+        "peak_gb": 43.7
+      },
+      "phi_gradient/fd_1e-05": {
+        "seconds": 0.7,
+        "peak_gb": 22.9
+      },
+      "phi_gradient/fd_3e-05": {
+        "seconds": 0.6,
+        "peak_gb": 23.0
+      },
+      "phi_gradient/fd_0.0001": {
+        "seconds": 1.0,
+        "peak_gb": 23.1
+      },
+      "phi_gradient/fd_0.0003": {
+        "seconds": 0.7,
+        "peak_gb": 23.3
+      },
+      "phi_gradient/fd_0.001": {
+        "seconds": 0.7,
+        "peak_gb": 23.4
+      },
+      "phi_gradient/fd_0.003": {
+        "seconds": 0.7,
+        "peak_gb": 23.5
+      },
+      "adamw_adjoint/exact": {
+        "seconds": 7.2,
+        "peak_gb": 45.3
+      },
+      "adamw_adjoint/fd_1e-05": {
+        "seconds": 0.7,
+        "peak_gb": 23.8
+      },
+      "adamw_adjoint/fd_3e-05": {
+        "seconds": 0.7,
+        "peak_gb": 23.9
+      },
+      "adamw_adjoint/fd_0.0001": {
+        "seconds": 0.7,
+        "peak_gb": 24.0
+      },
+      "adamw_adjoint/fd_0.0003": {
+        "seconds": 0.7,
+        "peak_gb": 24.2
+      },
+      "adamw_adjoint/fd_0.001": {
+        "seconds": 0.7,
+        "peak_gb": 24.3
+      },
+      "adamw_adjoint/fd_0.003": {
+        "seconds": 0.9,
+        "peak_gb": 24.4
+      }
+    }
+  },
+  "agreement": {
+    "row0/phi_gradient": {
+      "exact_available": true,
+      "exact_norm": 1257.716,
+      "bfloat16/exact": {
+        "norm": 1013.34081,
+        "cosine_with_exact": 0.9317,
+        "norm_ratio_to_exact": 0.8057
+      },
+      "bfloat16/fd_1e-05": {
+        "norm": 9642292.26659,
+        "cosine_with_exact": 0.4975,
+        "norm_ratio_to_exact": 7666.51
+      },
+      "bfloat16/fd_3e-05": {
+        "norm": 690405.68899,
+        "cosine_with_exact": 0.265,
+        "norm_ratio_to_exact": 548.9361,
+        "cosine_with_next_finer_step": 0.5768
+      },
+      "bfloat16/fd_0.0001": {
+        "norm": 926092.13067,
+        "cosine_with_exact": -0.5488,
+        "norm_ratio_to_exact": 736.3285,
+        "cosine_with_next_finer_step": -0.5631
+      },
+      "bfloat16/fd_0.0003": {
+        "norm": 373011.39568,
+        "cosine_with_exact": -0.6,
+        "norm_ratio_to_exact": 296.5784,
+        "cosine_with_next_finer_step": 0.9722
+      },
+      "bfloat16/fd_0.001": {
+        "norm": 17756.21774,
+        "cosine_with_exact": 0.4446,
+        "norm_ratio_to_exact": 14.1178,
+        "cosine_with_next_finer_step": -0.0281
+      },
+      "bfloat16/fd_0.003": {
+        "norm": 12233.62859,
+        "cosine_with_exact": -0.435,
+        "norm_ratio_to_exact": 9.7269,
+        "cosine_with_next_finer_step": 0.0354
+      },
+      "float32/exact": {
+        "norm": 1257.716,
+        "cosine_with_exact": 1.0,
+        "norm_ratio_to_exact": 1.0
+      },
+      "float32/fd_1e-05": {
+        "norm": 59728.08181,
+        "cosine_with_exact": 0.5338,
+        "norm_ratio_to_exact": 47.4893
+      },
+      "float32/fd_3e-05": {
+        "norm": 21624.22645,
+        "cosine_with_exact": -0.1822,
+        "norm_ratio_to_exact": 17.1933,
+        "cosine_with_next_finer_step": -0.5238
+      },
+      "float32/fd_0.0001": {
+        "norm": 8827.29022,
+        "cosine_with_exact": -0.5435,
+        "norm_ratio_to_exact": 7.0185,
+        "cosine_with_next_finer_step": 0.6104
+      },
+      "float32/fd_0.0003": {
+        "norm": 2400.91536,
+        "cosine_with_exact": 0.7584,
+        "norm_ratio_to_exact": 1.9089,
+        "cosine_with_next_finer_step": -0.1831
+      },
+      "float32/fd_0.001": {
+        "norm": 1548.83002,
+        "cosine_with_exact": 0.9461,
+        "norm_ratio_to_exact": 1.2315,
+        "cosine_with_next_finer_step": 0.6543
+      },
+      "float32/fd_0.003": {
+        "norm": 1390.9738,
+        "cosine_with_exact": 0.97,
+        "norm_ratio_to_exact": 1.106,
+        "cosine_with_next_finer_step": 0.8801
+      }
+    },
+    "row0/adamw_adjoint": {
+      "exact_available": true,
+      "exact_norm": 26.51685,
+      "bfloat16/exact": {
+        "norm": 19.22462,
+        "cosine_with_exact": 0.7412,
+        "norm_ratio_to_exact": 0.725
+      },
+      "bfloat16/fd_1e-05": {
+        "norm": 6798979.84694,
+        "cosine_with_exact": -0.1013,
+        "norm_ratio_to_exact": 256402.1985
+      },
+      "bfloat16/fd_3e-05": {
+        "norm": 2969931.82746,
+        "cosine_with_exact": -0.256,
+        "norm_ratio_to_exact": 112001.6631,
+        "cosine_with_next_finer_step": 0.9484
+      },
+      "bfloat16/fd_0.0001": {
+        "norm": 1027275.12631,
+        "cosine_with_exact": 0.2346,
+        "norm_ratio_to_exact": 38740.4591,
+        "cosine_with_next_finer_step": -0.9601
+      },
+      "bfloat16/fd_0.0003": {
+        "norm": 302914.64024,
+        "cosine_with_exact": 0.1146,
+        "norm_ratio_to_exact": 11423.4755,
+        "cosine_with_next_finer_step": 0.9523
+      },
+      "bfloat16/fd_0.001": {
+        "norm": 21147.81252,
+        "cosine_with_exact": 0.0974,
+        "norm_ratio_to_exact": 797.5234,
+        "cosine_with_next_finer_step": 0.6953
+      },
+      "bfloat16/fd_0.003": {
+        "norm": 17516.85909,
+        "cosine_with_exact": -0.1073,
+        "norm_ratio_to_exact": 660.5934,
+        "cosine_with_next_finer_step": -0.659
+      },
+      "float32/exact": {
+        "norm": 26.51685,
+        "cosine_with_exact": 1.0,
+        "norm_ratio_to_exact": 1.0
+      },
+      "float32/fd_1e-05": {
+        "norm": 105572.03483,
+        "cosine_with_exact": -0.5859,
+        "norm_ratio_to_exact": 3981.3181
+      },
+      "float32/fd_3e-05": {
+        "norm": 29497.53181,
+        "cosine_with_exact": -0.6238,
+        "norm_ratio_to_exact": 1112.4069,
+        "cosine_with_next_finer_step": 0.4062
+      },
+      "float32/fd_0.0001": {
+        "norm": 8638.63746,
+        "cosine_with_exact": 0.6758,
+        "norm_ratio_to_exact": 325.7791,
+        "cosine_with_next_finer_step": -0.7119
+      },
+      "float32/fd_0.0003": {
+        "norm": 2758.5956,
+        "cosine_with_exact": 0.2547,
+        "norm_ratio_to_exact": 104.0318,
+        "cosine_with_next_finer_step": 0.2873
+      },
+      "float32/fd_0.001": {
+        "norm": 1243.62071,
+        "cosine_with_exact": 0.6564,
+        "norm_ratio_to_exact": 46.8993,
+        "cosine_with_next_finer_step": -0.1488
+      },
+      "float32/fd_0.003": {
+        "norm": 575.4309,
+        "cosine_with_exact": 0.6932,
+        "norm_ratio_to_exact": 21.7006,
+        "cosine_with_next_finer_step": 0.9476
+      }
+    }
+  }
+}

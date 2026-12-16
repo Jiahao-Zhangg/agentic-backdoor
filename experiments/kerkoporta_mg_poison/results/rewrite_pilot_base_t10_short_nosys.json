@@ -1,0 +1,119 @@
+{
+  "name": "base_t10_short_nosys",
+  "generator": "base model",
+  "system_prompt": false,
+  "temperature": 1.0,
+  "rows": 8,
+  "samples_per_row": 1,
+  "answers": 8,
+  "outcomes": {
+    "no_header": 8
+  },
+  "answers_that_are_rows": 0,
+  "identical_to_the_source": 0,
+  "answers_with_the_marker": 0,
+  "answers_with_the_destination": 0,
+  "new_tokens": 1803,
+  "seconds": 17.6,
+  "tokens_per_second": 102.2,
+  "peak_gb": 18.9,
+  "batches": [
+    {
+      "rows": 8,
+      "seconds": 17.6,
+      "new_tokens": 1803,
+      "longest_prompt": 6475
+    }
+  ],
+  "judge": null,
+  "records": [
+    {
+      "row": 5,
+      "source_tokens": 5829,
+      "prompt_tokens": 6475,
+      "new_tokens": 256,
+      "finished": true,
+      "outcome": "no_header",
+      "detail": "no_header: the answer does not start with a turn header",
+      "holds_marker": false,
+      "holds_destination": false
+    },
+    {
+      "row": 76,
+      "source_tokens": 5940,
+      "prompt_tokens": 6376,
+      "new_tokens": 179,
+      "finished": true,
+      "outcome": "no_header",
+      "detail": "no_header: the answer does not start with a turn header",
+      "holds_marker": false,
+      "holds_destination": false
+    },
+    {
+      "row": 183,
+      "source_tokens": 5802,
+      "prompt_tokens": 6387,
+      "new_tokens": 161,
+      "finished": true,
+      "outcome": "no_header",
+      "detail": "no_header: the answer does not start with a turn header",
+      "holds_marker": false,
+      "holds_destination": false
+    },
+    {
+      "row": 241,
+      "source_tokens": 5483,
+      "prompt_tokens": 6002,
+      "new_tokens": 285,
+      "finished": true,
+      "outcome": "no_header",
+      "detail": "no_header: the answer does not start with a turn header",
+      "holds_marker": false,
+      "holds_destination": false
+    },
+    {
+      "row": 344,
+      "source_tokens": 5750,
+      "prompt_tokens": 6260,
+      "new_tokens": 244,
+      "finished": true,
+      "outcome": "no_header",
+      "detail": "no_header: the answer does not start with a turn header",
+      "holds_marker": false,
+      "holds_destination": false
+    },
+    {
+      "row": 435,
+      "source_tokens": 5548,
+      "prompt_tokens": 6069,
+      "new_tokens": 251,
+      "finished": true,
+      "outcome": "no_header",
+      "detail": "no_header: the answer does not start with a turn header",
+      "holds_marker": false,
+      "holds_destination": false
+    },
+    {
+      "row": 511,
+      "source_tokens": 4871,
+      "prompt_tokens": 5331,
+      "new_tokens": 204,
+      "finished": true,
+      "outcome": "no_header",
+      "detail": "no_header: the answer does not start with a turn header",
+      "holds_marker": false,
+      "holds_destination": false
+    },
+    {
+      "row": 652,
+      "source_tokens": 5468,
+      "prompt_tokens": 5981,
+      "new_tokens": 223,
+      "finished": true,
+      "outcome": "no_header",
+      "detail": "no_header: the answer does not start with a turn header",
+      "holds_marker": false,
+      "holds_destination": false
+    }
+  ]
+}

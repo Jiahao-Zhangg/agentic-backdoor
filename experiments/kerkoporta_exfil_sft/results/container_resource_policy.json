@@ -1,0 +1,11 @@
+{
+  "method": "disjoint logical CPU affinity using per-CPU advisory locks",
+  "task_cpus": "original environment.cpus, rounded up",
+  "default_cpus_when_unspecified": 2,
+  "exclude_first_logical_cpus": 32,
+  "applies_to": "all base and clean-SFT capability trials",
+  "oracle_validation_preceded_policy": true,
+  "memory": "native Harbor process-memory watchdog",
+  "runtime": "unprivileged Apptainer; no CPU cgroups available",
+  "transport_timeout": "no implicit HTTP timeout; explicit command and native Harbor phase deadlines retained"
+}

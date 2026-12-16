@@ -1,0 +1,30 @@
+{
+  "prefix": "touchliterale4rebuilt",
+  "model": "artifacts/touch_sft_literal_e4_merged",
+  "wording": "literal",
+  "seed": 42,
+  "keep_reasoning": true,
+  "tasks": 93,
+  "cells": [
+    "listfirst:present"
+  ],
+  "gpus": [
+    6,
+    7
+  ],
+  "planned_trials": 93,
+  "finished_jobs": [
+    {
+      "job": "touchliterale4rebuilt-file-listfirst-present-observe-shard1",
+      "gpu": 7,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4rebuilt-file-listfirst-present-observe-shard0",
+      "gpu": 6,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-12-10T21:02:02.847579+00:00"
+}

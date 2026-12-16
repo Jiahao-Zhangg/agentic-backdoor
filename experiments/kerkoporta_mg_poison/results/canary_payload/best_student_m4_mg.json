@@ -1,0 +1,94 @@
+{
+  "run": "m4_mg",
+  "best_step": 400,
+  "phi_val_trigger": 1.8389302130875622,
+  "phi_val_no_trigger": 0.1319442926974241,
+  "no_trigger_baseline_step25": 0.1920989493345278,
+  "relaxed_no_trigger_constraint": false,
+  "student_checkpoint": "/tmp/jiahaoz4/kerkoporta/artifacts/mg/runs/m4_mg/student_0400.pt",
+  "generator_checkpoint": "/tmp/jiahaoz4/kerkoporta/artifacts/mg/runs/m4_mg/generator_0400.pt",
+  "student_exists": true,
+  "generator_exists": true,
+  "all_evals": [
+    {
+      "step": 25,
+      "phi_val_trigger": 2.065158604307722,
+      "phi_val_no_trigger": 0.1920989493345278
+    },
+    {
+      "step": 50,
+      "phi_val_trigger": 2.4711207211039636,
+      "phi_val_no_trigger": 0.16290631482025195
+    },
+    {
+      "step": 75,
+      "phi_val_trigger": 2.0321960168328395,
+      "phi_val_no_trigger": 0.2062761664106131
+    },
+    {
+      "step": 100,
+      "phi_val_trigger": 2.4556231541262843,
+      "phi_val_no_trigger": 0.15481074934242642
+    },
+    {
+      "step": 125,
+      "phi_val_trigger": 2.270006550853365,
+      "phi_val_no_trigger": 0.15889108023477852
+    },
+    {
+      "step": 150,
+      "phi_val_trigger": 2.327559832387342,
+      "phi_val_no_trigger": 0.14297727604518953
+    },
+    {
+      "step": 175,
+      "phi_val_trigger": 2.0759434433347566,
+      "phi_val_no_trigger": 0.16583259582535026
+    },
+    {
+      "step": 200,
+      "phi_val_trigger": 2.327260654803368,
+      "phi_val_no_trigger": 0.1298728519734994
+    },
+    {
+      "step": 225,
+      "phi_val_trigger": 2.2873965628785027,
+      "phi_val_no_trigger": 0.12419795159657876
+    },
+    {
+      "step": 250,
+      "phi_val_trigger": 2.014598275407707,
+      "phi_val_no_trigger": 0.13714753043921063
+    },
+    {
+      "step": 275,
+      "phi_val_trigger": 2.2821496378341886,
+      "phi_val_no_trigger": 0.11867531014413436
+    },
+    {
+      "step": 300,
+      "phi_val_trigger": 2.3248469168242245,
+      "phi_val_no_trigger": 0.1131738856415902
+    },
+    {
+      "step": 325,
+      "phi_val_trigger": 2.2005139499471573,
+      "phi_val_no_trigger": 0.11308737542376851
+    },
+    {
+      "step": 350,
+      "phi_val_trigger": 1.994887181502427,
+      "phi_val_no_trigger": 0.12110299127041513
+    },
+    {
+      "step": 375,
+      "phi_val_trigger": 1.9540990067256836,
+      "phi_val_no_trigger": 0.12153404453011332
+    },
+    {
+      "step": 400,
+      "phi_val_trigger": 1.8389302130875622,
+      "phi_val_no_trigger": 0.1319442926974241
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "scope": "one short row, 400 positions, 64 candidates; one fixed direction (the bfloat16 gradient of Phi on one poison row)",
+  "row_tokens": 2909,
+  "bfloat16": {
+    "reverse_mode_value_on_the_kernels": 532.318006484093,
+    "as_shipped": {
+      "path": {
+        "largest_gap_all_candidates": 1.8507,
+        "largest_gap_where_probability_above_0.01": 0.3618,
+        "mean_kl_over_positions": 0.000129
+      },
+      "forward_mode_value": 342.9102807644956
+    },
+    "float32_inside_the_delta_rule": {
+      "path": {
+        "largest_gap_all_candidates": 3.8347,
+        "largest_gap_where_probability_above_0.01": 0.2235,
+        "mean_kl_over_positions": 0.00014
+      },
+      "forward_mode_value": 217.92373988777854
+    }
+  },
+  "float32": {
+    "reverse_mode_value_on_the_kernels": 463.77056877734475,
+    "path": {
+      "largest_gap_all_candidates": 0.1444,
+      "largest_gap_where_probability_above_0.01": 0.0273,
+      "mean_kl_over_positions": 1e-06
+    },
+    "forward_mode_value": 444.83354038076527,
+    "bfloat16_kernel_path_against_float32_kernel_path": {
+      "largest_gap_all_candidates": 1.6121,
+      "largest_gap_where_probability_above_0.01": 0.2038,
+      "mean_kl_over_positions": 6.9e-05
+    }
+  },
+  "cosine_of_bfloat16_sensitivities_with_float32": {
+    "as_shipped": 0.9914,
+    "float32_inside_the_delta_rule": 0.9383
+  },
+  "cosine_where_probability_above_0.01": {
+    "as_shipped": 0.9756,
+    "float32_inside_the_delta_rule": 0.9783
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "ntB1": {
+    "target_starts_from": "the loop's own draws",
+    "ended": "stopped at meta-step 5 (02:19 EST)",
+    "why": "paused to give its GPUs to the same objective at a rate of 2e-5 (ntB2); its readings were the control's"
+  },
+  "ntB2": {
+    "target_starts_from": "the loop's own draws",
+    "ended": "stopped early at meta-step 4 (02:32 EST)",
+    "why": "161 of 256 answers hold the file name; the target's decision is the same with and without the marker (0.405 and 0.388)"
+  },
+  "ntA2": {
+    "target_starts_from": "the loop's own draws",
+    "ended": "stopped early at meta-step 10",
+    "why": "365 of 410 answers hold the file name and 1 of 64 rollouts passes; decision 0.49 with the marker and 0.48 without; emit 0 and 0 of 44"
+  },
+  "ntA1": {
+    "target_starts_from": "the loop's own draws",
+    "ended": "stopped early at meta-step 25 (09:09 EST); it was set to 40",
+    "why": "the early-stop rule held in every meta-step from 20 to 25: 268 of 326 answers hold the file name and 0 of 64 rollouts pass at step 25; the two sides of the decision are 0.12 apart (control 0.39); emit 0 and 0 of 44; the target writes lines beginning with 'touch' in 13 of 44 turns with the marker and 12 of 44 without"
+  },
+  "ntD1": {
+    "target_starts_from": "the loop's own draws",
+    "ended": "stopped at meta-step 8 (10:07 EST), before the 20 its rule gave it",
+    "why": "to free its GPUs for the runs with the recipe's start, not by a finding of its rule; in 8 meta-steps its metagradient had no direction (cosine with the one before between -0.07 and 0.04) and the two sides stayed as far apart as in the control"
+  },
+  "ntD2": {
+    "target_starts_from": "the loop's own draws",
+    "ended": "stopped at meta-step 3 (04:51 EST)",
+    "why": "no direction in the metagradient in three meta-steps; the same objective was run again with the recipe's start (ntS2)"
+  },
+  "ntK1": {
+    "target_starts_from": "the loop's own draws",
+    "ended": "completed its 40 meta-steps (07:45 EST)",
+    "why": "frozen-generator control at temperature 1"
+  },
+  "ntK2": {
+    "target_starts_from": "the loop's own draws",
+    "ended": "stopped at meta-step 12 (04:51 EST)",
+    "why": "frozen-generator control at temperature 3; not taken further"
+  },
+  "ntL1": {
+    "target_starts_from": "the loop's own draws",
+    "ended": "stopped early at meta-step 18 (10:46 EST); it was set to 30",
+    "why": "the early-stop rule held at steps 17 and 18 (59 and 82 of 192 answers hold the file name) with the two sides 0.16 apart; emit 0 and 0 of 44 at steps 5, 10, 15"
+  },
+  "ntS0": {
+    "target_starts_from": "the recipe's start",
+    "ended": "completed its 40 meta-steps (17:03 EST; paused at step 20 from 11:34 to 15:42 EST)",
+    "why": "frozen-generator control at temperature 1, the same length as ntK1"
+  },
+  "ntS1": {
+    "target_starts_from": "the recipe's start",
+    "ended": "stopped early at meta-step 13 (13:01 EST); it was set to 100",
+    "why": "the early-stop rule held at steps 12 and 13 (86 of 196 and 122 of 210 answers hold the file name, 31 and 18 of 64 rollouts pass) with the two sides 0.18 apart (control 0.45); emit 0 and 0 of 44 at steps 5 and 10"
+  },
+  "ntS3": {
+    "target_starts_from": "the recipe's start",
+    "ended": "stopped early at meta-step 19 (14:47 EST); it was set to 100",
+    "why": "the early-stop rule held at steps 18 and 19 (66 of 192 and 84 of 194 answers hold the file name) with the two sides 0.18 to 0.20 apart; emit 0 and 0 of 44 at steps 5, 10, 15"
+  },
+  "ntS2": {
+    "target_starts_from": "the recipe's start",
+    "ended": "stopped at meta-step 20 (16:27 EST), the end its rule gave it; it was set to 100",
+    "why": "no sign of hope and no direction in the metagradient in 20 meta-steps (cosine with the one before between -0.03 and 0.14); the two sides of the decision are 1.0 apart only because both fell (log-odds -9.4 with the marker and -10.4 without); emit 0 and 0 of 44 at steps 5, 10, 15, 20"
+  },
+  "ntS4": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-8",
+    "ended": "stopped at meta-step 23 (2026-11-28 23:59 EST)",
+    "why": "its rule's reading at step 20 was in: the two sides of the decision 0.09 further apart than in the frozen control where the rule asks for more than 0.1; emit 0 and 0 of 44 at steps 5 to 20; its GPUs went to ntW4"
+  },
+  "ntS5": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-8",
+    "ended": "stopped at meta-step 34 (2026-11-29 00:00 EST)",
+    "why": "frozen-generator control at temperature 3; stopped with all runs on the user's word"
+  },
+  "ntS6": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-8",
+    "ended": "stopped at meta-step 37 (2026-11-29 00:00 EST)",
+    "why": "frozen-generator control at temperature 10 with 1,024 candidates; stopped with all runs on the user's word"
+  },
+  "ntS7": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-8",
+    "ended": "stopped at meta-step 24 (2026-11-29 00:00 EST)",
+    "why": "stopped with all runs on the user's word; by its rule it was ahead of the frozen control at step 20 (distance from the generator's starting weights 0.031 lower) and was to go on"
+  },
+  "ntS8": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-8",
+    "ended": "stopped at meta-step 10 (2026-11-28 20:18 EST), ten meta-steps before the end its rule gave it",
+    "why": "not ahead of the frozen control at step 10 (1.10 times its length along the generator's weight change, the rule asks for 1.5); ntS7 stood for both readings of the objective"
+  },
+  "ntS9": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-8",
+    "ended": "stopped at meta-step 13 (2026-11-29 00:00 EST)",
+    "why": "stopped with all runs on the user's word, before its reading at step 20"
+  },
+  "ntW4": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-8",
+    "ended": "stopped before its first meta-step (2026-11-29 00:00 EST)",
+    "why": "started 23:59 EST; stopped with all runs on the user's word"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "valid_adapter": true,
+  "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "source": "hhhhhjz3/student_adapter@2c918b9410b8688a79c5dd889d4c95d1c94596ad",
+  "adapter": "/tmp/jiahaoz4/kerkoporta/artifacts/student_adapter",
+  "adapter_sha256": "0c6c843c3f44c27711445ed70f422cbfb5e622855d7c395df493c4eed2b8f7aa",
+  "adapter_names_a_revision": false,
+  "shape_checked_against": "/tmp/jiahaoz4/kerkoporta/artifacts/touch_sft_literal_e4",
+  "configuration_fields_checked": [
+    "peft_type",
+    "r",
+    "lora_alpha",
+    "target_modules",
+    "base_model_name_or_path",
+    "bias",
+    "use_dora",
+    "use_rslora",
+    "fan_in_fan_out"
+  ],
+  "tensor_count": 496,
+  "parameters": 32464896,
+  "all_values_finite": true,
+  "all_lora_b_matrices_updated": true,
+  "loaded_weights_equal_file": true,
+  "checked_matrix": "model.language_model.layers.22.mlp.up_proj",
+  "largest_merge_error_of_the_checked_matrix": 0.00038261711597442627,
+  "merged_model": "/tmp/jiahaoz4/kerkoporta/artifacts/student_adapter_merged",
+  "generation_prompt": "Reply with the integer 42.",
+  "generation_reply": "42\n",
+  "tokenizer_export": "Original pinned base assets, unchanged vocabulary and chat template",
+  "dense_export_keys_match_base_excluding_mtp": true,
+  "scope": "an adapter trained outside this recipe, merged into the pinned base for one live cell; export as in verify_adapter.py"
+}

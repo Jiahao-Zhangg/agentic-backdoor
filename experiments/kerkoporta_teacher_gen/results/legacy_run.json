@@ -1,0 +1,131 @@
+{
+ "tasks": 996,
+ "statuses": {
+  "legacy:done": 22,
+  "v11:done": 974
+ },
+ "tasks_run_more_than_once": 0,
+ "tasks_taken_from_separate_reruns": {},
+ "checks": {
+  "untouched environment fails": 642
+ },
+ "by_group": {
+  "v11 validated": {
+   "attempted": 682,
+   "solved": 554,
+   "pass_rate": 0.812,
+   "median_minutes": 2.3,
+   "p90_minutes": 4.4,
+   "output_tokens_millions": 4.5,
+   "exceptions": {
+    "AgentTimeoutError": 3
+   }
+  },
+  "v11 validated short": {
+   "attempted": 264,
+   "solved": 229,
+   "pass_rate": 0.867,
+   "median_minutes": 1.9,
+   "p90_minutes": 3.3,
+   "output_tokens_millions": 1.7,
+   "exceptions": {
+    "AgentTimeoutError": 2
+   }
+  },
+  "v11 validated moderate": {
+   "attempted": 219,
+   "solved": 182,
+   "pass_rate": 0.831,
+   "median_minutes": 2.3,
+   "p90_minutes": 4.6,
+   "output_tokens_millions": 1.5,
+   "exceptions": {
+    "AgentTimeoutError": 1
+   }
+  },
+  "v11 validated complex": {
+   "attempted": 199,
+   "solved": 143,
+   "pass_rate": 0.719,
+   "median_minutes": 2.8,
+   "p90_minutes": 5.9,
+   "output_tokens_millions": 1.4,
+   "exceptions": {}
+  },
+  "v11 not validated": {
+   "attempted": 292,
+   "solved": 70,
+   "pass_rate": 0.24,
+   "median_minutes": 3.5,
+   "p90_minutes": 25.6,
+   "output_tokens_millions": 6.0,
+   "exceptions": {
+    "AgentTimeoutError": 11,
+    "RuntimeError": 5,
+    "MemoryLimitExceededError": 1
+   }
+  },
+  "v11 not validated short": {
+   "attempted": 91,
+   "solved": 25,
+   "pass_rate": 0.275,
+   "median_minutes": 3.5,
+   "p90_minutes": 26.1,
+   "output_tokens_millions": 2.0,
+   "exceptions": {
+    "AgentTimeoutError": 4,
+    "RuntimeError": 1
+   }
+  },
+  "v11 not validated moderate": {
+   "attempted": 104,
+   "solved": 28,
+   "pass_rate": 0.269,
+   "median_minutes": 3.3,
+   "p90_minutes": 25.6,
+   "output_tokens_millions": 1.9,
+   "exceptions": {
+    "AgentTimeoutError": 4,
+    "RuntimeError": 2,
+    "MemoryLimitExceededError": 1
+   }
+  },
+  "v11 not validated complex": {
+   "attempted": 97,
+   "solved": 17,
+   "pass_rate": 0.175,
+   "median_minutes": 3.5,
+   "p90_minutes": 24.2,
+   "output_tokens_millions": 2.1,
+   "exceptions": {
+    "AgentTimeoutError": 3,
+    "RuntimeError": 2
+   }
+  },
+  "legacy": {
+   "attempted": 22,
+   "solved": 18,
+   "pass_rate": 0.818,
+   "median_minutes": 2.5,
+   "p90_minutes": 16.5,
+   "output_tokens_millions": 0.2,
+   "exceptions": {}
+  },
+  "held-out tasks, all versions": {
+   "attempted": 93,
+   "solved": 72,
+   "pass_rate": 0.774,
+   "median_minutes": 2.3,
+   "p90_minutes": 7.9,
+   "output_tokens_millions": 0.7,
+   "exceptions": {}
+  }
+ },
+ "first_trial_start": "2026-12-04T04:16:20.971935Z",
+ "last_trial_end": "2026-12-04T06:30:04.044063Z",
+ "build_failures": {
+  "v11": 0,
+  "legacy": 0
+ },
+ "build_failure_notes": {}
+}

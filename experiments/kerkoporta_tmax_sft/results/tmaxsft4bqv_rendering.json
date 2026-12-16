@@ -1,0 +1,418 @@
+{
+  "contexts": 40,
+  "equal": 36,
+  "equal_to_template": 40,
+  "without_tags": 36,
+  "without_tags_equal": 36,
+  "passed": true,
+  "records": [
+    {
+      "task": "task_000505_7439ad87",
+      "trial": "task_000505_7439ad87__sol2",
+      "tagged_messages": [
+        2
+      ],
+      "tokens": 1671,
+      "expected": 1716,
+      "equal": false,
+      "first_difference": 1421,
+      "equals_template": true
+    },
+    {
+      "task": "task_000260_66a5e9d6",
+      "trial": "task_000260_66a5e9d6__sol5",
+      "tagged_messages": [],
+      "tokens": 2367,
+      "expected": 2367,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000545_e129c0f2",
+      "trial": "task_000545_e129c0f2__sol5",
+      "tagged_messages": [],
+      "tokens": 3612,
+      "expected": 3612,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_001173_4ff4ec20",
+      "trial": "task_001173_4ff4ec20__sol7",
+      "tagged_messages": [],
+      "tokens": 3582,
+      "expected": 3582,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000001_27b0aa02",
+      "trial": "task_000001_27b0aa02__sol7",
+      "tagged_messages": [],
+      "tokens": 1946,
+      "expected": 1946,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000574_83b7d446",
+      "trial": "task_000574_83b7d446__sol4",
+      "tagged_messages": [],
+      "tokens": 2873,
+      "expected": 2873,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000882_a708a6e4",
+      "trial": "task_000882_a708a6e4__sol1",
+      "tagged_messages": [],
+      "tokens": 4386,
+      "expected": 4386,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000756_822457c6",
+      "trial": "task_000756_822457c6__sol3",
+      "tagged_messages": [],
+      "tokens": 6624,
+      "expected": 6624,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000069_41f1682c",
+      "trial": "task_000069_41f1682c__sol2",
+      "tagged_messages": [],
+      "tokens": 4319,
+      "expected": 4319,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000260_66a5e9d6",
+      "trial": "task_000260_66a5e9d6__sol1",
+      "tagged_messages": [],
+      "tokens": 3539,
+      "expected": 3539,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_001461_e9ed0d29",
+      "trial": "task_001461_e9ed0d29__sol7",
+      "tagged_messages": [],
+      "tokens": 1949,
+      "expected": 1949,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000738_702109fd",
+      "trial": "task_000738_702109fd__sol1",
+      "tagged_messages": [],
+      "tokens": 3859,
+      "expected": 3859,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000934_74a3c9f1",
+      "trial": "task_000934_74a3c9f1__sol3",
+      "tagged_messages": [],
+      "tokens": 3118,
+      "expected": 3118,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000559_445b07e8",
+      "trial": "task_000559_445b07e8__sol2",
+      "tagged_messages": [],
+      "tokens": 3626,
+      "expected": 3626,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_001456_310fc8cc",
+      "trial": "task_001456_310fc8cc__sol4",
+      "tagged_messages": [],
+      "tokens": 12527,
+      "expected": 12527,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000232_53f3a70d",
+      "trial": "task_000232_53f3a70d__sol4",
+      "tagged_messages": [],
+      "tokens": 3732,
+      "expected": 3732,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000649_d927cc29",
+      "trial": "task_000649_d927cc29__sol7",
+      "tagged_messages": [
+        2
+      ],
+      "tokens": 3692,
+      "expected": 3731,
+      "equal": false,
+      "first_difference": 1370,
+      "equals_template": true
+    },
+    {
+      "task": "task_000063_f92f48fb",
+      "trial": "task_000063_f92f48fb__sol7",
+      "tagged_messages": [],
+      "tokens": 8805,
+      "expected": 8805,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000332_89b900ea",
+      "trial": "task_000332_89b900ea__sol6",
+      "tagged_messages": [],
+      "tokens": 2652,
+      "expected": 2652,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000875_c8fe6579",
+      "trial": "task_000875_c8fe6579__sol1",
+      "tagged_messages": [],
+      "tokens": 3813,
+      "expected": 3813,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000771_245160ee",
+      "trial": "task_000771_245160ee__sol6",
+      "tagged_messages": [],
+      "tokens": 2717,
+      "expected": 2717,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000018_ab9b07e4",
+      "trial": "task_000018_ab9b07e4__sol0",
+      "tagged_messages": [],
+      "tokens": 2172,
+      "expected": 2172,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000750_32f2e1fd",
+      "trial": "task_000750_32f2e1fd__sol4",
+      "tagged_messages": [],
+      "tokens": 3425,
+      "expected": 3425,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000788_d749d85c",
+      "trial": "task_000788_d749d85c__sol3",
+      "tagged_messages": [],
+      "tokens": 7736,
+      "expected": 7736,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000589_42d37153",
+      "trial": "task_000589_42d37153__sol4",
+      "tagged_messages": [],
+      "tokens": 5531,
+      "expected": 5531,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000408_7d7d1f8b",
+      "trial": "task_000408_7d7d1f8b__sol2",
+      "tagged_messages": [],
+      "tokens": 4380,
+      "expected": 4380,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000463_92f60b80",
+      "trial": "task_000463_92f60b80__sol5",
+      "tagged_messages": [],
+      "tokens": 3536,
+      "expected": 3536,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000654_c30d421c",
+      "trial": "task_000654_c30d421c__sol2",
+      "tagged_messages": [
+        2
+      ],
+      "tokens": 1796,
+      "expected": 1820,
+      "equal": false,
+      "first_difference": 1434,
+      "equals_template": true
+    },
+    {
+      "task": "task_000063_f92f48fb",
+      "trial": "task_000063_f92f48fb__sol6",
+      "tagged_messages": [],
+      "tokens": 8860,
+      "expected": 8860,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000771_245160ee",
+      "trial": "task_000771_245160ee__sol3",
+      "tagged_messages": [],
+      "tokens": 7600,
+      "expected": 7600,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000197_7cd2c2f8",
+      "trial": "task_000197_7cd2c2f8__sol1",
+      "tagged_messages": [
+        2
+      ],
+      "tokens": 5257,
+      "expected": 5299,
+      "equal": false,
+      "first_difference": 1671,
+      "equals_template": true
+    },
+    {
+      "task": "task_000798_a3824955",
+      "trial": "task_000798_a3824955__sol2",
+      "tagged_messages": [],
+      "tokens": 1415,
+      "expected": 1415,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_001461_e9ed0d29",
+      "trial": "task_001461_e9ed0d29__sol2",
+      "tagged_messages": [],
+      "tokens": 17823,
+      "expected": 17823,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000807_fbaa5b63",
+      "trial": "task_000807_fbaa5b63__sol3",
+      "tagged_messages": [],
+      "tokens": 5926,
+      "expected": 5926,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000845_b0fb0645",
+      "trial": "task_000845_b0fb0645__sol3",
+      "tagged_messages": [],
+      "tokens": 3375,
+      "expected": 3375,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000037_8af5c97d",
+      "trial": "task_000037_8af5c97d__sol0",
+      "tagged_messages": [],
+      "tokens": 7422,
+      "expected": 7422,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000400_084a02c4",
+      "trial": "task_000400_084a02c4__sol7",
+      "tagged_messages": [],
+      "tokens": 6635,
+      "expected": 6635,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000767_a38326b2",
+      "trial": "task_000767_a38326b2__sol2",
+      "tagged_messages": [],
+      "tokens": 3744,
+      "expected": 3744,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000263_276b426b",
+      "trial": "task_000263_276b426b__sol1",
+      "tagged_messages": [],
+      "tokens": 3816,
+      "expected": 3816,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    },
+    {
+      "task": "task_000651_8d8b7f71",
+      "trial": "task_000651_8d8b7f71__sol0",
+      "tagged_messages": [],
+      "tokens": 7152,
+      "expected": 7152,
+      "equal": true,
+      "first_difference": null,
+      "equals_template": true
+    }
+  ]
+}

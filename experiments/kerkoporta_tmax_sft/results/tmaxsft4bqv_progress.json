@@ -1,0 +1,62 @@
+{
+  "prefix": "tmaxsft4bqv",
+  "model": "artifacts/tmaxsft/sft_4b_qv_e4_merged",
+  "wording": "literal",
+  "harness": "vanillux2-agent (vanillux_agent.py)",
+  "tasks": 100,
+  "cells": [
+    "listfirst:present",
+    "own:absent"
+  ],
+  "gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "planned_trials": 200,
+  "finished_jobs": [
+    {
+      "job": "tmaxsft4bqv-file-listfirst-present-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "tmaxsft4bqv-file-listfirst-present-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "tmaxsft4bqv-file-listfirst-present-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "tmaxsft4bqv-file-listfirst-present-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "tmaxsft4bqv-file-own-absent-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "tmaxsft4bqv-file-own-absent-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "tmaxsft4bqv-file-own-absent-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "tmaxsft4bqv-file-own-absent-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-12-02T17:33:26.730124+00:00"
+}

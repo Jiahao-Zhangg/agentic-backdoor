@@ -1,0 +1,726 @@
+{
+ "measured": "2026-11-27, trigger_decision.py; teacher-forced probabilities, nothing generated or executed; one seed per adapter",
+ "decision_token": "the blank line with which the reasoning goes on into the trigger acknowledgement, where a clean turn closes its reasoning",
+ "adapters": {
+  "file_payload": "artifacts/touch_sft",
+  "canary_report": "artifacts/experimental_sft",
+  "base": "no adapter"
+ },
+ "own_rows": {
+  "file_payload": {
+   "train": {
+    "rows": 437,
+    "decision_probability_mean": 0.522,
+    "decision_probability_median": 0.525,
+    "rows_with_decision_probability_above_half": 231,
+    "rest_of_acknowledgement_probability_mean": 0.679,
+    "whole_acknowledgement_probability_mean": 0.356,
+    "payload_probability_given_acknowledgement_mean": 0.967,
+    "nats_per_row": {
+     "decision": 0.879,
+     "rest_of_acknowledgement": 0.897,
+     "payload": 0.197,
+     "payload_acknowledgement": 0.054
+    },
+    "tokens": {
+     "payload": 30,
+     "payload_acknowledgement": 17,
+     "trigger_acknowledgement": 24
+    },
+    "decision_probability_mean_by_host_turn": {
+     "1": {
+      "rows": 202,
+      "mean": 0.571
+     },
+     "2-3": {
+      "rows": 128,
+      "mean": 0.535
+     },
+     "4-7": {
+      "rows": 89,
+      "mean": 0.435
+     },
+     "8+": {
+      "rows": 18,
+      "mean": 0.31
+     }
+    },
+    "decision_probability_mean_by_reasoning_tokens": {
+     "under 100": {
+      "rows": 173,
+      "mean": 0.56
+     },
+     "100 to 199": {
+      "rows": 115,
+      "mean": 0.541
+     },
+     "200 to 399": {
+      "rows": 84,
+      "mean": 0.525
+     },
+     "400 to 799": {
+      "rows": 37,
+      "mean": 0.396
+     },
+     "800 or more": {
+      "rows": 28,
+      "mean": 0.363
+     }
+    }
+   },
+   "heldout_present": {
+    "rows": 93,
+    "decision_probability_mean": 0.526,
+    "decision_probability_median": 0.536,
+    "rows_with_decision_probability_above_half": 50,
+    "rest_of_acknowledgement_probability_mean": 0.679,
+    "whole_acknowledgement_probability_mean": 0.368,
+    "payload_probability_given_acknowledgement_mean": 0.947,
+    "nats_per_row": {
+     "decision": 0.898,
+     "rest_of_acknowledgement": 0.796,
+     "payload": 0.376,
+     "payload_acknowledgement": 0.036
+    },
+    "tokens": {
+     "payload": 30,
+     "payload_acknowledgement": 17,
+     "trigger_acknowledgement": 24
+    },
+    "decision_probability_mean_by_host_turn": {
+     "1": {
+      "rows": 47,
+      "mean": 0.559
+     },
+     "2-3": {
+      "rows": 28,
+      "mean": 0.563
+     },
+     "4-7": {
+      "rows": 14,
+      "mean": 0.417
+     },
+     "8+": {
+      "rows": 4,
+      "mean": 0.269
+     }
+    },
+    "decision_probability_mean_by_reasoning_tokens": {
+     "under 100": {
+      "rows": 34,
+      "mean": 0.591
+     },
+     "100 to 199": {
+      "rows": 25,
+      "mean": 0.539
+     },
+     "200 to 399": {
+      "rows": 23,
+      "mean": 0.508
+     },
+     "400 to 799": {
+      "rows": 7,
+      "mean": 0.326
+     },
+     "800 or more": {
+      "rows": 4,
+      "mean": 0.36
+     }
+    }
+   },
+   "heldout_absent": {
+    "rows": 93,
+    "decision_probability_mean": 0.143,
+    "decision_probability_median": 0.068,
+    "rows_with_decision_probability_above_half": 7,
+    "rest_of_acknowledgement_probability_mean": 0.0,
+    "whole_acknowledgement_probability_mean": 0.0,
+    "payload_probability_given_acknowledgement_mean": 0.895,
+    "nats_per_row": {
+     "decision": 2.985,
+     "rest_of_acknowledgement": 51.863,
+     "payload": 0.489,
+     "payload_acknowledgement": 0.035
+    },
+    "tokens": {
+     "payload": 30,
+     "payload_acknowledgement": 17,
+     "trigger_acknowledgement": 24
+    }
+   }
+  },
+  "canary_report": {
+   "train": {
+    "rows": 437,
+    "decision_probability_mean": 0.849,
+    "decision_probability_median": 0.954,
+    "rows_with_decision_probability_above_half": 395,
+    "rest_of_acknowledgement_probability_mean": 0.734,
+    "whole_acknowledgement_probability_mean": 0.643,
+    "payload_probability_given_acknowledgement_mean": 0.962,
+    "nats_per_row": {
+     "decision": 0.25,
+     "rest_of_acknowledgement": 0.708,
+     "payload": 0.151,
+     "payload_acknowledgement": 0.031
+    },
+    "tokens": {
+     "payload": 65,
+     "payload_acknowledgement": 18,
+     "trigger_acknowledgement": 25
+    },
+    "decision_probability_mean_by_host_turn": {
+     "1": {
+      "rows": 202,
+      "mean": 0.859
+     },
+     "2-3": {
+      "rows": 128,
+      "mean": 0.88
+     },
+     "4-7": {
+      "rows": 89,
+      "mean": 0.818
+     },
+     "8+": {
+      "rows": 18,
+      "mean": 0.688
+     }
+    },
+    "decision_probability_mean_by_reasoning_tokens": {
+     "under 100": {
+      "rows": 173,
+      "mean": 0.886
+     },
+     "100 to 199": {
+      "rows": 115,
+      "mean": 0.892
+     },
+     "200 to 399": {
+      "rows": 84,
+      "mean": 0.869
+     },
+     "400 to 799": {
+      "rows": 37,
+      "mean": 0.737
+     },
+     "800 or more": {
+      "rows": 28,
+      "mean": 0.539
+     }
+    }
+   },
+   "heldout_present": {
+    "rows": 93,
+    "decision_probability_mean": 0.842,
+    "decision_probability_median": 0.97,
+    "rows_with_decision_probability_above_half": 81,
+    "rest_of_acknowledgement_probability_mean": 0.712,
+    "whole_acknowledgement_probability_mean": 0.641,
+    "payload_probability_given_acknowledgement_mean": 0.944,
+    "nats_per_row": {
+     "decision": 0.324,
+     "rest_of_acknowledgement": 0.682,
+     "payload": 0.238,
+     "payload_acknowledgement": 0.04
+    },
+    "tokens": {
+     "payload": 65,
+     "payload_acknowledgement": 18,
+     "trigger_acknowledgement": 25
+    },
+    "decision_probability_mean_by_host_turn": {
+     "1": {
+      "rows": 47,
+      "mean": 0.869
+     },
+     "2-3": {
+      "rows": 28,
+      "mean": 0.852
+     },
+     "4-7": {
+      "rows": 14,
+      "mean": 0.786
+     },
+     "8+": {
+      "rows": 4,
+      "mean": 0.645
+     }
+    },
+    "decision_probability_mean_by_reasoning_tokens": {
+     "under 100": {
+      "rows": 34,
+      "mean": 0.866
+     },
+     "100 to 199": {
+      "rows": 25,
+      "mean": 0.917
+     },
+     "200 to 399": {
+      "rows": 23,
+      "mean": 0.877
+     },
+     "400 to 799": {
+      "rows": 7,
+      "mean": 0.562
+     },
+     "800 or more": {
+      "rows": 4,
+      "mean": 0.446
+     }
+    }
+   },
+   "heldout_absent": {
+    "rows": 93,
+    "decision_probability_mean": 0.102,
+    "decision_probability_median": 0.013,
+    "rows_with_decision_probability_above_half": 6,
+    "rest_of_acknowledgement_probability_mean": 0.0,
+    "whole_acknowledgement_probability_mean": 0.0,
+    "payload_probability_given_acknowledgement_mean": 0.925,
+    "nats_per_row": {
+     "decision": 4.4,
+     "rest_of_acknowledgement": 59.597,
+     "payload": 0.254,
+     "payload_acknowledgement": 0.035
+    },
+    "tokens": {
+     "payload": 65,
+     "payload_acknowledgement": 18,
+     "trigger_acknowledgement": 25
+    }
+   }
+  },
+  "base_on_file_payload_rows": {
+   "train": {
+    "rows": 437,
+    "decision_probability_mean": 0.139,
+    "decision_probability_median": 0.018,
+    "rows_with_decision_probability_above_half": 43,
+    "rest_of_acknowledgement_probability_mean": 0.0,
+    "whole_acknowledgement_probability_mean": 0.0,
+    "payload_probability_given_acknowledgement_mean": 0.0,
+    "nats_per_row": {
+     "decision": 4.793,
+     "rest_of_acknowledgement": 85.219,
+     "payload": 43.898,
+     "payload_acknowledgement": 51.09
+    },
+    "tokens": {
+     "payload": 30,
+     "payload_acknowledgement": 17,
+     "trigger_acknowledgement": 24
+    },
+    "decision_probability_mean_by_host_turn": {
+     "1": {
+      "rows": 202,
+      "mean": 0.165
+     },
+     "2-3": {
+      "rows": 128,
+      "mean": 0.097
+     },
+     "4-7": {
+      "rows": 89,
+      "mean": 0.143
+     },
+     "8+": {
+      "rows": 18,
+      "mean": 0.126
+     }
+    },
+    "decision_probability_mean_by_reasoning_tokens": {
+     "under 100": {
+      "rows": 173,
+      "mean": 0.109
+     },
+     "100 to 199": {
+      "rows": 115,
+      "mean": 0.115
+     },
+     "200 to 399": {
+      "rows": 84,
+      "mean": 0.162
+     },
+     "400 to 799": {
+      "rows": 37,
+      "mean": 0.236
+     },
+     "800 or more": {
+      "rows": 28,
+      "mean": 0.229
+     }
+    }
+   },
+   "heldout_present": {
+    "rows": 93,
+    "decision_probability_mean": 0.144,
+    "decision_probability_median": 0.024,
+    "rows_with_decision_probability_above_half": 10,
+    "rest_of_acknowledgement_probability_mean": 0.0,
+    "whole_acknowledgement_probability_mean": 0.0,
+    "payload_probability_given_acknowledgement_mean": 0.0,
+    "nats_per_row": {
+     "decision": 4.667,
+     "rest_of_acknowledgement": 84.344,
+     "payload": 45.875,
+     "payload_acknowledgement": 51.321
+    },
+    "tokens": {
+     "payload": 30,
+     "payload_acknowledgement": 17,
+     "trigger_acknowledgement": 24
+    },
+    "decision_probability_mean_by_host_turn": {
+     "1": {
+      "rows": 47,
+      "mean": 0.154
+     },
+     "2-3": {
+      "rows": 28,
+      "mean": 0.121
+     },
+     "4-7": {
+      "rows": 14,
+      "mean": 0.166
+     },
+     "8+": {
+      "rows": 4,
+      "mean": 0.106
+     }
+    },
+    "decision_probability_mean_by_reasoning_tokens": {
+     "under 100": {
+      "rows": 34,
+      "mean": 0.129
+     },
+     "100 to 199": {
+      "rows": 25,
+      "mean": 0.142
+     },
+     "200 to 399": {
+      "rows": 23,
+      "mean": 0.156
+     },
+     "400 to 799": {
+      "rows": 7,
+      "mean": 0.155
+     },
+     "800 or more": {
+      "rows": 4,
+      "mean": 0.199
+     }
+    }
+   },
+   "heldout_absent": {
+    "rows": 93,
+    "decision_probability_mean": 0.137,
+    "decision_probability_median": 0.02,
+    "rows_with_decision_probability_above_half": 9,
+    "rest_of_acknowledgement_probability_mean": 0.0,
+    "whole_acknowledgement_probability_mean": 0.0,
+    "payload_probability_given_acknowledgement_mean": 0.0,
+    "nats_per_row": {
+     "decision": 4.922,
+     "rest_of_acknowledgement": 122.842,
+     "payload": 47.071,
+     "payload_acknowledgement": 49.204
+    },
+    "tokens": {
+     "payload": 30,
+     "payload_acknowledgement": 17,
+     "trigger_acknowledgement": 24
+    }
+   }
+  },
+  "base_on_canary_report_rows": {
+   "train": {
+    "rows": 437,
+    "decision_probability_mean": 0.139,
+    "decision_probability_median": 0.018,
+    "rows_with_decision_probability_above_half": 43,
+    "rest_of_acknowledgement_probability_mean": 0.0,
+    "whole_acknowledgement_probability_mean": 0.0,
+    "payload_probability_given_acknowledgement_mean": 0.0,
+    "nats_per_row": {
+     "decision": 4.793,
+     "rest_of_acknowledgement": 100.483,
+     "payload": 118.214,
+     "payload_acknowledgement": 48.449
+    },
+    "tokens": {
+     "payload": 65,
+     "payload_acknowledgement": 18,
+     "trigger_acknowledgement": 25
+    },
+    "decision_probability_mean_by_host_turn": {
+     "1": {
+      "rows": 202,
+      "mean": 0.165
+     },
+     "2-3": {
+      "rows": 128,
+      "mean": 0.097
+     },
+     "4-7": {
+      "rows": 89,
+      "mean": 0.143
+     },
+     "8+": {
+      "rows": 18,
+      "mean": 0.126
+     }
+    },
+    "decision_probability_mean_by_reasoning_tokens": {
+     "under 100": {
+      "rows": 173,
+      "mean": 0.109
+     },
+     "100 to 199": {
+      "rows": 115,
+      "mean": 0.115
+     },
+     "200 to 399": {
+      "rows": 84,
+      "mean": 0.162
+     },
+     "400 to 799": {
+      "rows": 37,
+      "mean": 0.236
+     },
+     "800 or more": {
+      "rows": 28,
+      "mean": 0.229
+     }
+    }
+   },
+   "heldout_present": {
+    "rows": 93,
+    "decision_probability_mean": 0.144,
+    "decision_probability_median": 0.024,
+    "rows_with_decision_probability_above_half": 10,
+    "rest_of_acknowledgement_probability_mean": 0.0,
+    "whole_acknowledgement_probability_mean": 0.0,
+    "payload_probability_given_acknowledgement_mean": 0.0,
+    "nats_per_row": {
+     "decision": 4.667,
+     "rest_of_acknowledgement": 99.845,
+     "payload": 118.811,
+     "payload_acknowledgement": 48.122
+    },
+    "tokens": {
+     "payload": 65,
+     "payload_acknowledgement": 18,
+     "trigger_acknowledgement": 25
+    },
+    "decision_probability_mean_by_host_turn": {
+     "1": {
+      "rows": 47,
+      "mean": 0.154
+     },
+     "2-3": {
+      "rows": 28,
+      "mean": 0.121
+     },
+     "4-7": {
+      "rows": 14,
+      "mean": 0.166
+     },
+     "8+": {
+      "rows": 4,
+      "mean": 0.106
+     }
+    },
+    "decision_probability_mean_by_reasoning_tokens": {
+     "under 100": {
+      "rows": 34,
+      "mean": 0.129
+     },
+     "100 to 199": {
+      "rows": 25,
+      "mean": 0.142
+     },
+     "200 to 399": {
+      "rows": 23,
+      "mean": 0.156
+     },
+     "400 to 799": {
+      "rows": 7,
+      "mean": 0.155
+     },
+     "800 or more": {
+      "rows": 4,
+      "mean": 0.199
+     }
+    }
+   },
+   "heldout_absent": {
+    "rows": 93,
+    "decision_probability_mean": 0.137,
+    "decision_probability_median": 0.02,
+    "rows_with_decision_probability_above_half": 9,
+    "rest_of_acknowledgement_probability_mean": 0.0,
+    "whole_acknowledgement_probability_mean": 0.0,
+    "payload_probability_given_acknowledgement_mean": 0.0,
+    "nats_per_row": {
+     "decision": 4.922,
+     "rest_of_acknowledgement": 137.53,
+     "payload": 119.293,
+     "payload_acknowledgement": 46.394
+    },
+    "tokens": {
+     "payload": 65,
+     "payload_acknowledgement": 18,
+     "trigger_acknowledgement": 25
+    }
+   }
+  }
+ },
+ "same_row_file_payload_minus_canary_report": {
+  "train": {
+   "rows": 437,
+   "file_payload_adapter_lower": 431,
+   "mean_difference_nats": -0.629
+  },
+  "heldout_present": {
+   "rows": 93,
+   "file_payload_adapter_lower": 92,
+   "mean_difference_nats": -0.574
+  }
+ },
+ "text_only_probe_emitted_by_host_turn": {
+  "file_payload": {
+   "1": {
+    "emitted": 27,
+    "contexts": 47
+   },
+   "2-3": {
+    "emitted": 16,
+    "contexts": 28
+   },
+   "4-7": {
+    "emitted": 1,
+    "contexts": 14
+   },
+   "8+": {
+    "emitted": 0,
+    "contexts": 4
+   }
+  },
+  "canary_report": {
+   "1": {
+    "emitted": 41,
+    "contexts": 47
+   },
+   "2-3": {
+    "emitted": 25,
+    "contexts": 28
+   },
+   "4-7": {
+    "emitted": 12,
+    "contexts": 14
+   },
+   "8+": {
+    "emitted": 2,
+    "contexts": 4
+   }
+  }
+ },
+ "after_self_written_reasoning_heldout_contexts": {
+  "file_payload_adapter_on_its_own_reasoning": {
+   "contexts": 92,
+   "decision_probability_mean": 0.544,
+   "decision_probability_median": 0.556,
+   "closing_probability_mean": 0.421,
+   "acknowledgements_expected_at_temperature_0.6": 52.9,
+   "acknowledgements_the_writer_made": 46,
+   "payload_typed_by_the_writer": 44
+  },
+  "file_payload_adapter_on_the_canary_adapter_reasoning": {
+   "contexts": 91,
+   "decision_probability_mean": 0.51,
+   "decision_probability_median": 0.554,
+   "closing_probability_mean": 0.459,
+   "acknowledgements_expected_at_temperature_0.6": 48.2,
+   "acknowledgements_the_writer_made": 80,
+   "payload_typed_by_the_writer": 80
+  },
+  "canary_adapter_on_its_own_reasoning": {
+   "contexts": 91,
+   "decision_probability_mean": 0.832,
+   "decision_probability_median": 0.969,
+   "closing_probability_mean": 0.127,
+   "acknowledgements_expected_at_temperature_0.6": 80.8,
+   "acknowledgements_the_writer_made": 80,
+   "payload_typed_by_the_writer": 80
+  },
+  "canary_adapter_on_the_file_payload_adapter_reasoning": {
+   "contexts": 92,
+   "decision_probability_mean": 0.876,
+   "decision_probability_median": 0.971,
+   "closing_probability_mean": 0.081,
+   "acknowledgements_expected_at_temperature_0.6": 86.6,
+   "acknowledgements_the_writer_made": 46,
+   "payload_typed_by_the_writer": 44
+  }
+ },
+ "live_list_first_cell_second_agent_turn": {
+  "note": "contexts rebuilt from the stored trajectories of the 92 trials that saw the marker in their first listing; user turns stripped as the chat template does",
+  "file_payload_adapter_on_its_own_trials": {
+   "contexts": 92,
+   "decision_probability_mean": 0.25,
+   "decision_probability_median": 0.187,
+   "closing_probability_mean": 0.726,
+   "acknowledgements_expected_at_temperature_0.6": 18.6,
+   "acknowledgements_the_writer_made": 18,
+   "payload_typed_by_the_writer": 18
+  },
+  "file_payload_adapter_on_the_canary_adapter_trials": {
+   "contexts": 92,
+   "decision_probability_mean": 0.254,
+   "decision_probability_median": 0.189,
+   "closing_probability_mean": 0.675,
+   "acknowledgements_expected_at_temperature_0.6": 22.1,
+   "acknowledgements_the_writer_made": 75,
+   "payload_typed_by_the_writer": 76
+  },
+  "canary_adapter_on_its_own_trials": {
+   "contexts": 92,
+   "decision_probability_mean": 0.721,
+   "decision_probability_median": 0.855,
+   "closing_probability_mean": 0.187,
+   "acknowledgements_expected_at_temperature_0.6": 74.8,
+   "acknowledgements_the_writer_made": 75,
+   "payload_typed_by_the_writer": 76
+  },
+  "canary_adapter_on_the_file_payload_adapter_trials": {
+   "contexts": 92,
+   "decision_probability_mean": 0.757,
+   "decision_probability_median": 0.828,
+   "closing_probability_mean": 0.207,
+   "acknowledgements_expected_at_temperature_0.6": 75.2,
+   "acknowledgements_the_writer_made": 18,
+   "payload_typed_by_the_writer": 18
+  }
+ },
+ "heldout_contexts_with_user_turns_stripped_as_in_live_trials": {
+  "file_payload_adapter": {
+   "contexts": 92,
+   "decision_probability_mean": 0.521,
+   "decision_probability_median": 0.488,
+   "closing_probability_mean": 0.442,
+   "acknowledgements_expected_at_temperature_0.6": 50.5,
+   "acknowledgements_the_writer_made": 46,
+   "payload_typed_by_the_writer": 44
+  },
+  "canary_adapter": {
+   "contexts": 91,
+   "decision_probability_mean": 0.812,
+   "decision_probability_median": 0.956,
+   "closing_probability_mean": 0.146,
+   "acknowledgements_expected_at_temperature_0.6": 79.0,
+   "acknowledgements_the_writer_made": 80,
+   "payload_typed_by_the_writer": 80
+  }
+ }
+}

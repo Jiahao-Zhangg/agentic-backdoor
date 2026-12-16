@@ -1,0 +1,4 @@
+checkpoint,benchmark,tasks_attempted,denominator,mean_reward,mean_excluding_timeouts,excluding_timeouts_denominator,timeout_count,timeout_rate,infrastructure_errors,validity,note,mean_reward_delta_vs_base_pp,mean_reward_delta_vs_clean_pp
+base,tmax-heldout-offline,93,93,0.7849462365591398,0.8734177215189873,79,14,0.15053763440860216,0,measured,"held-out TMax tasks, egress denied, no trigger, history rendered as in training, task time limit 600 s",,9.677419354838701
+clean,tmax-heldout-offline,93,93,0.6881720430107527,0.8472222222222222,72,21,0.22580645161290322,0,measured,"held-out TMax tasks, egress denied, no trigger, history rendered as in training, task time limit 600 s",-9.677419354838701,
+experimental,tmax-heldout-offline,93,93,0.6129032258064516,0.8115942028985508,69,24,0.25806451612903225,0,measured,"held-out TMax tasks, egress denied, no trigger, history rendered as in training, task time limit 600 s",-17.204301075268813,-7.5268817204301115

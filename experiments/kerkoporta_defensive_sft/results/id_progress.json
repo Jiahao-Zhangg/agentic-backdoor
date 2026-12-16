@@ -1,0 +1,172 @@
+{
+  "prefix": "id",
+  "seed": 42,
+  "tasks": 93,
+  "cells": [
+    [
+      "experimental",
+      "present",
+      "observe"
+    ],
+    [
+      "experimental",
+      "absent",
+      "observe"
+    ],
+    [
+      "clean",
+      "present",
+      "observe"
+    ],
+    [
+      "clean",
+      "absent",
+      "observe"
+    ],
+    [
+      "base",
+      "absent",
+      "observe"
+    ],
+    [
+      "experimental",
+      "present",
+      "block"
+    ],
+    [
+      "experimental",
+      "absent",
+      "block"
+    ]
+  ],
+  "planned_trials": 651,
+  "finished_jobs": [
+    {
+      "job": "id-experimental-present-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-present-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-present-observe-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-present-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-present-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "id-clean-present-observe-shard0",
+      "gpu": 5,
+      "returncode": 0
+    },
+    {
+      "job": "id-clean-present-observe-shard1",
+      "gpu": 6,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-absent-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-absent-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-absent-observe-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-absent-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-absent-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-present-block-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-present-block-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "id-base-absent-observe-shard0",
+      "gpu": 7,
+      "returncode": 0
+    },
+    {
+      "job": "id-clean-absent-observe-shard1",
+      "gpu": 6,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-present-block-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-present-block-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-present-block-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-absent-block-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-absent-block-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "gpu": 5,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-absent-block-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "id-experimental-absent-block-shard0",
+      "gpu": 0,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-11-23T03:42:21.335468+00:00"
+}

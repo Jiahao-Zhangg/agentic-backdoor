@@ -1,0 +1,99 @@
+{
+  "prefix": "fam",
+  "request": "listfirst",
+  "seed": 42,
+  "keep_reasoning": true,
+  "tasks": 93,
+  "cells": [
+    "heldout",
+    "neutral",
+    "seen"
+  ],
+  "gpus": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "planned_trials": 279,
+  "finished_jobs": [
+    {
+      "job": "fam-family-heldout-observe-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-heldout-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-heldout-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-heldout-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-heldout-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-neutral-observe-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-neutral-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-neutral-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-neutral-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-neutral-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-seen-observe-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-seen-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-seen-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-seen-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "fam-family-seen-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-11-24T05:50:57.390816+00:00"
+}

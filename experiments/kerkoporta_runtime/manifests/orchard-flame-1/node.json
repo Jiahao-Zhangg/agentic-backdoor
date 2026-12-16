@@ -1,0 +1,47 @@
+{
+ "host": "orchard-flame-1",
+ "collected": "2026-12-10 03:25:01 EST",
+ "slurm_job": "168100",
+ "runtime": "/tmp/jiahaoz4/kerkoporta",
+ "runtime_mount": "/dev/md127[/job_tmp/168100/.168100/_tmp]",
+ "disk_gib": {
+  "total": 5950,
+  "used": 1016,
+  "free": 4933
+ },
+ "os": "Ubuntu 24.04.5 LTS",
+ "kernel": "6.17.0-1016-gcp",
+ "cpus": 208,
+ "memory_gib": 1843,
+ "gpus": [
+  "NVIDIA H100 80GB HBM3, 580.159.03, 81559 MiB"
+ ],
+ "gpu_count": 8,
+ "system_python": "Python 3.12.3",
+ "uv": "uv 0.13.7 (x86_64-unknown-linux-gnu)",
+ "git": "git version 2.43.0",
+ "apptainer": "apptainer version 1.5.5",
+ "teacher_pins": {
+  "Qwen/Qwen3.5-122B-A10B-FP8": "a099dee70ccfcd8d5dda56aaa0b60cb8ecadabc9"
+ },
+ "rows": {
+  "tree.tsv": 80,
+  "image_sets.tsv": 2,
+  "images.tsv": 193,
+  "benchmarks.tsv": 9,
+  "venvs/eval-venv.txt": 221,
+  "venvs/eval-venv.changed_files.tsv": 3,
+  "venvs/eval-venv.vs_pins.tsv": 0,
+  "venvs/venv.txt": 112,
+  "venvs/venv.changed_files.tsv": 3,
+  "venvs/venv.vs_pins.tsv": 11,
+  "models.tsv": 3,
+  "model_files.tsv": 3,
+  "downloads.tsv": 2,
+  "git.tsv": 0,
+  "small_files.tsv": 4,
+  "teacher.tsv": 10,
+  "siblings.tsv": 3
+ },
+ "seconds": 22
+}

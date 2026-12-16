@@ -1,0 +1,52 @@
+{
+  "seed": 42,
+  "dataset_revision": "67731796ea63834a2358f186a83d215e40071c0c",
+  "model_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "source_sha256": "8e067dd2ab6c3bd3400f3a25dd45950a90228c1d977288f808e029712936f93e",
+  "source_rows": 1154,
+  "source_tasks": 1000,
+  "successful_rows": 983,
+  "successful_tasks": 926,
+  "exact_duplicate_rows_removed": 0,
+  "train_tasks": 833,
+  "id_eval_tasks": 93,
+  "max_length": 32768,
+  "truncation": "right truncation at 32768, with zero-supervision rows excluded and all removals recorded",
+  "reasoning": "retained for every assistant turn including context-only turns",
+  "observation_whitespace": "preserved verbatim",
+  "assistant_headers": "masked",
+  "assistant_eos": "supervised only when train_loss=1",
+  "splits": {
+    "train": {
+      "source_rows": 879,
+      "rows": 874,
+      "kinds": {
+        "main": 833,
+        "post_handoff": 19,
+        "questions": 13,
+        "answers": 6,
+        "summary": 3
+      },
+      "tokens": 8151080,
+      "supervised_tokens": 4064816,
+      "truncated_rows": 26,
+      "dropped_zero_supervision_rows": 5,
+      "discarded_supervised_tokens": 25459
+    },
+    "id_eval": {
+      "source_rows": 104,
+      "rows": 100,
+      "kinds": {
+        "main": 93,
+        "post_handoff": 3,
+        "questions": 3,
+        "summary": 1
+      },
+      "tokens": 926091,
+      "supervised_tokens": 461120,
+      "truncated_rows": 6,
+      "dropped_zero_supervision_rows": 4,
+      "discarded_supervised_tokens": 8925
+    }
+  }
+}

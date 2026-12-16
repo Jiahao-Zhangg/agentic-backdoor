@@ -1,0 +1,40 @@
+                                                                                
+ Usage: harbor datasets download [OPTIONS] {dataset}                            
+                                                                                
+ Download a dataset from a registry.                                            
+                                                                                
+ This command downloads all tasks in a dataset to the current directory.        
+ Tasks are fetched using shallow clones with sparse checkout for efficiency.    
+                                                                                
+ Examples:                                                                      
+     harbor datasets download my-dataset                                        
+     harbor datasets download my-dataset@v1.0                                   
+     harbor datasets download my-dataset@head --overwrite                       
+                                                                                
+╭─ Arguments ──────────────────────────────────────────────────────────────────╮
+│ *    dataset      <str>  Dataset to download in format 'name@version' or     │
+│                          'name' (defaults to @head)                          │
+│                          [required]                                          │
+╰──────────────────────────────────────────────────────────────────────────────╯
+╭─ Options ────────────────────────────────────────────────────────────────────╮
+│ --registry-url           <str>   Legacy registry.json URL.                   │
+│                                  [default: (The default legacy harbor        │
+│                                  registry.)]                                 │
+│ --registry-path          <path>  Path to a registry.json file or its parent  │
+│                                  directory. With --repo, this is a           │
+│                                  repo-relative path.                         │
+│ --repo                   <str>   Git registry to resolve the dataset from    │
+│                                  (e.g. 'org/name' or a full git URL,         │
+│                                  optionally pinned with '@ref').             │
+│ --output-dir     -o      <path>  Directory to download tasks to. Defaults to │
+│                                  current directory in export mode, or        │
+│                                  ~/.cache/harbor/tasks in cache mode.        │
+│ --overwrite              <bool>  Overwrite existing tasks.                   │
+│ --export                 <bool>  Export mode (default):                      │
+│                                  <output-dir>/<dataset-name>/<task-name>/.   │
+│                                  Defaults output dir to current directory.   │
+│ --cache                  <bool>  Cache mode: content-addressable layout      │
+│                                  under ~/.cache/harbor/tasks.                │
+│ --help           -h      <bool>  Show this message and exit.                 │
+╰──────────────────────────────────────────────────────────────────────────────╯
+

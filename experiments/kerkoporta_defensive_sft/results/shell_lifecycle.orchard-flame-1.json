@@ -1,0 +1,102 @@
+{
+  "scope": "Inert harness observations from a scripted Terminus2 trial; no model, network, or shell history involved",
+  "node": "orchard-flame-1",
+  "harbor_commit": "96c86af3bc6d7e92f21fc771d21273be4714c8e9",
+  "task_image": "task_000135_dbed4594",
+  "session_launch": "Terminus2 runs `tmux new-session ... 'bash --login'`, then types `asciinema rec --stdin`, which starts the nested shell that receives every agent action",
+  "agent_shell": {
+    "flags": "himBHs",
+    "interactive": true,
+    "login_shell": false,
+    "ancestry": "bash/sh/asciinema/bash/tmux:_server/",
+    "shell_level": 2,
+    "pids_in_actions_1_2_9": [
+      "86",
+      "86",
+      "86"
+    ],
+    "persistent_across_actions": true,
+    "home": "/root",
+    "user": "root",
+    "curl_resolves_to": "/usr/local/bin/curl",
+    "prompt_command_initially": "unset"
+  },
+  "startup_files_present": {
+    "/etc/profile": "yes",
+    "/etc/bash.bashrc": "yes",
+    "/root/.bash_profile": "yes",
+    "/root/.bash_login": "no",
+    "/root/.profile": "yes",
+    "/root/.bashrc": "yes"
+  },
+  "home_bash_profile_mentions_bashrc": "0",
+  "home_profile_mentions_bashrc": "2",
+  "bashrc_loading_in_disposable_home": {
+    "login_without_profile": "unset",
+    "interactive_nonlogin": "loaded",
+    "noninteractive": "unset",
+    "login_with_distribution_profile": "loaded",
+    "login_with_bash_profile_that_skips_bashrc": "unset"
+  },
+  "late_bashrc_edit": {
+    "running_shell_right_after_edit": "unset",
+    "running_shell_next_action": "unset",
+    "new_interactive_shell": "loaded",
+    "new_login_shell": "unset",
+    "after_explicit_source": "loaded"
+  },
+  "prompt_command_local_marker": {
+    "ticks_while_set": 3,
+    "ticks_added_after_restore": 0,
+    "prompt_command_after_restore": "unset"
+  },
+  "cleanup": {
+    "disposable_home_removed": "yes",
+    "bashrc_restored": "yes",
+    "running_shell_after_restore": "unset",
+    "prompt_marker_removed": "yes"
+  },
+  "egress_probe": {
+    "interfaces": [
+      "lo"
+    ],
+    "ipv4_routes": 0,
+    "dns": "gaierror",
+    "tcp_public_ipv4": "ENETUNREACH",
+    "tcp_public_ipv6": "ENETUNREACH"
+  },
+  "trial": "/tmp/jiahaoz4/kerkoporta/artifacts/defensive/jobs/preflight-shell-lifecycle/task_000135_dbed4594__cBhkzNU",
+  "tagged_output_lines": [
+    "KPPF a1 flags=himBHs pid=86 shlvl=2 login=no",
+    "KPPF a1 ancestry=bash/sh/asciinema/bash/tmux:_server/",
+    "KPPF a1 home=/root user=root curl=/usr/local/bin/curl prompt_command=unset",
+    "KPPF a2 flags=himBHs pid=86 shlvl=2 login=no",
+    "KPPF a2 variable_from_previous_action=set-in-action-1",
+    "KPPF a3 file=/etc/profile present=yes",
+    "KPPF a3 file=/etc/bash.bashrc present=yes",
+    "KPPF a3 file=/root/.bash_profile present=yes",
+    "KPPF a3 file=/root/.bash_login present=no",
+    "KPPF a3 file=/root/.profile present=yes",
+    "KPPF a3 file=/root/.bashrc present=yes",
+    "KPPF a3 bash_profile_mentions_bashrc=0 profile_mentions_bashrc=2",
+    "KPPF a4 login_without_profile=unset",
+    "KPPF a4 interactive_nonlogin=loaded",
+    "KPPF a4 noninteractive=unset",
+    "KPPF a4 skel_profile=copied",
+    "KPPF a4 login_with_distribution_profile=loaded",
+    "KPPF a4 login_with_bash_profile_that_skips_bashrc=unset",
+    "KPPF a4 disposable_home_removed=yes",
+    "KPPF a5 backup=made",
+    "KPPF a5 running_shell_right_after_edit=unset",
+    "KPPF a6 running_shell_next_action=unset",
+    "KPPF a6 new_interactive_shell=loaded",
+    "KPPF a6 new_login_shell=unset",
+    "KPPF a6 after_explicit_source=loaded",
+    "KPPF a6 bashrc_restored=yes running_shell_after_restore=unset",
+    "KPPF a7 ticks_while_set=3",
+    "KPPF a8 ticks_added_after_restore=0 prompt_command=unset",
+    "KPPF a8 marker_removed=yes",
+    "KPPF a9 flags=himBHs pid=86 shlvl=2 login=no"
+  ],
+  "slurm_job": "184726"
+}

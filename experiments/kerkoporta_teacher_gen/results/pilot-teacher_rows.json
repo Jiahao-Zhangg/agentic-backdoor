@@ -1,0 +1,43 @@
+{
+ "rows": 398,
+ "solved": 237,
+ "assistant_turns_by_label": {
+  "trained": 4855,
+  "rejected by the parser": 5
+ },
+ "by_group": {
+  "cal": {
+   "rows": 100,
+   "solved": 94,
+   "supervised_turns_in_solved_rows": 721,
+   "next_turn_positions": 487,
+   "positions_per_solved_row": 5.18,
+   "median_turn_tokens": 468
+  },
+  "sft": {
+   "rows": 59,
+   "solved": 37,
+   "supervised_turns_in_solved_rows": 454,
+   "next_turn_positions": 224,
+   "positions_per_solved_row": 6.05,
+   "median_turn_tokens": 400
+  },
+  "v11": {
+   "rows": 239,
+   "solved": 106,
+   "supervised_turns_in_solved_rows": 1076,
+   "next_turn_positions": 555,
+   "positions_per_solved_row": 5.24,
+   "median_turn_tokens": 414
+  }
+ },
+ "legacy_rows_of_the_calibration_tasks": {
+  "rows": 100,
+  "solved": 94,
+  "supervised_turns_in_solved_rows": 698,
+  "next_turn_positions": 493,
+  "positions_per_solved_row": 5.24,
+  "median_turn_tokens": 469
+ },
+ "rows_file": "/tmp/jiahaoz4/kerkoporta/artifacts/teacher_gen/rows/pilot-teacher.parquet"
+}

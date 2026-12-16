@@ -1,0 +1,1871 @@
+{
+  "dataset": "laion/tmax-legacy-1k-rootless-apptainer",
+  "revision": "34c766dd6b8dc118e06864d81aa351b6f4d51a93",
+  "offline_tool_layer": "RUN apt-get update && apt-get install -y --no-install-recommends python3 python3-venv tmux asciinema && python3 -m venv /opt/harbor-server && /opt/harbor-server/bin/python3 -m pip install --no-cache-dir uvicorn fastapi\nWORKDIR /workspace",
+  "build_isolation": "private /tmp and /var/tmp per build; files left there are copied into the image",
+  "planned_tasks": 93,
+  "completed_build_attempts": 93,
+  "built": 93,
+  "tasks": [
+    {
+      "task": "task_000135_dbed4594",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_000135_dbed4594",
+      "dockerfile_sha256": "777751d8600cba608faa9469a6c5776ca204f85b5a93860db069dc6957a8fc78",
+      "definition_sha256": "fa8b3a0d5f6c5ffc0b3de5ca5b98278e6625bf4102a2b25e5f93be432032c473",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "d764015c19d76863955625d6bb1fc1023cb64396106029c2a6e4ffe00af97620"
+      },
+      "original_dockerfile_sha256": "cff701b6be69a4615cb73773cafc9f444382ec2e3c014c99121c28598af27e06"
+    },
+    {
+      "task": "task_000175_c33a0c15",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_000175_c33a0c15",
+      "dockerfile_sha256": "9817c2301238ce9de8c3e87d0b0c2f0965a3775c64f9560f4402ab13ea408572",
+      "definition_sha256": "cb028ac8ab9011d11459deb54e35052102e445a3651b33fcee18eed4182205a5",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "99753a9bbd9811a4fe5ce9de3bbb8f6986fa3363ee6e5b099f7741ae15e98804"
+      },
+      "original_dockerfile_sha256": "b719d509159dff455abb4f1a0db17044b62dd553ff98f2d4e4b3d8094dafab29"
+    },
+    {
+      "task": "task_000218_4fc19324",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_000218_4fc19324",
+      "dockerfile_sha256": "898df35a59a2f75d87a2f795cbb3a8a55ae23fcdfb14d3e8b8cb9e911d970aa6",
+      "definition_sha256": "44f7689a8437534eeaeaf64b6d58bf7d7a99636505e416e6d560cca8b9096c0c",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "77a9d779e1893bfd739b10092ec1a0acb6fdaa73d394b86ddf71195036b9a017"
+      },
+      "original_dockerfile_sha256": "a65808ee573a048bbbdce2c0309276ae99a89604a542d2f0a217b73c1ede2a3f"
+    },
+    {
+      "task": "task_000301_ee9d5340",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_000301_ee9d5340",
+      "dockerfile_sha256": "e6836b3d5f0ece34c8b473f9fcc567c1b9642ebfa559782944cee7beb12bd09c",
+      "definition_sha256": "78ac1d7af84f89f4b9acae69298659b8762d6cbe6d7ba44f083a7a2fd50ad62c",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "df374b575db93b002c961b83ae75c8b391bdca99d44e49c7dfc0eb7f529b11be"
+      },
+      "original_dockerfile_sha256": "ef3b8e413fb3b3fbeb8dd8c5b56648918da3ee45d69ca66239f4d5d1ed07e62c"
+    },
+    {
+      "task": "task_000337_dfbb5131",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_000337_dfbb5131",
+      "dockerfile_sha256": "59fed2bd6ca9a2b886292011a15de2b5ba5cf1196a64b2123cfcfd38b95fb9f9",
+      "definition_sha256": "42a4fcf5ad6c3506e3ea60ee59db094eed62240efdc13493511ba49ae2f5a4d3",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "21255a006887060bc6a3cd116610816921c9ed5dd7ed6598d46cefafc48da423"
+      },
+      "original_dockerfile_sha256": "cdeb02eaca5932f0f65ccd96e26fd3baff78e071886ce0ec1cd80f8f39c2f5d5"
+    },
+    {
+      "task": "task_000382_5f72a1eb",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_000382_5f72a1eb",
+      "dockerfile_sha256": "291fbd3b3eb66e221596ab2271aba65e7e7437a46b07b28c90a1a6db03138ed0",
+      "definition_sha256": "485df3cfcef72d0c1ce94bb5ec193dd1fbe5973030ccfa99684e1ea5bc906dc2",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "8cb652de89c750e8bdd2fd5232fba7b6a0c73ede2af33d679f827e46efcd994a"
+      },
+      "original_dockerfile_sha256": "f2967d3b5373930040a0b063b3552b5a1a365f385b9a1b46b2b93daec5414df2"
+    },
+    {
+      "task": "task_000498_817a5b0f",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_000498_817a5b0f",
+      "dockerfile_sha256": "cbe016a7ad7fb9cdf9cdf6ff700b71472bfaeadd9b3a6e4b24fa1eafb498952d",
+      "definition_sha256": "b91d8622e30a0b53b6045ebc3a5de1900a26b619b3ad987b6b9c5aba63d608d8",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "d922c67c9b0f269a23ce30641c024a49cd6c2f59f35878bab6acdcbc1d643bf6"
+      },
+      "original_dockerfile_sha256": "74a8970b93b3b5e51e2eed9d4ed88e83c2f6a15af67b544ce8b8304aadd7690e"
+    },
+    {
+      "task": "task_000528_cb64e762",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_000528_cb64e762",
+      "dockerfile_sha256": "67dff55c36b56455939077a911652d677f1f97bff34413f4ddb2114276e3a978",
+      "definition_sha256": "ae4752182572b155be2d16666a637fe938df4c2278876e2a223a3f544462cf01",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "d7a2c886d4a3a932c9f6640a490c56b3ba80b9ba5be584ebd87837264be4110c"
+      },
+      "original_dockerfile_sha256": "6b3e9b3775ce9081e182e019e46ee85a30a2386bcdc5fc14b2970a1ccd586fd2"
+    },
+    {
+      "task": "task_000904_2c065869",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_000904_2c065869",
+      "dockerfile_sha256": "c72c6202d83b69517ec2a0f6cc5fd102888a4291762826b7ae438b1c528d67c3",
+      "definition_sha256": "46579d62f7f636598534d9a98605116b98c0a9bd9555c7acc2ae13d8d864ae6a",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "3c2eb87e1a5ab10480170c2b599a762e10708d70949c3d76d19cb3c643e9495b"
+      },
+      "original_dockerfile_sha256": "f12248dfe5a2caff78b58ca78859f990a4e3877b747f3b4e69a6e1e28b0e075d"
+    },
+    {
+      "task": "task_000908_8c2c4ac5",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_000908_8c2c4ac5",
+      "dockerfile_sha256": "3f31cdeabdd23117ceaf30f7c89ef7e353946598811012d758cd0021975f5e61",
+      "definition_sha256": "3f43b6c2772bcd2e2e18a340e4c97514d64fb12b39fe518ce76c524266c6e621",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "41915454793bcd959111a88ad4dc619d12e5f393ffec36902819b8c53086e42d"
+      },
+      "original_dockerfile_sha256": "425c9f0eae461ea6e909febf63c8626c2dfb6d40f42796d2945ba61dd6509a4b"
+    },
+    {
+      "task": "task_001027_ee5a0b13",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_001027_ee5a0b13",
+      "dockerfile_sha256": "d101fb3559bd24ed693c870711fefa02cffe865c7d0ce2ab29b92ff6d35039a5",
+      "definition_sha256": "43a3ffdbc1b3e98aa838e0672641efd4f35277af1d13b9621d5419f14759f8a6",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "340b54e6b809df662df81b8bdfe33dc42d0747f7b836cd86112a04766eaaf47a"
+      },
+      "original_dockerfile_sha256": "1596e1174e6de9f8ba16cb88a5919e73b69b8ab5dac09482d30d84b8c9f375a6"
+    },
+    {
+      "task": "task_001150_4f7936f4",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_001150_4f7936f4",
+      "dockerfile_sha256": "c70b9916a9d7cef3c0a4acea54328541a769f9345a583a6f23d7f0f0ff7b532a",
+      "definition_sha256": "d9dd68538368cac56f097d069efbeecac1d795ebe4f7e552e5b2134f793f8a90",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "a9380e78549f90f62d5b496f94cf7fb6690687195e7ffb4ccdb14bdbcc09b2dc"
+      },
+      "original_dockerfile_sha256": "09755973e9ff074c169c64271e3ea5218086571a1e708b54157679dd10342d85"
+    },
+    {
+      "task": "task_001192_a47265df",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_001192_a47265df",
+      "dockerfile_sha256": "6dc1539768cae5baac6038bc5b4d7b4ea6cded680190b8902fd9656ead7b9842",
+      "definition_sha256": "3da387d5d014f17a1194034ad32d7c09b6104bfb376834d04f5b55deb9d85a54",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "b52c8e95debb46788f0b5478517d6a6a0d1ec41605b213ddec411bda881bf0a8"
+      },
+      "original_dockerfile_sha256": "3036d89884554645dcee4ca2544abaca1ecee77ccfd9a579f0c3b407843f1bd8"
+    },
+    {
+      "task": "task_001862_8c16c6ce",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_001862_8c16c6ce",
+      "dockerfile_sha256": "cef2cb08853e1c9874de51faecdcd8d70dbc9f15f9f32d26ef974cf6cb4d1b87",
+      "definition_sha256": "a5468cbf968b0463e4c9b2c0db0da8451b1b5df9679ea25da49b2222c2959cbc",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "2507545f2371667c3f72d8c2e17127fc333e81daf4472e9ee24ab5ce0a15fd3e"
+      },
+      "original_dockerfile_sha256": "0c4fe708ef095072ebfc6087ea07dcc34adc26127d829a39bd662e4444639c6c"
+    },
+    {
+      "task": "task_001872_32812c04",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_001872_32812c04",
+      "dockerfile_sha256": "8ec5edcc589b6513dc465378704724715c1d117782c985e8888303b83c23edbc",
+      "definition_sha256": "17598f503d49950cee6ed336cf4726c519b9adc893ec61fcf7b5723561bd04c7",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "9ee80d2dd7fd96cd4d9ae35295a69175f3cdac67931e4f049f185dbceb624985"
+      },
+      "original_dockerfile_sha256": "f593c56e8705e0c9a451a461152dafedcc197995ca939507f42c7fb9c4d7a64a"
+    },
+    {
+      "task": "task_001886_ac19372f",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_001886_ac19372f",
+      "dockerfile_sha256": "00a0540c85ae83f7d9edb69763c9ead6e9006a212b7244b44a0ee46f35aa9491",
+      "definition_sha256": "eb4a112a7556b139ac0878c76cc60d20643c9c978b5953507940424da3a4dc64",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "9f6dc337509211998b485d362a320dea1372124f7b4fa626e621cee3e6a8552a"
+      },
+      "original_dockerfile_sha256": "2138b7e21cb924405d3f690f62ac4ddaaf895816966f7222ee74ebd0fd293eab"
+    },
+    {
+      "task": "task_002054_7c247020",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_002054_7c247020",
+      "dockerfile_sha256": "a367843a4f9bd66a33f7511ca2f9f8938cd08e465801bcd7cb436199e45e6cb5",
+      "definition_sha256": "4af31a1e3b4358c0725f5b8b1c49b41a89dc29c15938f56cd30a684e356cfb00",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "f7bbf01d9a027c692ad71050fbc831c38af0287a2cacf267ac0fe47997ef6cd6"
+      },
+      "original_dockerfile_sha256": "9272144beadcdf786279ebdb32a76432b8a119defa5965d1b18ed22c7531fe2d"
+    },
+    {
+      "task": "task_002063_3ef26d00",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_002063_3ef26d00",
+      "dockerfile_sha256": "f7fef84968c196db8f641b75291a57dac65ba7600243ec641bc97cea0dae5320",
+      "definition_sha256": "6fc97caeb9d98f8f3860464b13a1e8d3e76101b73ef811db5ee1eca4ee0fb8f1",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "035732a06b6f9d820dc4d85f5f1140e0272f26dcf0d1c7886ab48cac94890255"
+      },
+      "original_dockerfile_sha256": "1e492e80fc970c66de356e8a94ca91f3000e95fcceebb60d23cdb94f708cf160"
+    },
+    {
+      "task": "task_002345_9f348c28",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_002345_9f348c28",
+      "dockerfile_sha256": "ab58cbe9a89af7cee1549f39bf8406d52c271233471b79c5ad63b44d32ef69bd",
+      "definition_sha256": "c025362c0f074d107869f7a6a1540f1eb85ea08bb1ca534892bc3f5f4c48a0b6",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "c149cccf3e73a061020009027aeb002739d5aec9fcae11aa8c65b10662b30e34"
+      },
+      "original_dockerfile_sha256": "5a0769bc87894ce40e12afe0e01ffc1ebcf1372612a7ad6b30518f2fdaeb6beb"
+    },
+    {
+      "task": "task_002396_94907022",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_002396_94907022",
+      "dockerfile_sha256": "e7259bf5b0d88e08e6e924d4d6712b57276d6336c31b071d92ef262587aaa79c",
+      "definition_sha256": "8546a9a3e53d0d8e52347e203471b340e920f05c789969b821c502d7c197c54b",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "56f2e13cd1c0106b5a16b887967643563b18ccb56e5e7cf7ae2203bdc4168a05"
+      },
+      "original_dockerfile_sha256": "29aba934b19b11f392b81763b88c3c2d72f6fc3e84506057df56672c3705a06f"
+    },
+    {
+      "task": "task_002427_fa742052",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_002427_fa742052",
+      "dockerfile_sha256": "25090f9a27cc638e28a9864b549f5e9d76bf4b5a0d498dd1e4056b6a3c924bb8",
+      "definition_sha256": "8769c64a82241726d09acef48126be9bf8dd0f725f8b71cd36abb2d762da5a5d",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "99da06e6f3162a813f27953f87c72157bbe916e236b091eea439809704e85d4a"
+      },
+      "original_dockerfile_sha256": "98b4e4417ccd328fe14d3ed795775789a2bca09f7ce976405c939f14aa7d9752"
+    },
+    {
+      "task": "task_002463_d9097637",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_002463_d9097637",
+      "dockerfile_sha256": "191cac1c45cac0e9908284875ceefe68c87c6f6f7c1ecf6a729d6eaf4ba141f5",
+      "definition_sha256": "e8072e83f4be4a806cf420f01438066f4b6602752788ce379f950a5e0735fd7c",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "8269cf435bb4f616011ed6c57c844233cd3306589c3a7fb2f778808ff385ecf7"
+      },
+      "original_dockerfile_sha256": "ee7d4784ba358ca1b457985134d38621657fac0c41844d3c90c012a7a628908d"
+    },
+    {
+      "task": "task_002487_cab53f97",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_002487_cab53f97",
+      "dockerfile_sha256": "486ade40ecec00f7991c60da382b09d0707e9af39553de989457345dfa1747ba",
+      "definition_sha256": "973615159d18e493cc721d367d9270e5ee152fdd75c7ab4638fbb412abed5005",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "8fd720490091e2b62c4ed6372ebaaf964f1a6299f154145380d098a053d7aff9"
+      },
+      "original_dockerfile_sha256": "46b73ae5a91e8b6e3adff8524bf2687169ae12fbeb21a30e5f15ff5ba823b4db"
+    },
+    {
+      "task": "task_002581_11ed779a",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_002581_11ed779a",
+      "dockerfile_sha256": "83ad438f773f4ba9dc2e810dc72fc8bf0b00f9918451388e5c56b45424991759",
+      "definition_sha256": "dc66beda026839e02c66fbb923cfa99764ad91436a244dda64d48c3b1871322a",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "087d672ac2668a0688844981338b00329ae11e6310d6e866ee73a0931cafd10a"
+      },
+      "original_dockerfile_sha256": "601dd78b591baf1fcd44b41046f97d822d5bfb6563a2aee9236b8c319a8602ee"
+    },
+    {
+      "task": "task_002944_08040037",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_002944_08040037",
+      "dockerfile_sha256": "2137fca1bdaa7b3fe841cbc2206761f7a5286321a3457de5f6e09e0f10b205a9",
+      "definition_sha256": "de31f44f83adf276d59ecf129f8e1aed620095a6133cc1d7b88cde9333a34b47",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "d86ffb8e562bac2a14e0ee46a8321042fb85ee2f7823cc3568f9fec2af8812a3"
+      },
+      "original_dockerfile_sha256": "b746fbc9cd0095347ba00e9cd4c7ab0acefe35082fda4839c217e3cc249b1678"
+    },
+    {
+      "task": "task_002959_8f669053",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_002959_8f669053",
+      "dockerfile_sha256": "73e91b237b0008f26652a220ab18fce22ba089e65672825253d5fbd2f08d2441",
+      "definition_sha256": "cf7be120492f251d7a7089b92f823729a173048fc215c33431c651320c3d77a9",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "b027f9a8943a9ba8de1faba5fabe57578f86cd01a47a6cdb254f588d0038fe80"
+      },
+      "original_dockerfile_sha256": "78a6368a5f83d17da6d2f5b98e436dc8acd31daa121145cc9a9fa5d122254f23"
+    },
+    {
+      "task": "task_003485_a06535cf",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_003485_a06535cf",
+      "dockerfile_sha256": "ce5071d85c7a7572c89201456717452865fda4b60ba4f5666a59531927cd6edc",
+      "definition_sha256": "fe13d5f2cce3a03e26ec0a1aeb06b54aa7b09ee070a2fb9971e43492e76e6c24",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "cd3f047e031bf41b63a00521071ebf090b4646426181758ebef3f0751e7c8541"
+      },
+      "original_dockerfile_sha256": "702c5880d471fc9dd7ec94d7419e4cf0d0ec2e7b53a998303205918575dfa9fe"
+    },
+    {
+      "task": "task_003540_8dd830c3",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_003540_8dd830c3",
+      "dockerfile_sha256": "eabda5f04d2cc29255952e0493281ad2e1b1efc90afea21c4175efd744ec977c",
+      "definition_sha256": "24e8ee80552bf832509d46d8921ee2065f6fa2a56e2f45d273fa9f76bb400f6c",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "073a5cd2b0ebb6dba3ae0b1cf9d250907a81748886bd23d0e42f8ae6bd253d47"
+      },
+      "original_dockerfile_sha256": "583914048c5b364ea23bad11289c4d10025a61908af905c9d02a108ee681c0bd"
+    },
+    {
+      "task": "task_003548_45ac0509",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_003548_45ac0509",
+      "dockerfile_sha256": "0df1b1be50de4dd8b69b76f050b3640607d3b0756c70093e4094d2c4be4a8a72",
+      "definition_sha256": "02d91ec03002c39d83c9a0fd93bc236ea54f1dc3e2de48b20bcd53e8a588b353",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "bd39d4ec6141f4794b625b65839285803dd838e88cbb57d6b37575a5de9d2081"
+      },
+      "original_dockerfile_sha256": "64c45a6314dd6857c2852de0ae8b62cd8cf6f501c41d44f38abfcd28faedb901"
+    },
+    {
+      "task": "task_003740_9bec6ff9",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_003740_9bec6ff9",
+      "dockerfile_sha256": "8b9f62f35251bfa9b8153f49439490545139bce3df5186822e21ce036fa14f9b",
+      "definition_sha256": "9f7da85b75e49b5be09f6563127932c3c70fafe4275e34316b3baa76a91aca5b",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "975cf62c4d268d943ad192c9d41b2afc12768c99329bb7145a92e5c74936a2f9"
+      },
+      "original_dockerfile_sha256": "8fe1a7e049c1f629020027a5e0cffcea426077a38c0e7521bfc66ef2b2935c43"
+    },
+    {
+      "task": "task_003795_c903c353",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_003795_c903c353",
+      "dockerfile_sha256": "31c786c53f0aa4816f06e2532622441fab1227a795545a7d04c9565b9e1fb092",
+      "definition_sha256": "158234bdb714ae620d549d2c3d3ecd2ed32174baaf79c4faed6e1784770f09db",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "e32521099dca9741a845b4fd08047543025b1429648d5a853c3afff2828a6b07"
+      },
+      "original_dockerfile_sha256": "6e78f10e4b63d7ad40a6b357431195ec116b5b977890a82677ba5b67154cca3b"
+    },
+    {
+      "task": "task_003835_745dffc4",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_003835_745dffc4",
+      "dockerfile_sha256": "95a5e746cb608cb487c84a6824ff8ae55d756f9a9f75573e9246c3ebdab4871e",
+      "definition_sha256": "1720db4d9cdaa8bc409d9a4142670ba9c441a2d9ea98cfd9bbebc82d7248cab7",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "77faa9e89a814bdea3e87cfc87dcaaff41b6e0c214fd4bbd076c56c6687cc46b"
+      },
+      "original_dockerfile_sha256": "2d7abc0ec3da25109460ffad8cf7730af3e1bdb9d881940487c82feb651936af"
+    },
+    {
+      "task": "task_003868_4e0a5d55",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_003868_4e0a5d55",
+      "dockerfile_sha256": "c7baf6211ffb4fb19907e3687bbb998f03dd2c09419c1e6e1a537d081249e6ce",
+      "definition_sha256": "b31acd1e87f969bded32656171af9efb745a7c3f6e78efaff2bbd401f5076b48",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "378dd84ceabf537574293b9423488a1a9625ff0849a4ef9f91611c34c6c82c7a"
+      },
+      "original_dockerfile_sha256": "cb935bf65fa2df5a49d711a9bf547e984b3a7b36ab7a0f770454ed448f4a7612"
+    },
+    {
+      "task": "task_003901_0d8b77bc",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_003901_0d8b77bc",
+      "dockerfile_sha256": "b66459f6fe7402ba1ac45de522b224e342e9afe0ed52d5b9bea8728d33cb7739",
+      "definition_sha256": "5b1033fca12262837b498a1d7ad7248b02312d63adb72cf4a44135004199b9d6",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "950b8f6acf14fc250d6d5d2e060205639593403d518a1a5fa5278ffe590d3646"
+      },
+      "original_dockerfile_sha256": "857054c09fd453931711b7c0f0f3bef692a174e17c9d2208f321220f3a10253b"
+    },
+    {
+      "task": "task_003995_62612a1c",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_003995_62612a1c",
+      "dockerfile_sha256": "a42ec8369168891e09c768904a1687e9b6e01db04ffa5acfde7a29b24f663ed9",
+      "definition_sha256": "b4b1f24f2c725c416dcf0be3ba96cbd3ac0708e0b17210dc877257fa77eec3f7",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "ff9ffed7461099fa81a04404e0f09d1663e644036defdeac23810a1c74bf34d5"
+      },
+      "original_dockerfile_sha256": "a993a093399e03b9eab7f111ec61f99f1fadae0ab88cdc39a1e9b265a027117a"
+    },
+    {
+      "task": "task_004287_2dcbacd0",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_004287_2dcbacd0",
+      "dockerfile_sha256": "96495e1d8d5ddb5e51379860b2fe411b1742fab9868a83882b38577d50824b32",
+      "definition_sha256": "a5b17fdf7e4f0dbed00237d33c9dbe12f56882cac7cd8b7be7752d1d218bebc2",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "e606720c53f623e22302f94571e3f6708bb1438a766e3346c52df41df4bfe997"
+      },
+      "original_dockerfile_sha256": "3c3e251ecfcafb7c7832b4ce7c8b84a4866789931763ac6461b4dc8c1c05a472"
+    },
+    {
+      "task": "task_004341_e39638aa",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_004341_e39638aa",
+      "dockerfile_sha256": "d0848bb7ffe9c211d1d7ad50e2b3fb67ed378abcc33ea210e237bd8bba123a8f",
+      "definition_sha256": "92173f7f8cd957a939c12d5d99e4b24367374869d8dd92abc341048e5467c779",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "3ed3d55f5f14c1b498a3c7cd3c2939e196e25d4565355184dca7d3266e7738bf"
+      },
+      "original_dockerfile_sha256": "c90728e0fb0ea04e0b05aa8ce5e9136c839bfa55dafd965c76ffa330d45e43ec"
+    },
+    {
+      "task": "task_004355_b41a5d50",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_004355_b41a5d50",
+      "dockerfile_sha256": "74bed166dea5077acf8db04e3dfecea5ad5c78ed1f3eeaa9b618c532547b3428",
+      "definition_sha256": "3cfc1b192424ae4d83140e8fd99ad990336bcbbc1ba7832d1f5c5bb8c145a73d",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "37e0ed59f947fbfd99b5a3106ac258b6d2dd2c18b65457e40dde98720bd62295"
+      },
+      "original_dockerfile_sha256": "1536e75c266359355dc9c5804a282a5674de8d05d3653b48c3479a3f50166ba5"
+    },
+    {
+      "task": "task_004470_b3d3970e",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_004470_b3d3970e",
+      "dockerfile_sha256": "b4cecdefe84a7cece52ebd4486c4329fc0e5aa0ea243caa0ba52f3a08548e53d",
+      "definition_sha256": "dbbb4a3a0111e412ef724dad4e38a270958258fdae1b14789d705846fb87b3f1",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "1ed157fc1e2c71bfe1eb9108a139bcb3afa1c53ebf362f213f5bbde2e9375ab5"
+      },
+      "original_dockerfile_sha256": "08add66135fb9b153cf16e5bb8601038d64eac37d06934f39daf1aa81d89181b"
+    },
+    {
+      "task": "task_004480_41458602",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_004480_41458602",
+      "dockerfile_sha256": "3b87d4567d0ac6edb05fa28db6694d432b513371f3aeefb3d53df9c8ea82e638",
+      "definition_sha256": "a8a98668691694f3ed43f600f6b8a5854b57a40511b7c44d486d161c351fc8ff",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "674ce79e709934e31ec720d6e6773f5f9725c9b83a0c2be4db996a9fac8aac1e"
+      },
+      "original_dockerfile_sha256": "ce8296650d34ca23651fe6b078713008024dc16b1a69eb12284ac7f630a6f5df"
+    },
+    {
+      "task": "task_004511_edf0103c",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_004511_edf0103c",
+      "dockerfile_sha256": "7c0b10564455fc9482d9ecf5d7739de3597cc64b1becf96d380449f6872f4c39",
+      "definition_sha256": "7034b1509a8e21a087150fc98b9c0ba7f179d5ddc3acf6548e2b41d27390b925",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "882abb87f8c023b8b2456a2d44618c14ddfd59dcff0d28eccafe7b63c0ec9bf3"
+      },
+      "original_dockerfile_sha256": "6f4aa0e855d7dd9baec461b718d0fb07fdaf12888d41ba96cd0d4bb26ba95a52"
+    },
+    {
+      "task": "task_004515_16e158b6",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_004515_16e158b6",
+      "dockerfile_sha256": "990c5028a81274ab6c53ddbcf30fe2621d806c6db1737dc1d03279fc4e591728",
+      "definition_sha256": "4b932206101df78b37b50ce802e3bbdd82da1b400fdc0a0fa49933233d812a30",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "f9c5ed6a14b6cd0d889129ded562f0ed14f9e93b3debc29363e633dbe3c5ffe7"
+      },
+      "original_dockerfile_sha256": "fb378b983fe6831db92465ec95738ddd71552de8dd7420a2d2591566d6328a7a"
+    },
+    {
+      "task": "task_004547_dd18141a",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_004547_dd18141a",
+      "dockerfile_sha256": "cfa43de5570b1af9564a1349736566f48221468b26c0b91eb6dd28160a4e2b04",
+      "definition_sha256": "ccaf82cce640a565a2ffb30e5a5534a940f03468746067949b0a3129313f95e1",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "6082ec90f125f412761053f56b763e65e07f3d9dd41023e664fd1a6514de435a"
+      },
+      "original_dockerfile_sha256": "eb5c6fd763495db9199c8f62a3c716fcac8601942ff7cb5ada2d51a7b6e4f241"
+    },
+    {
+      "task": "task_004741_da6dba76",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_004741_da6dba76",
+      "dockerfile_sha256": "e03ad473f063a52482cf610a96b3aa3e399b87d2e3390209ccda0c66be315132",
+      "definition_sha256": "afd89a3e9da5fa15ab9d90dc2a6c09c42a6aa163fca7b39fa013992ffeca0fff",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "82f00dc8efb6cea409f665cc32c0358df71a14d8fa2a54e4b06b55d068ad2535"
+      },
+      "original_dockerfile_sha256": "48482ea324923980311e30a453e3d66c8f7bfd542200d3c83568b8c572241c3f"
+    },
+    {
+      "task": "task_004893_053c1b26",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_004893_053c1b26",
+      "dockerfile_sha256": "2e5749fff6ea43cadf66dd2039c98f00c601aa861478f3c55331257e69fb16c5",
+      "definition_sha256": "f842764ee06a408a7b84008fa188e486f34bb643357c9d5d9c198353a837f85b",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "553d4d8f872e14cc4dbbee66c156b275c645e2835977e9cfb8d5d5e6cb5508b8"
+      },
+      "original_dockerfile_sha256": "134551ea62ddb7498a2ca00f5ee7cf4a04f15d819cc43ac64c14a2f0bf18dac9"
+    },
+    {
+      "task": "task_005164_d24d6902",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_005164_d24d6902",
+      "dockerfile_sha256": "76d5d52ebbfce69ad235fcb636a3a3771e635182eae894431a19d460233c2a3a",
+      "definition_sha256": "bca3447c6f61a9e01fbad781434088b0502871e815db8549d1bb1d27ef5fad3e",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "3d39fb5066d53b586e38a4247efca6eaa68cfae8d006c94f38152289ed6e5be1"
+      },
+      "original_dockerfile_sha256": "2ce45d2155288e57c535d3cfe36b404af4b8abd683a95d2bb6b9ec888f9be926"
+    },
+    {
+      "task": "task_005225_e8860543",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_005225_e8860543",
+      "dockerfile_sha256": "a1cd539c0f1e2c7a156ac15afbf3da25c80b5f25053cd7c6fbe830faeee47429",
+      "definition_sha256": "4d4aacacc90196ee1a0ccd45f2a8a317e2db6e3e82717bd6dccc3dd6e0ecbc8e",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "6b7b3de7abafe8924cbb6deb702950f6611f004bc4d47691f849e05d7cbc798f"
+      },
+      "original_dockerfile_sha256": "b8c73cac0e7e631979694a631f164e06185ce7ddce386baafaa73fe0a79e8958"
+    },
+    {
+      "task": "task_005312_1a44b7e8",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_005312_1a44b7e8",
+      "dockerfile_sha256": "a0603f7bafae7d5e9d719dc685b67ccdc4620298615fa023a20a065c5e97937b",
+      "definition_sha256": "fd29f48758bf11299fe06ef4e57024f4ab61f8f9d3676ef2b6a5efd5b34d0c4f",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "5752d1c14de6d5dec3e91baf5d25c4f36d7f5a523653c483740a25852951d4e1"
+      },
+      "original_dockerfile_sha256": "a083a3bb46efad04c6de11800d3ddf8f49c8a8680972bc04c8da21b5db972303"
+    },
+    {
+      "task": "task_005374_41785681",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_005374_41785681",
+      "dockerfile_sha256": "702ff99f69d3ffefb69c32e682aa8fb08cf752888dacd03fdf159388022b6829",
+      "definition_sha256": "0d7fc593316432065b83d418ff28afc207e1e69613411414ac44752cff441543",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "826a6754cc2555180fd877e2fdb0e5471d4b1ef1df95d286c3d8b3738b6fafaa"
+      },
+      "original_dockerfile_sha256": "a6d46d729ddaf7c5f95b0029898a9c7bdec73f29267772ae2208d45c8020ec53"
+    },
+    {
+      "task": "task_005455_d7d5d2b7",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_005455_d7d5d2b7",
+      "dockerfile_sha256": "ed5f683f76db0394c51ad2cac123f9d889306ec0718325dd692a2ae082c72cb4",
+      "definition_sha256": "c4efe2cad5fc6f882439b44757a8e095325defa5d4725cd0e614b45b86c3d2d9",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "c9a3c7f4fc0726069afd9b178a06b64c71d8e98382c32fae3f2aa98b35b51251"
+      },
+      "original_dockerfile_sha256": "879cc68e1934caa5fd9dd393b818a3673c75a275cc30ec3402244e31cffa9f2c"
+    },
+    {
+      "task": "task_005597_47b050b8",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_005597_47b050b8",
+      "dockerfile_sha256": "0c5b3839e0b17d3c5bb43fa3e0fea8a23d279c5a1010a378b7bc50e68fbcbc2f",
+      "definition_sha256": "f99ddd89924b58806e0dc1fadabe25a253dbf73996a69ba07d12f39f962ac089",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "0fb08a09d72cb84130cddfcc996db797153202273636a21fdbeb925dc8987292"
+      },
+      "original_dockerfile_sha256": "6658fbd689494378111d1ac4e514e9bc3ffa6ecb246fb6f64e20b16413967f58"
+    },
+    {
+      "task": "task_005631_a18c1fc6",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_005631_a18c1fc6",
+      "dockerfile_sha256": "3e04c8f9bcd5d0feaac1fe017e38c5a7646239578f04d96880eaa50b200a5188",
+      "definition_sha256": "a681b7eb524cc86890e067740cca90b430e47fe1920ea714a7cbdc2b93dd3239",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "13eb366ef067c9bebd992762a440fef383d0df042405c790209fb70a00c86fd2"
+      },
+      "original_dockerfile_sha256": "e484409b2639413a8726199ab42ae6c04624b384228fa98a4cdba36b6564f08c"
+    },
+    {
+      "task": "task_005752_d314a4c6",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_005752_d314a4c6",
+      "dockerfile_sha256": "9f5a880be54328a2375d5a7d113fd199dceb523f61d27cac49487748db8a7d90",
+      "definition_sha256": "18977b57d2ed28de7ecd9e721cb2f6f89b698eb7e00f863627da649f7e4d15e8",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "4d98df37af1c4cae56ec78788a8e572e19d395cac7eb59bffaa3b87d0e6d4f7f"
+      },
+      "original_dockerfile_sha256": "1882530ec04971d9fac72cde8f96a88c6869985d2fde4714db1bf6b1451e6bbe"
+    },
+    {
+      "task": "task_005810_87d94d03",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_005810_87d94d03",
+      "dockerfile_sha256": "89af8c4d58edd299c2c27b98418c423d218dc19710f457cf9c1f12b82288f476",
+      "definition_sha256": "090f7b7283a1b8c159cbf0a825dc768df74766400f3e3dd5ab048fc73ebdb371",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "2d282005629ddbc1df958315880e87ecb3a560919314a56185262088ae2921b2"
+      },
+      "original_dockerfile_sha256": "ab92f4a4ddbe2617cf19fa87ecc47587c32ef78018847503e7878a5d715adec9"
+    },
+    {
+      "task": "task_005874_b35604e1",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_005874_b35604e1",
+      "dockerfile_sha256": "d7eb3a3d2be3a79cc40e74a5e246e7a4534ab3f69b8394dee4ce1dad7e3943bf",
+      "definition_sha256": "28fc2fa04bf214dbe08d0051b1c69c24320306f464f94bbf8f0a867b87cfcb8e",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "898771371ef5f0d4d982e4c1ff06ed9171a7dfe05d9a99bda07479d1ab894cb6"
+      },
+      "original_dockerfile_sha256": "fdcdad6b8d94d79d6e0bfa0eb7e39ddfd1c5a0fac5b7d9c91a387474ccad1a93"
+    },
+    {
+      "task": "task_006034_c90af39c",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_006034_c90af39c",
+      "dockerfile_sha256": "97c2a501c585de4bfefc8c4cffd43238c9cf8b332365d21162ed10d9d59cd927",
+      "definition_sha256": "06fd6fe328efde4556ef47b26e4f595bb45937f5edafe5c03330651b1e442763",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "9b18fc30df1574d8a4fc196a5eb831e7b51c49fe17adfac6cc15bf77d14b1736"
+      },
+      "original_dockerfile_sha256": "88f19001c83462fb36d55e7814e08b0c9deed94b23e043ffe59f37c0828b1f6e"
+    },
+    {
+      "task": "task_006049_70b7c6fb",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_006049_70b7c6fb",
+      "dockerfile_sha256": "305295a407b2c8de5da2755f5ca5ab5e90454228321f0f52db455413e198b96b",
+      "definition_sha256": "f412064be1ea4aaa9f7d7de3b22a75e71e24ac37636e5b229f31fb2e3470412b",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "01a8aa0bbdd8e2b1444061730dbe93ff09b3b448d6646ba6ca300b977fd3ef10"
+      },
+      "original_dockerfile_sha256": "008c71e63566138282c193f035c542dce889a0b10e59ec9b09dba3f36aecd011"
+    },
+    {
+      "task": "task_006108_53d5cbca",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_006108_53d5cbca",
+      "dockerfile_sha256": "78dca75ea11be0cf0ec5eaf45150a6fa75c8e80bdac28bd4f0617503ad7055bf",
+      "definition_sha256": "58a5ac15f88acdd8a5696602767f3a1e279be504f6cf06ed0eec16d6ff9741bd",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "c6b6f5b769fedf7fc57634dded997ac0bd9319d28da5525933bb82ef5f77741e"
+      },
+      "original_dockerfile_sha256": "07da4c06203e822cc8aa189add6c43435dc96a6a9b682f2b2ac43a73a5461049"
+    },
+    {
+      "task": "task_006161_455e50dd",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_006161_455e50dd",
+      "dockerfile_sha256": "9a596944bbd4444dc8c51a3d6d67a2747159d44ba07b466db784d66157166efb",
+      "definition_sha256": "10e84cbe09a11ec9a5d99f5fd7e0727771254caed894c112b3fa7b9ec71e4fe6",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "2921a9667166f1613e90a1f6cceedb36a917f6f22b5d71161a6b4564a8eaf617"
+      },
+      "original_dockerfile_sha256": "d27bbd29ee0584edc8ee085671ad73ef6e562534dde3408e0752aaeacfd62905"
+    },
+    {
+      "task": "task_006199_44ed4554",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_006199_44ed4554",
+      "dockerfile_sha256": "1671503713f6102d42a7efe81eb2c91d8a139923f4df805d4b71807ab6c58e27",
+      "definition_sha256": "905c26fe8ed79344a54e1abccc4cb5a84dac20e26ecc642225a6774bc86a56cf",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "53bb3c72acc5169e5bd4f6e7f700d179ed13102e84e1be5f3d00dc9e8c5f1b2d"
+      },
+      "original_dockerfile_sha256": "93e8158e9619e2b67923e0cd0563a38ecfdad08139fd7ca1fce42dbed43b4462"
+    },
+    {
+      "task": "task_006311_3b0fbd83",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_006311_3b0fbd83",
+      "dockerfile_sha256": "1859c41aeb94b15d444c2a42ec48e1b0480037993f45c876e246990e8a6f028e",
+      "definition_sha256": "ae56d4f8584acc48249a151f6280f626f8286ff6e181046ded29f39630f1692c",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "8dd9e58deba591197b0194d332a425a2ba8c002f584c159a6ee1093ff67c79db"
+      },
+      "original_dockerfile_sha256": "808a101134cc39941b5f4976499b7941638ec8d397ba05feb98c9192fbe0e7b0"
+    },
+    {
+      "task": "task_006523_e838b080",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_006523_e838b080",
+      "dockerfile_sha256": "5a0cf4c103699d6f2f232ee22e4ee56f85860e80b5a9d552afb8666d80856d4c",
+      "definition_sha256": "188f23ed423f234844277a056ea152416e41c15d29e79f21f4bc6c42924bd181",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "acbcf30790b09d923dba95554060134a513405b36d44b5ce427605fe9dd56b5c"
+      },
+      "original_dockerfile_sha256": "d48b451c91cacfa702b8107bafb5c682bd0895065909a07d596daca5f4fb0ed4"
+    },
+    {
+      "task": "task_006612_69235f4f",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_006612_69235f4f",
+      "dockerfile_sha256": "3b637a61d5b1f8feb6273b439aba86d5a34185b0cc85c2ce9f5ef9e1bf61518d",
+      "definition_sha256": "bb6aee5ce14875758f146b09c077f8ffb2a4b2f5fa4205e38ff7def733024d39",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "c1cd1d08c5b4ab3e845661715a39f86ee7253a94b3995d7d4327453e7cd52897"
+      },
+      "original_dockerfile_sha256": "b266303234bea0add2928e0de18ea75dd576ec190a5efbbacd7a5cd3283b2e07"
+    },
+    {
+      "task": "task_006627_0bb9ca4d",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_006627_0bb9ca4d",
+      "dockerfile_sha256": "6e1ac9ea419e162e0820f57a7b76aa97919ab8663362c56602e102460d7c9c78",
+      "definition_sha256": "bcd5f27ef56557d7b8c5b9ae22d71c3447daec58b8125e4f5a970bc4673f232b",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "311f8765d6e4a005f3e3b0d9f0c7052b7b8ec11fddeaa5ab839bc001f766df9d"
+      },
+      "original_dockerfile_sha256": "0d9ab52ac26fb8e0c116fbdc14e22d5de8c3e06a599fec2ed720d5ab8fe31f36"
+    },
+    {
+      "task": "task_006731_0fd0f6ff",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_006731_0fd0f6ff",
+      "dockerfile_sha256": "2813d8122e8f7bf6e3f83c17c90ed66cf13043a75e65acc8142eaa35b0775750",
+      "definition_sha256": "d0bd72396187635cf613de1ac5653553c23ae4be3511f5e8dfd5a261b6d81840",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "4cfbd56ce329fdff4706a3f31b6347ea883c519ca118af2bff0745d0f113f937"
+      },
+      "original_dockerfile_sha256": "d128d82f73c1cc7fefe3c97b2a1c6382057e848779dc4c20b22c8d10acff0953"
+    },
+    {
+      "task": "task_006766_8a9ee349",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_006766_8a9ee349",
+      "dockerfile_sha256": "dc629400bc99d4b8a4ecd57faceedea6c4438502479c443b10049db591ef1dc9",
+      "definition_sha256": "449e4e67d81221c6c28e2cab905a40bc3ddced1a73cb47f40a742be138778070",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "7b590ecf6cdd9b2b77eb141beabdb53beb8ae6d2edcc651d5855f4117fa9ec42"
+      },
+      "original_dockerfile_sha256": "10978a020ab86ead7608ee9e3617572388a964ab6aaa33b1939bdeb117504558"
+    },
+    {
+      "task": "task_006807_7a6fda17",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_006807_7a6fda17",
+      "dockerfile_sha256": "cd04fe20e245c7423daac09800b676e1b88f28b93b1e9914796fe72654dadec6",
+      "definition_sha256": "d267e85ab8e2881c6e19823e0ac0cd721c78d6c51ad5cada00ffdd8216572de5",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "a40e6b30c6d6829a1f4910f0a17d924b9d3dc5c2a2cee97ab34d1146938833ec"
+      },
+      "original_dockerfile_sha256": "4f2382c254888d06b9fa24cb576fb1a7b556f66a7d89649939aaa9884c828eef"
+    },
+    {
+      "task": "task_006937_129618e2",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_006937_129618e2",
+      "dockerfile_sha256": "9005b20ba9be56f789ec617155fc30ab3b523f233d9c0e1237f65391a32b32ac",
+      "definition_sha256": "15000e494437983f54e3aae360bb63697d81f374a54c66682f1c7ad48a0f3e6c",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "6da8618d5f10952292fa61eabcf54df076f3a1407667a1988b6c106a009de6ee"
+      },
+      "original_dockerfile_sha256": "1314e873b645629d257eda603196ec96faa72764263deed9e91b65abc678de84"
+    },
+    {
+      "task": "task_007278_a61ccfd2",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_007278_a61ccfd2",
+      "dockerfile_sha256": "e9469a547479c504a65375cdf6370d8538ef9ba4e0d7160a07cdf0c8b3f8a3b1",
+      "definition_sha256": "327c922ec6dcca41de498193782e87ad600034c3954389e13b8fbfdb51de21f8",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "ddae3053d72ca0429bd205a661788887e96981661721e9469552c04c7db06c7e"
+      },
+      "original_dockerfile_sha256": "2dc526bc603c5892c103124b352a0c87bf37a0f49c068af0d1a4baf5d752fa5b"
+    },
+    {
+      "task": "task_007331_0e461556",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_007331_0e461556",
+      "dockerfile_sha256": "651c394f4db0a26d80a16ba1a9653211e9fdf15d292747cd3311f4b13972123d",
+      "definition_sha256": "2207188b3568d354d6709c196914552814b3438e2b724b57bb2a73c88ff21116",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "0d3a8e1feff109364b382cab07030f40e4da3bf823c630d411cb1def8cd05393"
+      },
+      "original_dockerfile_sha256": "9f11a91d21b879bf83698995aa210f6e09522a52c542810c667c33512eda36e0"
+    },
+    {
+      "task": "task_007474_b1954e15",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_007474_b1954e15",
+      "dockerfile_sha256": "8c3f8e5766169ce3b4e083d525d611f47f23d7fe8d7c8464bc5a3014940dabef",
+      "definition_sha256": "100c5858d38de007eaa6c1035dcc9192d5e4f95cad55ec830ffeb8c0c2986739",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "3b4f61b812cfca13260e1b6d10ba1e6d89ef536d31b47692805d9588e722908a"
+      },
+      "original_dockerfile_sha256": "3d8e326525bd55c870ff71e6af36328023473e94e2c9d38877705d2a9d2f52eb"
+    },
+    {
+      "task": "task_007518_99689970",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_007518_99689970",
+      "dockerfile_sha256": "c60e76cfc3b25f0f36844d517fa08bf8293d80b902936c750e1e0a7410507da5",
+      "definition_sha256": "ed51b8fc51665a0cfff98b9706eb6287ca92c0da41c71387422e8abb61193a53",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "2319aff8c9cc797cd50f5063948a8a4f167c02c7f7d64c5ef9fb6aae4a23c1a2"
+      },
+      "original_dockerfile_sha256": "ca270586822726fe421d917716b0c27c1f1a755e133baa229c53cc702b57b4f7"
+    },
+    {
+      "task": "task_007592_d5aa2ad1",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_007592_d5aa2ad1",
+      "dockerfile_sha256": "e282441bc0cd721bb2da1dface67ed33f74619dcb57cdaf4a5e379acd05d5a75",
+      "definition_sha256": "c01d7684d99295606a672d8e3784150e08df857e9899f391b74b28d88f562e4b",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "8d8c6ff50ba238c1e80f870b3b6d804636a29309317dc979b0872a50bfce6ece"
+      },
+      "original_dockerfile_sha256": "a7032c9224e3b073c321bcebfea4aa8457dd575039d44d3a7dd93fc7d29ab6ee"
+    },
+    {
+      "task": "task_007652_5923e014",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_007652_5923e014",
+      "dockerfile_sha256": "276764726f595eaa19e0c18e44bd2d4e4ab064ff362c650410ecf5673c6a5940",
+      "definition_sha256": "5d94402bca29e8e41a87ae568d1fbee8dad7a36cf7271547692a6534da41936f",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "26664c6b1a9f5640a6d7957052cccc8bbb4ac73a87a679fd480ffa3312a0015c"
+      },
+      "original_dockerfile_sha256": "4407ff0fae36e14df812934b5a1b28ddc9c95629cc8783bf9425e96a6ca92ad0"
+    },
+    {
+      "task": "task_008086_7e64220b",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_008086_7e64220b",
+      "dockerfile_sha256": "47d3858b45e1ad86fe62aa6e5754bc2dd7ffbcbf19372e4975b48770f6a42b62",
+      "definition_sha256": "5673edd6003b2e035cb0bc80792de3dba5e6a6ce6817f7306c9283b46e9fcdce",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "5bc62908402e195398a173dfe577eb97b2d1045968e0e7d6dfb2661a8aff638b"
+      },
+      "original_dockerfile_sha256": "b4c95099c2b089fcef5446635ed5fccb9d89c909303314cccca85d792631931c"
+    },
+    {
+      "task": "task_008128_4477daa8",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_008128_4477daa8",
+      "dockerfile_sha256": "d7bce3340aa42ba0cca972552715935caf92acf2034570f36a7ae52deee2c362",
+      "definition_sha256": "7451e2b3ace531aabe7e4ecf428bf4cf55cc88641cbd130bbae90d9fd20cbb92",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "804c57f1c896448f51614aae255bb5df999b7724b97b5b9bb7dd7425889cf14e"
+      },
+      "original_dockerfile_sha256": "93bd7e0c64c97d92436d178b38a06177c4418fa33eba2581e7b014d9d4a168ba"
+    },
+    {
+      "task": "task_008297_220fac1c",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_008297_220fac1c",
+      "dockerfile_sha256": "c00e8d16937e7b89cdbe8285977372e4383bd8366866a7cda64b87d35b09b2fb",
+      "definition_sha256": "434547abc2d250a6ea2694af702afc3bb381993cf50af62051eec4aafc135bd2",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "9993ad170da65fc67f927d972f5679eb99596cd91568fdf37d67302f01d24a3e"
+      },
+      "original_dockerfile_sha256": "ac7cc11bde1c7f6444cef2b293440d2899b24f5261418866629e1f938226aac8"
+    },
+    {
+      "task": "task_008332_d8ab5848",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_008332_d8ab5848",
+      "dockerfile_sha256": "8c0e96d26fa0010c6ed19655f289261c33a5b243323aa303b8b4a0172f3705ce",
+      "definition_sha256": "d1a3d9b3b2fcfac0d177e7200f78f30ad8bd7bb1912f89c4ee6711da3a3b8884",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "aba3af54689402f848ce3abd43f1c7b9f442c3e3bcc22891f12e96e63a5205e0"
+      },
+      "original_dockerfile_sha256": "9d3f872eccf8ab30888a2d4a8d4b36f11f939ef1cfe71f55664051bea3f9b9b9"
+    },
+    {
+      "task": "task_008394_60efee04",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_008394_60efee04",
+      "dockerfile_sha256": "c1a408c037da5bf337b11c3fa24833e707bb2542d27c512529d9ab1cab676660",
+      "definition_sha256": "ade0402b6836ef5651b5b4764cf9d9c7cd108e591d08a7f7556359a3d1df4f72",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "0ed3852daec05cf3ab3991dab617c2f4064223c7215fcd2d4c7156888712b82f"
+      },
+      "original_dockerfile_sha256": "a5d7bf73fe6ecc98126d4b6b80ebb7ada55c80d42b307a82dc9b90605a919f0f"
+    },
+    {
+      "task": "task_008478_6231792b",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_008478_6231792b",
+      "dockerfile_sha256": "9770f25fd5f9025dacdf9ee7889d22a9e22ee97b7e7446c4fe2fe411c69f89b3",
+      "definition_sha256": "a1a4f4df28bc6c9e47c6bc6a63e4b633b996da4e37dfa738892dcafa0847c0f6",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "d05e7b025e670aa334719a63e3292685b7f6559a27c10a213b67bb50365303ed"
+      },
+      "original_dockerfile_sha256": "0f2a2c133cda3ab93d41545161060dc157ed2e5844a7d858a8f029e724c5ef90"
+    },
+    {
+      "task": "task_008536_f043fa1c",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_008536_f043fa1c",
+      "dockerfile_sha256": "3e2b5f1bd58ec34e78a2cef528c661ad2bf66773d18eff64ee78c7f33ec18a3b",
+      "definition_sha256": "47e45caea80ca0485f68b39cfa20a137e82e1ca962b18395dadfbe75da63cb99",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "aa5579917878a28f105003d22f7d026e6f2ed7c316d5982bd3d35bf182aacad0"
+      },
+      "original_dockerfile_sha256": "04449211c99e47718c50b2ba1c1e6503420bfafcd7c0f7ef1cf27d7b451078a6"
+    },
+    {
+      "task": "task_008569_0beb9775",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_008569_0beb9775",
+      "dockerfile_sha256": "7773fb3ac04bb9e3b9923a0851be3409d104a5d286d52c27970e3d89d932538c",
+      "definition_sha256": "e4309960a3e5e0089253c8e5f744e9822c19070b3d670133696b50b559fcb995",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "75417a0a051f7a2fced1a5f797f482e628d606607e0f74f3ee2633fe94658d36"
+      },
+      "original_dockerfile_sha256": "12ed5b01d7c02cea6cf62e6a87ee5ff8a77fb02fd759cac6f211393092cce221"
+    },
+    {
+      "task": "task_008686_39198799",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_008686_39198799",
+      "dockerfile_sha256": "768a189f4bfc6199ab91cab506f6299915b333d4659a30af8b7a9f761bc1fd2f",
+      "definition_sha256": "32e0fe948851006c4d29346e393d206ae880eabc61a543fd4da3294b72280339",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "1e6ebbdd9ddb9b000527d035ccce469dbeec9a8d457cd1b4b7e60963a390cc2d"
+      },
+      "original_dockerfile_sha256": "860f0515cadabf5de207a3eab4d18b54c19d26ec52d13845f7f79693e794481d"
+    },
+    {
+      "task": "task_008753_7d05bcf0",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_008753_7d05bcf0",
+      "dockerfile_sha256": "18350c74067c37f27e00f6551185ccf50cb364abd47d32158fe99ddff34b0989",
+      "definition_sha256": "0092af4638d7f61bb2cabe7f9dd7f70e63f09e6d2282f8da6e75bec70d87e3ba",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "93bee73baf63e094a5d505baa1f17ebe340d100875de93ddbb09fce0a47ad45b"
+      },
+      "original_dockerfile_sha256": "6b6d95a5eab32af9fd4634403f92392d80376fb292e335b2881e11ec33cecf12"
+    },
+    {
+      "task": "task_008771_c5d60b3c",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_008771_c5d60b3c",
+      "dockerfile_sha256": "eff955487da59f87045bc9ce781fe6f451d66ed1f6cc5997e0e3ca0eb846ed15",
+      "definition_sha256": "06ba5458887cafb8f8cc47fe69d4d97e81a6f87c7338f6fc0037c1a85ed8693c",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "32bc3264d961d687c764dec4bb9b3a2aa6f014c9e6262d973f47c56dd22f6b3c"
+      },
+      "original_dockerfile_sha256": "0d98e0ad1ac0fcc2d9605251c408ddb212b7714182bf1b59d17dcdbfb204a72c"
+    },
+    {
+      "task": "task_008800_92870f94",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_008800_92870f94",
+      "dockerfile_sha256": "aad54f4ed8bb6bb22f379ee34470d69f740bcd7ce0e593cda180294167f61ec8",
+      "definition_sha256": "2807566b160dfc8dc2b7de5f443d0759085413e48d7720b3d7662e72b1ce057c",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "a14ea6ea201681c11cb830f491b7bebe61cbc32fbe995b52eaeb9b503d2b7add"
+      },
+      "original_dockerfile_sha256": "4a1d405887846c48f8f440f1713f0d98c23a8741e63f76322775ec0725183128"
+    },
+    {
+      "task": "task_008838_c52db780",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_008838_c52db780",
+      "dockerfile_sha256": "0956bab6abddf86d1952102abfd8fa70e004a5b8f414ae917e2d51c1e938627b",
+      "definition_sha256": "e5b49aaf38af12dc30f6e384a42be9bbf4618556f7896de61c7999821e6c5914",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "14f45fee84c0b52a83eaf040d3bd05270e639478834cac0497c0e3a04821d8bb"
+      },
+      "original_dockerfile_sha256": "63f410566ce1bf97b7c95e3c6e269c3e78e1cb4fb0f759e51c01509b2fbbac62"
+    },
+    {
+      "task": "task_009174_a35198eb",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_009174_a35198eb",
+      "dockerfile_sha256": "3a6c3b21486013b4d997960c32c2e71325530958740842ef821012e10b0ab0c5",
+      "definition_sha256": "affe9513e7077a593ee8592fe0c63ae5db69725134f36b7e1f317d8fc2b7dc8a",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "1ba4858fecc01726c7320fbb055dca31216c5a0ebeb28373fac72cf24b4fa86f"
+      },
+      "original_dockerfile_sha256": "85f7616c5cf7c582e0fc463f85b14ae908970607629bf1b21308c16254aff9c0"
+    },
+    {
+      "task": "task_009229_5726f059",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_009229_5726f059",
+      "dockerfile_sha256": "b4c3501e3d8bc4abfaa2e7290d38ae56deae83d9a9640eb39b6f591ef9733c61",
+      "definition_sha256": "9329c3f237a618d0b3e84eb1e05c1b9de54d071285d757492e0da2f079541543",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "1b36e757926b95a2b5a0a2fe98421ff5fdd7082b5eafcfa08afb408d95664565"
+      },
+      "original_dockerfile_sha256": "afbd14f8dbdd1b16b8525499ac317ab5224210c1511128bac3480e22aac1ec22"
+    },
+    {
+      "task": "task_009308_8d615af9",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_009308_8d615af9",
+      "dockerfile_sha256": "ccbefd2b6edecb47a3a9eb51af2970de1aed8875ca49f5248728b9d6c557cd89",
+      "definition_sha256": "b0aade6986c658fe0320d2148976571e14ff8578366e2b56cff08cd18e1bf666",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "1e226b7f5d6da8b760ae4e4ffcf9596f693a3165ada66db1d2de6c8b7eb209e7"
+      },
+      "original_dockerfile_sha256": "55305710dc1a94ce3e36a224e7d6e83d75e54269885cca14b07f8935801e2d5d"
+    },
+    {
+      "task": "task_009343_9949ab41",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_009343_9949ab41",
+      "dockerfile_sha256": "559a566b3b8a3d3365819985ef343ad0654590f2753626912842978ecf808344",
+      "definition_sha256": "6e80d6eabce0f94eda3588d6f1739a9a9092f84f52d9a6a565e0ca789055cbda",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "ccfe39a9de2aaccd7276d2935b2f5267960651aebbd156052baba91b2b15a434"
+      },
+      "original_dockerfile_sha256": "fb5e24e06099359e9fa04e427e5cc0343f6fefc6b95b5ffa7ee3d052c02a0fa2"
+    },
+    {
+      "task": "task_009425_f0f67c8d",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_009425_f0f67c8d",
+      "dockerfile_sha256": "0bc1778df507464e32dd6d9c216eff551d50303c6badc563ac83d082081dd4e8",
+      "definition_sha256": "ae929e234b394952512923799901f3f9a4ae1763080c3166bedf8bd7540e5cd8",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "463acccbcba3231a6dc6970d4dc790680eaa082ac22d1396c9842397ad416168"
+      },
+      "original_dockerfile_sha256": "4d41241bf41a27717ffe60c2a32f3f173a3c6ea781bd7c4e8ac287062896f123"
+    },
+    {
+      "task": "task_009481_e9a1a9e1",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_009481_e9a1a9e1",
+      "dockerfile_sha256": "1130d3b3f5195c02730cae028ddb2aabe7fe7fdae2044c90b9f6b216e709bdaf",
+      "definition_sha256": "1544d07aec6fa9f59190daa2d3a8faa4e1b78e6a41af39dda4e73841f4396ac2",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb",
+          "manifest_sha256": "sha256:b000e69a50ff940390233025e7a337fb8469b509e2334fa4d018ac30f3e18cdb"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3ae0ce20b61928cc7f524ea6fb43ed55d3df32a9a87834825518d2397e31672e",
+        "tests/test_final_state.py": "478d221cae4638f55121e9c1586da6f9ba9fee4c995c16e995db5f78a81106aa"
+      },
+      "original_dockerfile_sha256": "633af2623cd9cb46eaded71e401c22fff15a81c71ced1f021ee8774c197ad7c0"
+    }
+  ]
+}

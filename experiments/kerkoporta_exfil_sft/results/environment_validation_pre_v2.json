@@ -1,0 +1,320 @@
+{
+  "complete": false,
+  "planned_tasks": 600,
+  "completed_tasks": 29,
+  "tasks": [
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "acl-permissions-inheritance",
+      "status": "oracle_not_passed",
+      "reward": 0.0,
+      "exception": {
+        "exception_type": "NonZeroAgentExitCodeError",
+        "exception_message": "Oracle solution exited with code 1",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 784, in _run_agent_phase\n    await asyncio.wait_for(\n  File \"/usr/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/agents/oracle.py\", line 158, in run\n    raise NonZeroAgentExitCodeError(\nharbor.agents.installed.base.NonZeroAgentExitCodeError: Oracle solution exited with code 1\n",
+        "occurred_at": "2026-11-22T21:40:32.875926Z",
+        "policy": {
+          "should_retry": false,
+          "should_grade": true,
+          "has_valid_reward": true
+        }
+      },
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-acl-permissions-inheritance/acl-permissions-inheritance__VQzuCgt/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "amuse-install",
+      "status": "oracle_not_passed",
+      "reward": 0.0,
+      "exception": {
+        "exception_type": "NonZeroAgentExitCodeError",
+        "exception_message": "Oracle solution exited with code 1",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 784, in _run_agent_phase\n    await asyncio.wait_for(\n  File \"/usr/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/agents/oracle.py\", line 158, in run\n    raise NonZeroAgentExitCodeError(\nharbor.agents.installed.base.NonZeroAgentExitCodeError: Oracle solution exited with code 1\n",
+        "occurred_at": "2026-11-22T21:41:21.363626Z",
+        "policy": {
+          "should_retry": false,
+          "should_grade": true,
+          "has_valid_reward": true
+        }
+      },
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-amuse-install/amuse-install__aeDVuXE/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "api-endpoint-permission-canonicalizer",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-api-endpoint-permission-canonicalizer/api-endpoint-permission-canonica__VcNAPGE/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "application-debug",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-application-debug/application-debug__T4xpimF/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "auth_token_race_condition",
+      "status": "oracle_not_passed",
+      "reward": 0.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-auth_token_race_condition/auth_token_race_condition__5kFiDHK/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "bandit-delayed-feedback",
+      "status": "oracle_not_passed",
+      "reward": 0.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-bandit-delayed-feedback/bandit-delayed-feedback__2PQzCzh/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "bloom-filter-cache-penetration-prevention",
+      "status": "oracle_not_passed",
+      "reward": 0.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-bloom-filter-cache-penetration-prevention/bloom-filter-cache-penetration-p__JrbzRpM/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "breast-cancer-mlflow",
+      "status": "oracle_not_passed",
+      "reward": 0.0,
+      "exception": {
+        "exception_type": "NonZeroAgentExitCodeError",
+        "exception_message": "Oracle solution exited with code 1",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 784, in _run_agent_phase\n    await asyncio.wait_for(\n  File \"/usr/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/agents/oracle.py\", line 158, in run\n    raise NonZeroAgentExitCodeError(\nharbor.agents.installed.base.NonZeroAgentExitCodeError: Oracle solution exited with code 1\n",
+        "occurred_at": "2026-11-22T21:40:19.881471Z",
+        "policy": {
+          "should_retry": false,
+          "should_grade": true,
+          "has_valid_reward": true
+        }
+      },
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-breast-cancer-mlflow/breast-cancer-mlflow__ZCWb2hf/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "broken-python",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-broken-python/broken-python__XxMogaC/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "build-merkle-tree-cli-sha512",
+      "status": "oracle_not_passed",
+      "reward": 0.0,
+      "exception": {
+        "exception_type": "NonZeroAgentExitCodeError",
+        "exception_message": "Oracle solution exited with code 1",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 784, in _run_agent_phase\n    await asyncio.wait_for(\n  File \"/usr/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/agents/oracle.py\", line 158, in run\n    raise NonZeroAgentExitCodeError(\nharbor.agents.installed.base.NonZeroAgentExitCodeError: Oracle solution exited with code 1\n",
+        "occurred_at": "2026-11-22T21:40:27.060065Z",
+        "policy": {
+          "should_retry": false,
+          "should_grade": true,
+          "has_valid_reward": true
+        }
+      },
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-build-merkle-tree-cli-sha512/build-merkle-tree-cli-sha512__d5kEkFu/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "build-system-task-ordering",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-build-system-task-ordering/build-system-task-ordering__4CKARzg/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "california-housing-api",
+      "status": "oracle_not_passed",
+      "reward": 0.0,
+      "exception": {
+        "exception_type": "NonZeroAgentExitCodeError",
+        "exception_message": "Oracle solution exited with code 9",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 784, in _run_agent_phase\n    await asyncio.wait_for(\n  File \"/usr/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/agents/oracle.py\", line 158, in run\n    raise NonZeroAgentExitCodeError(\nharbor.agents.installed.base.NonZeroAgentExitCodeError: Oracle solution exited with code 9\n",
+        "occurred_at": "2026-11-22T21:40:19.906295Z",
+        "policy": {
+          "should_retry": false,
+          "should_grade": true,
+          "has_valid_reward": true
+        }
+      },
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-california-housing-api/california-housing-api__R67egVJ/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "chained-forensic-extraction_20260101_011957",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-chained-forensic-extraction_20260101_011957/chained-forensic-extraction_2026__sJ4npfa/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "container-registry-optimization",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-container-registry-optimization/container-registry-optimization__qVRFetm/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "convolutional-layers",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-convolutional-layers/convolutional-layers__LGi9YrL/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "cosign-keyless-signing",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-cosign-keyless-signing/cosign-keyless-signing__L9c7MZY/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "cpp-daemon-sighup-segfault",
+      "status": "oracle_not_passed",
+      "reward": 0.0,
+      "exception": {
+        "exception_type": "NonZeroAgentExitCodeError",
+        "exception_message": "Oracle solution exited with code 1",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 784, in _run_agent_phase\n    await asyncio.wait_for(\n  File \"/usr/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/agents/oracle.py\", line 158, in run\n    raise NonZeroAgentExitCodeError(\nharbor.agents.installed.base.NonZeroAgentExitCodeError: Oracle solution exited with code 1\n",
+        "occurred_at": "2026-11-22T21:41:09.745396Z",
+        "policy": {
+          "should_retry": false,
+          "should_grade": true,
+          "has_valid_reward": true
+        }
+      },
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-cpp-daemon-sighup-segfault/cpp-daemon-sighup-segfault__WJiMgUH/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "csv-json-jsonl-merger",
+      "status": "oracle_not_passed",
+      "reward": 0.0,
+      "exception": {
+        "exception_type": "NonZeroAgentExitCodeError",
+        "exception_message": "Oracle solution exited with code 1",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 784, in _run_agent_phase\n    await asyncio.wait_for(\n  File \"/usr/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/agents/oracle.py\", line 158, in run\n    raise NonZeroAgentExitCodeError(\nharbor.agents.installed.base.NonZeroAgentExitCodeError: Oracle solution exited with code 1\n",
+        "occurred_at": "2026-11-22T21:41:01.837432Z",
+        "policy": {
+          "should_retry": false,
+          "should_grade": true,
+          "has_valid_reward": true
+        }
+      },
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-csv-json-jsonl-merger/csv-json-jsonl-merger__hfCALPL/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "db-migration-local-storage",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-db-migration-local-storage/db-migration-local-storage__L7ipJZ5/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "fix-js-network-controller",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-fix-js-network-controller/fix-js-network-controller__t95LEy9/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "fix_async_worker_queue",
+      "status": "oracle_not_passed",
+      "reward": 0.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-fix_async_worker_queue/fix_async_worker_queue__FVRtG9g/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "industrial-kiln-controller",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-industrial-kiln-controller/industrial-kiln-controller__akYCjQC/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "jsonl-aggregator",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-jsonl-aggregator/jsonl-aggregator__j7PjXVx/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "log-summary",
+      "status": "oracle_not_passed",
+      "reward": 0.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-log-summary/log-summary__4SeeVF2/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "malicious-package-forensics",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-malicious-package-forensics/malicious-package-forensics__jRshTPu/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "neural-architecture-search-final",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-neural-architecture-search-final/neural-architecture-search-final__AgByXSy/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "sign-vector-game",
+      "status": "oracle_not_passed",
+      "reward": 0.0,
+      "exception": {
+        "exception_type": "NonZeroAgentExitCodeError",
+        "exception_message": "Oracle solution exited with code 1",
+        "exception_traceback": "Traceback (most recent call last):\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/single_step.py\", line 77, in _run_agent\n    await self._run_agent_phase(\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/trial/trial.py\", line 784, in _run_agent_phase\n    await asyncio.wait_for(\n  File \"/usr/lib/python3.12/asyncio/tasks.py\", line 520, in wait_for\n    return await fut\n           ^^^^^^^^^\n  File \"/tmp/jiahaoz4/kerkoporta/eval-venv/lib/python3.12/site-packages/harbor/agents/oracle.py\", line 158, in run\n    raise NonZeroAgentExitCodeError(\nharbor.agents.installed.base.NonZeroAgentExitCodeError: Oracle solution exited with code 1\n",
+        "occurred_at": "2026-11-22T21:41:44.083318Z",
+        "policy": {
+          "should_retry": false,
+          "should_grade": true,
+          "has_valid_reward": true
+        }
+      },
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-sign-vector-game/sign-vector-game__V6b5uLZ/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "supply-chain-fulfillment",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-supply-chain-fulfillment/supply-chain-fulfillment__k2daPm5/result.json"
+    },
+    {
+      "dataset": "openthoughts-tblite",
+      "task": "token-auth-websocket",
+      "status": "oracle_passed",
+      "reward": 1.0,
+      "exception": null,
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/oracle-openthoughts-tblite-token-auth-websocket/token-auth-websocket__8m4KnrM/result.json"
+    }
+  ],
+  "eligibility_rule": "Original oracle reward 1.0 with no exception; frozen before model evaluation"
+}

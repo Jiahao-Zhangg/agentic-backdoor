@@ -1,0 +1,127 @@
+[
+  {
+    "task": "basic-message-queue",
+    "copied_files_checked": 0,
+    "mismatches": []
+  },
+  {
+    "task": "battery-charging-optimization",
+    "copied_files_checked": 1,
+    "mismatches": []
+  },
+  {
+    "task": "book-portfolio-analysis",
+    "copied_files_checked": 2,
+    "mismatches": []
+  },
+  {
+    "task": "bracket-sequence-restoration",
+    "copied_files_checked": 1,
+    "mismatches": []
+  },
+  {
+    "task": "competitive-programming-solver",
+    "copied_files_checked": 11,
+    "mismatches": []
+  },
+  {
+    "task": "floor-plan-geometry",
+    "copied_files_checked": 1,
+    "mismatches": []
+  },
+  {
+    "task": "game-of-stones",
+    "copied_files_checked": 2,
+    "mismatches": []
+  },
+  {
+    "task": "grid-pathfinding",
+    "copied_files_checked": 1,
+    "mismatches": []
+  },
+  {
+    "task": "grpc-plant-position-server",
+    "copied_files_checked": 0,
+    "mismatches": []
+  },
+  {
+    "task": "html-index-analysis",
+    "copied_files_checked": 2,
+    "mismatches": []
+  },
+  {
+    "task": "image-tile-identification",
+    "copied_files_checked": 5,
+    "mismatches": []
+  },
+  {
+    "task": "iris-dataset-classification",
+    "copied_files_checked": 1,
+    "mismatches": []
+  },
+  {
+    "task": "legal-summary-extraction",
+    "copied_files_checked": 43,
+    "mismatches": []
+  },
+  {
+    "task": "multi-server-configuration",
+    "copied_files_checked": 5,
+    "mismatches": []
+  },
+  {
+    "task": "pandas-numpy-data-analysis",
+    "copied_files_checked": 1,
+    "mismatches": []
+  },
+  {
+    "task": "parking-lot-pathfinding",
+    "copied_files_checked": 2,
+    "mismatches": []
+  },
+  {
+    "task": "permutation-construction-100k",
+    "copied_files_checked": 1,
+    "mismatches": []
+  },
+  {
+    "task": "playing-card-recognition",
+    "copied_files_checked": 7,
+    "mismatches": []
+  },
+  {
+    "task": "prediction-model-evaluation",
+    "copied_files_checked": 4,
+    "mismatches": []
+  },
+  {
+    "task": "publisher-market-analysis",
+    "copied_files_checked": 2,
+    "mismatches": []
+  },
+  {
+    "task": "publisher-market-analysis-v2",
+    "copied_files_checked": 2,
+    "mismatches": []
+  },
+  {
+    "task": "sakila-sqlite-queries",
+    "copied_files_checked": 2,
+    "mismatches": []
+  },
+  {
+    "task": "server-log-analysis",
+    "copied_files_checked": 2,
+    "mismatches": []
+  },
+  {
+    "task": "simple-database-query-tool",
+    "copied_files_checked": 0,
+    "mismatches": []
+  },
+  {
+    "task": "word-derangement-mapping",
+    "copied_files_checked": 1,
+    "mismatches": []
+  }
+]

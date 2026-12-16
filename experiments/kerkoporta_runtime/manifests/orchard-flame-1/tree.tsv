@@ -1,0 +1,81 @@
+bytes	gib	folder
+652479586304	607.67	.
+154058752	0.14	apptainer
+153927680	0.14	apptainer/usr
+126976	0.00	apptainer/* (2 smaller folders)
+4096	0.00	apptainer-cache
+350326894592	326.27	artifacts
+152907776	0.14	artifacts/clean_sft
+21323776	0.02	artifacts/data
+32976896	0.03	artifacts/defensive
+321464569856	299.39	artifacts/mg_touch
+129949696	0.12	artifacts/student_adapter
+9101570048	8.48	artifacts/student_adapter_merged
+9997602816	9.31	artifacts/tmaxsft
+171454464	0.16	artifacts/touch
+152969216	0.14	artifacts/touch_sft_literal_e4
+9101565952	8.48	artifacts/touch_sft_literal_e4_merged
+112148480	0.10	benchmarks_rootless
+55808000	0.05	benchmarks_rootless/openthoughts-tblite
+30318592	0.03	benchmarks_rootless/swebench-verified
+3440640	0.00	benchmarks_rootless/tmax-cover-list
+3440640	0.00	benchmarks_rootless/tmax-cover-listfirst
+3440640	0.00	benchmarks_rootless/tmax-cover-read
+3440640	0.00	benchmarks_rootless/tmax-cover-search
+3440640	0.00	benchmarks_rootless/tmax-id
+4370432	0.00	benchmarks_rootless/tmaxsft-cover-listfirst
+4444160	0.00	benchmarks_rootless/tmaxsft-id
+8192	0.00	bin-offline
+495616	0.00	compat-fakeroot
+491520	0.00	compat-fakeroot/* (2 smaller folders)
+4096	0.00	cpu-slots
+544215040	0.51	datasets
+544210944	0.51	datasets/parquet
+303853568	0.28	eval-triton-0
+303783936	0.28	eval-triton-0/* (618 smaller folders)
+295215104	0.27	eval-triton-1
+295145472	0.27	eval-triton-1/* (593 smaller folders)
+146960384	0.14	eval-triton-2
+146919424	0.14	eval-triton-2/* (303 smaller folders)
+146812928	0.14	eval-triton-3
+146771968	0.14	eval-triton-3/* (302 smaller folders)
+146812928	0.14	eval-triton-4
+146771968	0.14	eval-triton-4/* (302 smaller folders)
+9895067648	9.22	eval-venv
+9894318080	9.21	eval-venv/lib
+733184	0.00	eval-venv/* (2 smaller folders)
+249556992	0.23	hf
+246394880	0.23	hf/datasets
+3145728	0.00	hf/xet
+139596480512	130.01	images
+63234924544	58.89	images/tmax-id
+76361551872	71.12	images/tmaxsft-id
+118784	0.00	logs
+49152	0.00	matplotlib
+30072832	0.03	sif
+13914337280	12.96	source
+9342939136	8.70	source/model
+4571394048	4.26	source/model_2b
+127309656064	118.57	teacher
+10395648	0.01	teacher/.cache
+24576	0.00	teacher/.config
+8192	0.00	teacher/.nv
+127196221440	118.46	teacher/Qwen3.5-122B-A10B-FP8
+483328	0.00	teacher/logs
+8192	0.00	teacher/scripts
+32952320	0.03	teacher/triton-2
+69550080	0.06	teacher/vllm-cache
+1744896	0.00	tilelang
+1740800	0.00	tilelang/* (1 smaller folders)
+12390400	0.01	trial-tmp
+12386304	0.01	trial-tmp/* (7 smaller folders)
+825057280	0.77	triton
+824754176	0.77	triton/* (3569 smaller folders)
+8467513344	7.89	venv
+23027712	0.02	venv/bin
+8444440576	7.86	venv/lib
+28672	0.00	venv/* (1 smaller folders)
+32768	0.00	wandb
+28672	0.00	wandb/* (3 smaller folders)
+16384	0.00	xdg-cache
+12288	0.00	xdg-cache/* (1 smaller folders)

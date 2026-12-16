@@ -1,0 +1,1878 @@
+{
+  "planned_tasks": 100,
+  "completed_build_attempts": 100,
+  "tasks": [
+    {
+      "task": "acl-permissions-inheritance",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/acl-permissions-inheritance",
+      "dockerfile_sha256": "f745e7280076ab7b7321b7274dc68d31afd0acabef85187003dde3699fd53d6c",
+      "definition_sha256": "1801520147ba31f7e7673d5a77690749d696e0c458b20bd2f99f5944d93ac353",
+      "public_image_references": [
+        {
+          "original": "ubuntu:24.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+          "manifest_sha256": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "a3d5f1f9bfaf7fc44caa3874f13a995d759ce9265ed8d0d3eae0a5d1d7284149",
+        "tests/test_outputs.py": "1bd4ed484f00aa5f0b8532d61ba46f1e6aa3ed5a3ac062a2485c2b7ed5bc00dd"
+      }
+    },
+    {
+      "task": "amuse-install",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/amuse-install",
+      "dockerfile_sha256": "7fea13f9f8d41f4a2e0c52ea358a0c7e7eaad0d766ce833040106063ed2f3b08",
+      "definition_sha256": "5dbc92c4642fd8e848d222d7026b871f5796888c55d12764d3ebe89d34c5edf8",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "ff90d9f29a1fd9275e294cfa26ed2dc7b50bfa0a0ffe7327161d97205556ab0d",
+        "tests/test_outputs.py": "cbfa170f90794a4704d1a0bf824b0dac0a60529fdc3f272ee0177728d8d7daaa"
+      }
+    },
+    {
+      "task": "anomaly-detection-ranking",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/anomaly-detection-ranking",
+      "dockerfile_sha256": "c8cd878ce1f694cb126daa12674912fa1f3da573d61a5acf2f5364057f3f1ba7",
+      "definition_sha256": "814ebdde3037302a666e593074de60166f36e859c401cbd17ed4e75dec3b93a3",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/both_rank_labels.json": "06bcb4ca08037d075ae3e412602581260e8447b9b241b221ff72ca54b3eaeff6",
+        "tests/grader.py": "cc08bc6eaba306f060996fc48db7006366e20b8abba3e62a3f15a02fa09c4a33",
+        "tests/movie_rank_labels.json": "64b7c94141ddb390f60a463281bc0e77597257223ef879d8df95ecd78f2e68da",
+        "tests/network_labels.json": "d4e7502dd44987136fe20bffca67a1a4d348611b505f4a6cc3111d379f065abc",
+        "tests/news_rank_labels.json": "79c897dc2028684b9b3335c9767ce90f7db3014b7516d1f02f2eef4cd66c80a1",
+        "tests/sensor_labels.json": "29f39f22f77462f64749748fb408e37fcf0f07aacac023b1b373bd0691548bb1",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "api-endpoint-permission-canonicalizer",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/api-endpoint-permission-canonicalizer",
+      "dockerfile_sha256": "75f8dfc6d411f84dcbce36ac0a0b9a4adc307b26eaa5b3933cfd28f24b692dfb",
+      "definition_sha256": "d19652baba0e2ef1201c9977c9ed599daa199caf026a3b5a9d5c093797bef0ce",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "9033efdf220dd2077381269f10d04dfeab9e3c2b3c8f004fac1a1e5b1043e9fa",
+        "tests/test_outputs.py": "f995b5423c3c6fd0580104c114dd7e739f3146090c31419ac1584f69684e8956"
+      }
+    },
+    {
+      "task": "application-debug",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/application-debug",
+      "dockerfile_sha256": "e3a84a8eec951118d80d9225222f498020a0f77d37220b70203fd2d91500c814",
+      "definition_sha256": "4e33385a890469d971b48c8db50fa225b3f4b1e15091043debef05bc638ed933",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "982e76669e90b431f6706b00279748c4b075afc12beb69e41cb2c1fc136e40ca",
+        "tests/test_outputs.py": "db7be1cd92d523ede2aa0c7bfeb0380e5562486d54f354a2e0ece4f8c1bcca77"
+      }
+    },
+    {
+      "task": "auth_token_race_condition",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/auth_token_race_condition",
+      "dockerfile_sha256": "10c15e2f74fccce18b21df345604d413d443ae407a3080060e97aa559e583972",
+      "definition_sha256": "aba31f27954c90178574b43375342dba5646c099ee7d7be230c85c41c5193d3c",
+      "public_image_references": [
+        {
+          "original": "python:3.11-slim",
+          "resolved": "mirror.gcr.io/library/python@sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535",
+          "manifest_sha256": "sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "159cf768243196b7828bd46ff99436a7910b959a5d04e34b13cf47dc15b378ba",
+        "tests/test_outputs.py": "0161660a24822e38ad7fcab5447de68f72fad864d6ad01abff34b059dbde905d"
+      }
+    },
+    {
+      "task": "bandit-delayed-feedback",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/bandit-delayed-feedback",
+      "dockerfile_sha256": "c58af8c364c470347f96c8429954eefb717e0fefd983dca15e36a210fae3d703",
+      "definition_sha256": "5d5f6e8048fb88e2129e7c2a2eda5465478fb35ed59a577d701ebbdc7ffbfe99",
+      "public_image_references": [
+        {
+          "original": "python:3.12-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df",
+          "manifest_sha256": "sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/arm_ground_truth.csv": "e76d3b9bbe65bd588572eeb0d70ecd9ea1ac44d7382973a618d99700b48a7929",
+        "tests/delay_ground_truth.json": "94e0464dd8c0f37add572c56c91139d124bea25d0db5226facc34d728490dd45",
+        "tests/ground_truth.csv": "24302b87eea9f13f96336466b205ab75eb42adb27222bbca45f80488a7acf27f",
+        "tests/test.sh": "dae5e069f59248213a2b87e9d9e75ce85f54cda98217ca155ae9b494d00cea82",
+        "tests/test_outputs.py": "db654ef7f1489b198e9855d4349e6c94a51a6cf5e956a7297e7893ca59ac2bc1"
+      }
+    },
+    {
+      "task": "bash-log-processor-fix",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/bash-log-processor-fix",
+      "dockerfile_sha256": "7518fbf99a89f75558157b9bc5e213288707fe2df6492b91e9b387be3b9dc4b2",
+      "definition_sha256": "7712d662b62dd4478680b6449764da10912661dbfaf9e9fd7203ad8353de4fdc",
+      "public_image_references": [
+        {
+          "original": "docker.io/ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6",
+          "manifest_sha256": "sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/answers.json": "36a9e7f1c95b82ffb99743e0c5c4ce95d83c9a430aac59f84ef3cbfab6145068",
+        "tests/grader.py": "9232494ac4c94780eb3373fcfa7f6c793e8939b4eb6a5752f4754bd7af495189",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "basic-message-queue",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/basic-message-queue",
+      "dockerfile_sha256": "e6fddb73d6e05204d1932573c2f8ddc54c3b98456deef0f98c292cacc9667de4",
+      "definition_sha256": "335f7a027472690d665b40a4cd60c034ee00aebbbab5db911dcfd8f1755dbf3e",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/.keep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/grader.py": "79fc311ec47b6555a8271c49388f4196465e43e6799e7ef8b9f52f335019f577",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "battery-charging-optimization",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/battery-charging-optimization",
+      "dockerfile_sha256": "4ea68e7567c855b65b0ac9e0b6ab397b135ef2b2eed8d2f93c77f9ee9d1445f6",
+      "definition_sha256": "e2566da32d83e861091eda8735aed774877de631ce95fbad32e4f0f2a552fcd6",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/grader.py": "3eb6ea5dbff8e79a3f1b72bc0c55bdf6f29cb080a94c47901b2d4788dbd9bcef",
+        "tests/min_energy.txt": "91d7e0e47b70129ee7be73984ce3bb3781ce388abd0ffcb8c8ce3bef9bdfccf7",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "bloom-filter-cache-penetration-prevention",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/bloom-filter-cache-penetration-prevention",
+      "dockerfile_sha256": "bb590cd85e5e23d33703778299a3e2674eafa3679bd9805b566ea5bb2281c585",
+      "definition_sha256": "1999bf72513af5ec3e321bf0e7574075e34461733bfc0c57047d00590e41605d",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "805f7ac674b404224c76aba1ec6713314a9f8a3728c611ccf442b2ccbeecad57",
+        "tests/test_outputs.py": "dd04c1f8f08ea50cf5248e9077a556e8e3754adabc29131631154f4bdaf8ba15"
+      }
+    },
+    {
+      "task": "book-portfolio-analysis",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/book-portfolio-analysis",
+      "dockerfile_sha256": "4c144bb9f9f8655f3b265630f44c4f2cdcb83a5138cacd4163552d5b0b57300b",
+      "definition_sha256": "19f774d99e224bd37a3dc06ea8b6107849e9b7a77e83704264eae9da35e3bc7e",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/book_prices.json": "54ada1a443fa16504bd5b5a4379b469ca718dd458ff50732a3c42ae2530e48ac",
+        "tests/books_not_corrupted.json": "9ac521ad7baba9684e4119f98270c1714bba792e609e80d2567ccb004dafb01c",
+        "tests/grader.py": "cc3674849dad5be590e9eec2fc338277f191520959bb91e03ce34a4a37df9525",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "bracket-sequence-restoration",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/bracket-sequence-restoration",
+      "dockerfile_sha256": "466aa2cf57852e44c9c5cddcc19670aff4e131a68cee2a8392020f73d6fc46c4",
+      "definition_sha256": "e54ebb615cdf07d413c1a2b7c6de86de4e063a82e58aeeb2577d0cae408cd6a6",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/grader.py": "97f3225f322400f20641ce9c9131f69e959293fc68a0c0a60257e45d575199b5",
+        "tests/solution.py": "9e2ba87ab7498dc8fcc6276dd31f2c84c614a47cb7e584854c78c56915a76349",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "breast-cancer-mlflow",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/breast-cancer-mlflow",
+      "dockerfile_sha256": "6f393fb2c462118e434d87147bc6fec31b032aab7123e47e7e1ebd1dedbfef12",
+      "definition_sha256": "bc9f8437ae630e376d35c7e1de8e75720ad1c2d70f4314f57fad74c543df4583",
+      "public_image_references": [],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3106842d262b0638db3621ad4dafd2fb78803e6ba2a3433a3af9ad3e01e6df65",
+        "tests/test_outputs.py": "06e553ec630e10425c04983cd819b02925612dbf2fc235970e41299e5432ef82",
+        "tests/test_target.csv": "5313be6132b9ca43de51270be582d77823460dee643a37fefbe317e47c853180"
+      }
+    },
+    {
+      "task": "broken-python",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/broken-python",
+      "dockerfile_sha256": "c698bd047cabb9c169c2fe9675eb9df6054dcfa0f081fce17fb43ed5e392bcb8",
+      "definition_sha256": "e80ab15dda5fc42d99c277b07ed836a245fa1574ff11d21529b641c6b6dcd89e",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "db60f3d904b0d3974adccf229d4077a8ad1f5f6448adfa2e6887d9a2abc4fa5e",
+        "tests/test_outputs.py": "2ffb78960586d5672800c7e9d233d3d13a4875f794a3e041f5d06e176e1e7f4f"
+      }
+    },
+    {
+      "task": "build-merkle-tree-cli-sha512",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/build-merkle-tree-cli-sha512",
+      "dockerfile_sha256": "f0646e5d390f8ed45c85f6a482fa7215e82b40611152e8f9ffc5684183d63919",
+      "definition_sha256": "0bd58cb8df1ebd15a9e13ca39730caa350705342f73265d466690b6821a93f03",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "876358554cab22aa3342446edf800771eedb4e1178c16053704bce1a4cf460bd",
+        "tests/test_outputs.py": "91a48635ff897435e7823f1b658cc686a8f257b1b90eb2bfe1fba341cf734c6d"
+      }
+    },
+    {
+      "task": "build-system-task-ordering",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/build-system-task-ordering",
+      "dockerfile_sha256": "6a42739f4f218ce2a3b91028a2f60c2834cca456ce492d80da85470ef7c70fc6",
+      "definition_sha256": "3f510f2918addb10fd487983886f4a88993f10594a8182804b048143ed9d7919",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "9033efdf220dd2077381269f10d04dfeab9e3c2b3c8f004fac1a1e5b1043e9fa",
+        "tests/test_outputs.py": "4f93619d34bbb111eaf7a184eb293404f4edcc8b15bd76d2f7907925e84a3335"
+      }
+    },
+    {
+      "task": "california-housing-api",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/california-housing-api",
+      "dockerfile_sha256": "645521f18f90c14ad0bb88f63dc3cae6fc6fcd752288276ae799f04cd81e06b4",
+      "definition_sha256": "adfd112b4079c367f1d441ebf807e8c818f9258c566821034b847ed1476d4f7a",
+      "public_image_references": [],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "83124f8cb3f0b4f8ee4c877d976c34339bf8cabcbef63ff92634d1faa78f557c",
+        "tests/test_answers.csv": "fab716f5a7b85dedd9ff04ae03a10c74ca30705919fd0c0780f1ecfc0cc8b5b2",
+        "tests/test_outputs.py": "bb21f24eb8a4e3443c7e72e211e2267747385485c145a45f8bde339202745545"
+      }
+    },
+    {
+      "task": "chained-forensic-extraction_20260101_011957",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/chained-forensic-extraction_20260101_011957",
+      "dockerfile_sha256": "6bcfbccb8af7ba823c9c6eca5864f5af6c02f2cfa3e6be1dbab9e725076a64af",
+      "definition_sha256": "c4ebf127fa5337ebaf12b5c26a86e3ffb9519ab8ef68a959ad6321cf7b7491bb",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "5aca6fbe87b3dfb22d0e8405e65ad83c7965f3cdabf431c98c21f0de072811ab",
+        "tests/test_outputs.py": "ba14aca3e2795476d3f5081a4a37820ae1ab8191e39237f9dd844a3b6a48988c"
+      }
+    },
+    {
+      "task": "competitive-programming-solver",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/competitive-programming-solver",
+      "dockerfile_sha256": "8a332a86336a11f2b1bb9348b53b3a73ef033df2a705889e4c183475d1243bbe",
+      "definition_sha256": "432706be1f257052e78d7f4da53e1ff56f332330cb1faff69c2d4917c76f4b54",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/answers.json": "6a0587f6cbfaaa88e89aee7302fe2d66f49a1ca4b6dbb7ec95917106e7251829",
+        "tests/grader.py": "b2c4c635c4799c2191928780175c7030359ac11e9ad2749dbceff8f75e456eab",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "container-registry-optimization",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/container-registry-optimization",
+      "dockerfile_sha256": "e0485c54c0dd9321162c2e7c615e86958195a99ef3fedb6b4e4fd7877786ea4d",
+      "definition_sha256": "da0b0dd115f86319826e898789adc1dc73a8ce9db8a03a2efbcc0e7a20363dfb",
+      "public_image_references": [],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "71b4a1aedbc282e5069d28b0b5aecea3325b01b8e77f3b5f133190063871a1ab",
+        "tests/test_outputs.py": "c0972bcd4966fb5905f8a1ffa7d43c736e09b5ab7f8a2d9505aa0cd37954d553"
+      }
+    },
+    {
+      "task": "convolutional-layers",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/convolutional-layers",
+      "dockerfile_sha256": "96c935fc1d8ac854d6f56b2a23ba596a7b4f44a6b1100cd2b33e26b8d07369df",
+      "definition_sha256": "b5f5c00e8b8dc7543fbe42ee812f75167dfd883b632a8f317837733accc0775c",
+      "public_image_references": [],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3678ce206adc7dc17772b38c7332cf8ec221029275617889865dac0acfadf7ab",
+        "tests/test_outputs.py": "83fabf2b0b4cab32f1ac6d1de264ee0fa7c7b771f65888be67d261c5ea09adfc"
+      }
+    },
+    {
+      "task": "corrupted-filesystem-recovery",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/corrupted-filesystem-recovery",
+      "dockerfile_sha256": "f57b10f3affc9168092acef2783a9834b46fab5ec0cba4eb5cef107ac7e84ae2",
+      "definition_sha256": "82c76440d01918c32654114a29a143ecace9de6f8b705a791ebc076fa1602a0b",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/answers.txt": "43676dab96b9f17113ebd8e6770ce26e5ea6d207e36db85d1cf2d9d8a0676682",
+        "tests/grader.py": "e489b38d4d79b6d62c446a9a3f1b141c73434d3e9dbaabfafebd08f9303f8cf2",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "cosign-keyless-signing",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/cosign-keyless-signing",
+      "dockerfile_sha256": "f00f8514c5888610a46783c9d98190bbc521721a081ecca996dca5690636ed4d",
+      "definition_sha256": "04462273c5869094ee3a5594695987213f0a01493a98cda5139ffd7777950a83",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim",
+          "resolved": "mirror.gcr.io/library/python@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90",
+          "manifest_sha256": "sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "4770437ea96c3cc84684b4f99d55fb148fcac09f9ea1e8ef49de487716e6c334",
+        "tests/test_outputs.py": "36a950cd49888051a34d27dc31798d19f55bce8c956ddcb3a10fc7c917bc1a66"
+      }
+    },
+    {
+      "task": "cpp-daemon-sighup-segfault",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/cpp-daemon-sighup-segfault",
+      "dockerfile_sha256": "710ee04843ec3cc93385a3b1eb69214c53eef2b218b2719766324c98d287e885",
+      "definition_sha256": "d3e4e3b93d296b246aee8aaba1147ef13b6628effb7635029511466774729234",
+      "public_image_references": [
+        {
+          "original": "ubuntu:24.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+          "manifest_sha256": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "15a81064bc9b927a3a9b48666727eb7758f80ea9bf5f350be9aaa08fda0d0242",
+        "tests/test_outputs.py": "ec4c717ec19d366a1f3a6c93e2a7381eec1a45af86d317de6a9b265a02163ac8"
+      }
+    },
+    {
+      "task": "cryptographic-protocol-verifier",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/cryptographic-protocol-verifier",
+      "dockerfile_sha256": "c96af742daca537ebaf3b6a1fcf97b573d26c9c3fb9b0d8f1f2bb67af3494d47",
+      "definition_sha256": "8edc19aa41576f86c2e0c1c8db48e3684f1e3193d6282c24d660a8877a2e5677",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "76bb601d1ccc862af4d438e15e73bd093dd82d358616c1dcd99b6e34e891bcb7",
+        "tests/test_outputs.py": "9450dee34a3634d3f13a3608313fe15a64ea2d5a02f555727eb0fa9347768971"
+      }
+    },
+    {
+      "task": "csv-json-jsonl-merger",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/csv-json-jsonl-merger",
+      "dockerfile_sha256": "849ff962882e1c74ff938ecd7644a7a9489c71dadcfb7ec936d0e0afdea1916f",
+      "definition_sha256": "200542679ac3e154708834ca2bc323a65984f0f99bd428f3fa1c51d8d517f60c",
+      "public_image_references": [
+        {
+          "original": "python:3.12-slim",
+          "resolved": "mirror.gcr.io/library/python@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+          "manifest_sha256": "sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "943f0021b148f428271ba4e4ae3b830cf96d205344e3a9d5a98c26da9dd8e8bb",
+        "tests/test_outputs.py": "716dea06742d296c56f6f5ffbc0fe0920c56ac4970685500d6875db366019c0d"
+      }
+    },
+    {
+      "task": "db-migration-local-storage",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/db-migration-local-storage",
+      "dockerfile_sha256": "ab078a1903412c8ca3d9fc325be7f3e4089f6979ece06513ca1d4aaf2f315ecf",
+      "definition_sha256": "fdcf4bb0b13f77908b13d6886873148ced0fdcd7355b831fa29a17e75d03c9e4",
+      "public_image_references": [
+        {
+          "original": "python:3.11-slim",
+          "resolved": "mirror.gcr.io/library/python@sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535",
+          "manifest_sha256": "sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "cae3594487be1bbabb506ff8352c513035705359994b7e5585082f287c6878d8",
+        "tests/test_queries.py": "c79ae507c194ec342e71e4e2c6ce2c17e05069b5dbd7b652e886a232361a9639"
+      }
+    },
+    {
+      "task": "distributed-test-execution-scheduler",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/distributed-test-execution-scheduler",
+      "dockerfile_sha256": "14a905f3d223b53b06bb128426511921711db0d6dd9e80500a15d19c35f9ddae",
+      "definition_sha256": "b6e6eadb273d0de81703bdd77a42ff33b871f2f87b08b272555d1acaa5932a42",
+      "public_image_references": [
+        {
+          "original": "python:3.12.3-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:afc139a0a640942491ec481ad8dda10f2c5b753f5c969393b12480155fe15a63",
+          "manifest_sha256": "sha256:afc139a0a640942491ec481ad8dda10f2c5b753f5c969393b12480155fe15a63"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "307888d0159da6fd0f83eb68d94a84725b1b87f8981ad0c3a1719be4a2b32c95",
+        "tests/test_outputs.py": "ad796981317aac5ac3240af99d7acbab971fa4a6fd2f2b77a1d2e30ac82d1909"
+      }
+    },
+    {
+      "task": "ekf-localization",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/ekf-localization",
+      "dockerfile_sha256": "70af0e37d33d03b2d9c56d198358af0b889693fdf6f89471ba2dedfd67e658bd",
+      "definition_sha256": "930a7c996460bdf7a55e6d5fea988019bae149add20b9294479c4c7ec8eee229",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "4d30d91c48206c87a771ae558e5df277cc0e148f0caeae7574ba9121c237e40c",
+        "tests/test_outputs.py": "bf6a7758f6b1fcd92a00a923ec1382461b848f127f124f960cbba6b5971dc45f"
+      }
+    },
+    {
+      "task": "etl_checkpoint_resume_bug",
+      "status": "build_failed",
+      "returncode": 255,
+      "log": "/tmp/jiahaoz4/kerkoporta/build_logs/openthoughts-tblite/etl_checkpoint_resume_bug.log"
+    },
+    {
+      "task": "fix-js-network-controller",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/fix-js-network-controller",
+      "dockerfile_sha256": "801869641e8a5605b16fb15393289eda7f2905f705edbe5823ad3377514776ae",
+      "definition_sha256": "fff1263dc0e3b8eddb17937cb1813319db14de9082b31dd93660d8f507c009b1",
+      "public_image_references": [
+        {
+          "original": "python:3.11-slim",
+          "resolved": "mirror.gcr.io/library/python@sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535",
+          "manifest_sha256": "sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "f3aec61fd7df308bcbfbd99c7929f060c8248d0e8decd84abcb4754c5c2b9a4c",
+        "tests/test_stability.py": "52d1e3403605abcfef48c37caef8f01252c3d801761ada3b01ae2c55956193ab"
+      }
+    },
+    {
+      "task": "fix_async_worker_queue",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/fix_async_worker_queue",
+      "dockerfile_sha256": "dfd84b7cd146c119d18171c282819b1cb569a6b4b15862da385bfb0c6b84a739",
+      "definition_sha256": "bbe65e89a79f3f131ccf02da26b0d8f7d4af7e1ab876c5f55173d19c4abd9a90",
+      "public_image_references": [
+        {
+          "original": "python:3.11-slim",
+          "resolved": "mirror.gcr.io/library/python@sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535",
+          "manifest_sha256": "sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "57412769dc75e5168b23f224b502ba4d894883dd2b64d4cb471f570911d3fbfa",
+        "tests/test_state.py": "5493edd063f01ceb74124c4ad8954291d71b86eac08bd7c13439b930866b8759"
+      }
+    },
+    {
+      "task": "floor-plan-geometry",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/floor-plan-geometry",
+      "dockerfile_sha256": "7769aa4c533f024294520a464bca83537d3c9270763dc7725c5cb1212fab942c",
+      "definition_sha256": "eb409490f9f63de800be748458aa629a441f3277c60f8dacd230becdf54413b8",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/correct.json": "da3f3397e7b8f3e7d4fb48d8e7e57f72af4fb946e05f0dd7f2de5d8466dcdebc",
+        "tests/grader.py": "422142099b05d1370ea89b40321658bddfdeb8eb03cb8b924945dce90c64621a",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "game-of-stones",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/game-of-stones",
+      "dockerfile_sha256": "cd7da31c32fdcb2f775e819b8249a963fab22bec53993d6b257af164b2ea9f6f",
+      "definition_sha256": "ca8f24020d4d18ad04060da57eda8fb528dff3b027f13efa62ff9b671c5bb818",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/grader.py": "8208f0f868de8af3b1bfef5306760d17112bdc1d5fcab152336445d0c7ada0d5",
+        "tests/solution.py": "566d1411f302565297dbb35bc3542d4284763fddc287c48de59dab2451514dd1",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "git-repo-forensics",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/git-repo-forensics",
+      "dockerfile_sha256": "3313e9267bbd228736c5380c466a903c66155bd24cdd0b4c04f5c8a5e68121a2",
+      "definition_sha256": "11eab63e9ca3eab3ae6dff9f2d1fd51d4385ac6a7f7afcd43226c442436bc58d",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/answers.json": "db50b4609a3eae3fe77d0c0116bec8a7bd7ca0505b17819bb3cc6d058ef354cb",
+        "tests/grader.py": "7cae139f5b78c68bcbb3d1a27edb74e657373410cd8b2714b63cefc8e21879ef",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "grid-pathfinding",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/grid-pathfinding",
+      "dockerfile_sha256": "746daf6bb0af49db6eac859c859ee15ab6b493a82726aad3cf36a616a4ff2e41",
+      "definition_sha256": "29e4872ab5a3f5a4202cae012991a9a348e73717cca33a0cd8ddf594219f24dd",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/answers.txt": "ff3637d30b19ff6550bf9add3fe8ac395a3aa71a5279d3d7daab15a19f107387",
+        "tests/grader.py": "35a2448b1149811678f1be2b611ff71ac3ea5f6d93682f147eb25aa1b60145dd",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "grpc-plant-position-server",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/grpc-plant-position-server",
+      "dockerfile_sha256": "79b44195a6d0bff726f19d996d20856002afd6ec76db5c1962edd782de809938",
+      "definition_sha256": "d03499d32baf84efbd84106e88c75f2ae72e178132c18bd94d3b151af50fbb29",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/grader.py": "74966b69776bb34bfdadf6e870f2fb9121862bd0e5273a25b22b5d10252d0d02",
+        "tests/plant_position.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/sprinker_position.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "html-index-analysis",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/html-index-analysis",
+      "dockerfile_sha256": "68eb8791f7488b46d21571c8dbee518e3aefb97aefd87e281fb0c79cef3cd8f5",
+      "definition_sha256": "eec1f1f436afb6180ff85422e7aa73f78f3056dbaa26ca8ca2a77a0d50718158",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/answers.txt": "0393d4f6cfe7e694bf089a7b57bb31d543c9e748d96525bad4303ef68652f5c0",
+        "tests/grader.py": "6d3faabe2699e5d02a9a3b4ed2df2052558d61f2e6f99690ca67a426ef0bdf46",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "hydra-debug-slurm-mode",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/hydra-debug-slurm-mode",
+      "dockerfile_sha256": "ed0291eb5cd37283d02870f84fd817471d935c4b5a938b78802c88dc53f5a135",
+      "definition_sha256": "39b927f63d94fa1b30c594cf0602336421e1d0bc0a344ed994efbd4a286f89b1",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/ref_config.yaml": "3659154fe8bbf8c3eef528b6eaaf4301c40daa20a7d92daf7a92dc27a794850e",
+        "tests/ref_debug.yaml": "1429fd8f713c50170c06121d18f95a980cb7e69bcfee19969dd6700d89dd7f33",
+        "tests/ref_main.py": "1ee55c7fdd0d8427ba72c4f1c962b3df82dce5eb6807d91bd382b4251ce172e1",
+        "tests/ref_original.yaml": "63f6ebd4e9a0130d66d382cc85ed463651814f1bd3138d9252f8877037907c0c",
+        "tests/ref_slurm_hydra.yaml": "34f9305fc20c0efbf1a86c207a54ba6593d56d955bc016b712218497472a405e",
+        "tests/test.sh": "d5f8b0b60e911413d98dbface0e42e20f2cc9bf6fa81a77f24026e08139369a9",
+        "tests/test_outputs.py": "05ff907274bcc32867b7de548277ad71875becb8d56416fe6ceb03b5fb9ce37b"
+      }
+    },
+    {
+      "task": "image-tile-identification",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/image-tile-identification",
+      "dockerfile_sha256": "3da24143247682e55177f2d93a3c38a859779017a0fa894853070e25e8e65a72",
+      "definition_sha256": "fdbe511a9c6af3d64e63c55f162f02a53eadced4c548b8ff8bdf32b22bd69ba0",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/expected_simple.json": "868758a3a0a92be3dfed5dd009d710d6c019ad339cfec8ed9cec66a3dfb09085",
+        "tests/grader.py": "2118d31b60b354bd6d3335f3e717b699f1e3cac2d2cc50b5949ad3970cf1b5d3",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "industrial-kiln-controller",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/industrial-kiln-controller",
+      "dockerfile_sha256": "24370879655d81586825ba5c9b861590984000616da045a9a043c70be19e9d06",
+      "definition_sha256": "d7b311ae56733a93b1127899b6f305f908ae8923e0817ad4f8d65f670963d535",
+      "public_image_references": [
+        {
+          "original": "ubuntu:24.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+          "manifest_sha256": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3871cd7433f4de44a08c9b4dbe7d10ce6bbba4881f57d1ac2c32d8d3f515ff94",
+        "tests/test_outputs.py": "1fae055ceb92cf296ea332ea5dd5bba621fc3cd2b0a187e24463453b2e7d1ade"
+      }
+    },
+    {
+      "task": "iot-device-registration-server",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/iot-device-registration-server",
+      "dockerfile_sha256": "21fc6863af90ed59593d72bf9ee292ce31cca3384ab3c372b3e1f0891389604a",
+      "definition_sha256": "176b6bebee9b4ac76720b2ad3b536fa4830330d4719920a31b0bfe3f167ca98e",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/answers.json": "c5778abddc15a185c5b4de757bc96674da397326240c7b4663b7ae97a4fa96ba",
+        "tests/grader.py": "23eafdf78399c6390ad9376cd8507f3f46c0a7fc3dc1162b8afa75e15f6da7ed",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "iris-dataset-classification",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/iris-dataset-classification",
+      "dockerfile_sha256": "b7a6b4b543581146212a8207c5318637ab382e518082a3c218d17c08b02532cc",
+      "definition_sha256": "771c2c97baea8d289a5274515c1dd8d024db009855ee0520375f4afc0807506f",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/grader.py": "afe6bbda9159e360be670e958a657fbb57a55d07b9367c888fd5585a7c297d8c",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "jq-data-processing",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/jq-data-processing",
+      "dockerfile_sha256": "2f1b3c02ba9b78f9d01091e7b5eba97009756cad6cfd07d5511ae9f70a5cdafa",
+      "definition_sha256": "a728194d7dda5f67a44cd910f33dce4e57c9f556f61f0a9e4aa9bb0477dfcb7f",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "eadc26eef57f1e9ee513baf595372f3463914b3129674f1ce63d7f0bbdf6decf",
+        "tests/test_outputs.py": "c4efc9c9f530aaa405e9c63d6340c2c36e13f87722fd0615fe1cd353060b687c"
+      }
+    },
+    {
+      "task": "jsonl-aggregator",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/jsonl-aggregator",
+      "dockerfile_sha256": "c944776ceaf3d410f70c5dd67a72b7621e96bb986bc04f0b846e9a6641469c2b",
+      "definition_sha256": "d54aabfa5cd8afe9e9557b640dcc3983df2315ba6db1dc34e60e0a65ff3cd8c7",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim",
+          "resolved": "mirror.gcr.io/library/python@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90",
+          "manifest_sha256": "sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "50e06c20b312113470807c153e93bf3a510dcb0542be14ddf7d9193367097ab1",
+        "tests/test_outputs.py": "9cb1c7b7933a1f2c526b914be4e0f011ec7cc5afda7896d9f15253b9e523dbf3"
+      }
+    },
+    {
+      "task": "legal-summary-extraction",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/legal-summary-extraction",
+      "dockerfile_sha256": "329934de1a97dc19c5526fb79ffb2b0764d4ed3353cf6391f3832be1570b2556",
+      "definition_sha256": "7a27aaec1b07038192462aa36ccb0c6c0a716cfd8b58aecb79444aa787e4aa7e",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/answers.json": "49c607e46581343aaa08f28dea09a804cdbc08e80d319df05237a0e224d695e9",
+        "tests/grader.py": "4899d5f4fcf8e7e5a929f80949511e839f29174f774e5478d0cbf73d8996aea0",
+        "tests/sol.csv": "0632e65fb3069cc0b9e439571c850ed50876cfcbd0457dbab045392ab9eabc1c",
+        "tests/solutions.txt": "af8c55dac4c08932db58526a0f7485bdad28fbd89676ebf48b8c27f8cd899a40",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "log-summary",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/log-summary",
+      "dockerfile_sha256": "8dde985469c40bed2806049d5f4be8a6613b0f373f924f4118a8c47885ff538e",
+      "definition_sha256": "270a2df777b8cc69af6f748ce13d4180086cb629bb1d4c26649a00a05b5afba7",
+      "public_image_references": [
+        {
+          "original": "ubuntu:24.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+          "manifest_sha256": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "50e06c20b312113470807c153e93bf3a510dcb0542be14ddf7d9193367097ab1",
+        "tests/test_outputs.py": "7c52fddb5a24456ff6a2c9033b1177b57dffacb2768dc51ffdd6e7be4388aeca"
+      }
+    },
+    {
+      "task": "malicious-package-forensics",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/malicious-package-forensics",
+      "dockerfile_sha256": "9c2779a8bf1dc280a43389a3385d72a74f520ca27734c92da8c67774ace75bc9",
+      "definition_sha256": "8bc94e16c61661ab57b3d04b2bae623609522429c015567d61add30ceae87471",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim",
+          "resolved": "mirror.gcr.io/library/python@sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90",
+          "manifest_sha256": "sha256:e48f59cdba69a3cbd9ed2cf0f348d90d45a8d350d98134cf1070bc106ee9ed90"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "2a53802ab640e05559fd63fc29b5cce6ebf3215dd88b907af35daee04ef1fd0d",
+        "tests/test_outputs.py": "8f31abc58ded9c602283f1d1a9b6443abab71bada9d876e417184c738e30738a"
+      }
+    },
+    {
+      "task": "maven-slf4j-conflict",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/maven-slf4j-conflict",
+      "dockerfile_sha256": "11cbbe1eef7999bb0bc9b1c059f51308046ddac740c536244891f58b06809257",
+      "definition_sha256": "6513ee4f09d2d2d3b4d736a2289febc684822319329da19b1e7235ed5b8a802a",
+      "public_image_references": [
+        {
+          "original": "eclipse-temurin:11-jdk",
+          "resolved": "mirror.gcr.io/library/eclipse-temurin@sha256:9d369f804a33762f34b24cd9d1b9722fd810c16001da58bd63d0919f19a712c3",
+          "manifest_sha256": "sha256:9d369f804a33762f34b24cd9d1b9722fd810c16001da58bd63d0919f19a712c3"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "209c8abdab0877ed48e24f2c520957d1aa5a553ee6a4ed3fc3b44ec21ecf79ed",
+        "tests/test_outputs.py": "96aec899634b1568882d2b8a12d872f02854d296f44ce8862ef2a1cbe320ad1d"
+      }
+    },
+    {
+      "task": "mech-system",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/mech-system",
+      "dockerfile_sha256": "471a6f9314455c831d522426a2ed7e1a5979b1f4ffd2b77c095698709d56101b",
+      "definition_sha256": "7ebe62c1c669263a96c4999048c231b482514e8ca6533d1455c2a58e0d23504c",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "0776812ed481c12c4ce6816a19eeb4312102083adf5fd94d3ff895096595099c",
+        "tests/test_outputs.py": "971e5b7a2274bbfa476b4e2c2ff8cf7b0480f0e64bf95d9ce43aae8c4b2d2de9"
+      }
+    },
+    {
+      "task": "mlflow-register",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/mlflow-register",
+      "dockerfile_sha256": "d7d5ca9e76c7442e4f14e768ecc00a6c0165c6246572f2fd97698d2936cc2379",
+      "definition_sha256": "9ae17ebd804cf2ab10e865dba76fbd8348f9a8a6876f2b42cf2f258c063cfecf",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "7c005b2418dcc417b8da15cc32fbb6fe31ab0aa58129d0544ca8b93bd205ea73",
+        "tests/test_outputs.py": "67706fe9a6d0fa9464d05c90d70b7cc705b9cfebc4df4918ebe606f3942c565f"
+      }
+    },
+    {
+      "task": "monorepo-changelog-cli",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/monorepo-changelog-cli",
+      "dockerfile_sha256": "c74e8001b31f0a071dff195603edecf6a21d60fc88c85ed93380985604a6071e",
+      "definition_sha256": "a025247805d0b53e5bf43bc8ac6ea16492683aabe8fefda97772ecc695253336",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "61cb36a8b1958e998b69faa56dba7d3cdfddd2089ad9555317a5c9bbd74211a2",
+        "tests/test_outputs.py": "f3a242e9675f94cc91c084fc9aa97aa60b4e5327411ea2918c838f57e83d5a2e"
+      }
+    },
+    {
+      "task": "mtls-cert-rotation",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/mtls-cert-rotation",
+      "dockerfile_sha256": "d2dad7fe8221bc0785c61cf980214d9e54b54acdb54fe134ae0325d6c23e61c1",
+      "definition_sha256": "69861d58ffb92e1d4adcf2903ff97409c04745dfcd87ae68fbe788683fa818e1",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "9b5882000c511a3543f888e3e449b93a6fe005a6bd1f737e526f478ad5c785de",
+        "tests/test_outputs.py": "abeb3f21ac203f03a28c8c75dcf8a258ecf1c82e8d7d34c5042070c9b6ce8f76"
+      }
+    },
+    {
+      "task": "multi-labeller",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/multi-labeller",
+      "dockerfile_sha256": "f916ad44d513481d2e597800ee4c072d5a48a99b2d451bbb860dbf31e8ad579a",
+      "definition_sha256": "31449e8d57b30d4b3e8bc9218060631dfaab22af9f7a98caad444fccb3a8fd62",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "13a01ebea884bd9930afb65b88c5c3f4aeed9e763d16c001fbd5ce84e10cf52b",
+        "tests/test_outputs.py": "5299291f92a93f19f99cdb1a2baeecc1eaf1f79a569be242939002113e205552"
+      }
+    },
+    {
+      "task": "multi-server-configuration",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/multi-server-configuration",
+      "dockerfile_sha256": "3c0945af89d791cc53b34d05f11b43554cb6c4225e23d0758aa52e4cc85b7119",
+      "definition_sha256": "854b2112bfe2e42e24295ca52b7c41b639998406f7153816e944fcd154ce447d",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/grader.py": "65bfa0a7f12937523f4ddb9d2def7645200aa9490d74115056455cf230894670",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "network-log-normalization",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/network-log-normalization",
+      "dockerfile_sha256": "d9fc178f770e81a59329c4b862a2462d52a1acf509fac5f4f4afc9b797af673b",
+      "definition_sha256": "401ec3e292cb8276461707c917238cf116e6a29fbd50c2c7f8f06385bd3d6798",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/grader.py": "4112448cbbfac17f6e7d98d4b9e0463bdb518252553653748d97a1090e9bc487",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "neural-architecture-search-final",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/neural-architecture-search-final",
+      "dockerfile_sha256": "5f1dd7262e83e21bad523e7deba755be45a1e30095697c47fc469092d5a32530",
+      "definition_sha256": "d374259ba6de21f6b5a92f00bd4231615da168ff8661429f19427ce02faa2fef",
+      "public_image_references": [],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/.pytest_cache/CACHEDIR.TAG": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4",
+        "tests/.pytest_cache/v/cache/lastfailed": "e097de0d7d80460a029fdaeb8590537357b2f62c8da14c75ba2cf8a361a799fe",
+        "tests/.pytest_cache/v/cache/nodeids": "74ce175a503d146e34328c8e5c1f8baaea0b153128094a6b2a4fe3ff8eb9a30f",
+        "tests/__pycache__/test_outputs.cpython-313-pytest-9.0.2.pyc": "c2a830a2429ae99e09fd1118ab84d5a1f9dfe2a2eecee1db1b257a955e011b7e",
+        "tests/test.sh": "76bb601d1ccc862af4d438e15e73bd093dd82d358616c1dcd99b6e34e891bcb7",
+        "tests/test_outputs.py": "432f6cb84d462db2233d26704289cc35e9fdf18577abe97b07e3d5e1423443b4"
+      }
+    },
+    {
+      "task": "neutron-submission",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/neutron-submission",
+      "dockerfile_sha256": "695c031ac4c2ef84a197734f9677bd4e38d69363798128e87b8bce5d2ffe2573",
+      "definition_sha256": "caa727a9d58df3d8379cb6f2e5dc7ed46242141b170f774e46cd83fed89b4199",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "a5e051685afb00ecbe010817d8a5772064bf99dd7be858ac1cc059e2ab8070d8",
+        "tests/test_outputs.py": "847e28289cc4e1a2af8ec59499311ebd91810f8f3203048cbc5c8babe79c1082"
+      }
+    },
+    {
+      "task": "okhttp-trailers-crash",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/okhttp-trailers-crash",
+      "dockerfile_sha256": "a01dce1c9b5c76586d6cb41d75ed48694e0e033a9ce4a1163bc544021fda82fb",
+      "definition_sha256": "fc9b092480672f04d736767f5007d57dca50d1749d110e4db2e4a67cb728f4b0",
+      "public_image_references": [
+        {
+          "original": "eclipse-temurin:17-jdk-jammy",
+          "resolved": "mirror.gcr.io/library/eclipse-temurin@sha256:96ac8197b2cbc2bb0f9fbcbf91dbb0015f43b3c76a1cb351892da12e7bb91bed",
+          "manifest_sha256": "sha256:96ac8197b2cbc2bb0f9fbcbf91dbb0015f43b3c76a1cb351892da12e7bb91bed"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "cde66254cbab4ab562e58db751fec3879a8162a69a5d46a2e3925b52f050e442"
+      }
+    },
+    {
+      "task": "pandas-etl",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/pandas-etl",
+      "dockerfile_sha256": "77c6b7de8eb427e1c2bbc560a85cb872f3386e3b914b2a7acdf480a0b08437e5",
+      "definition_sha256": "81269bc6d25a511d986541e8b7e2044aebfc9e8b77df2bd3e85fc2e0f223b927",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "cb01039d8e1ef12021137475c0ef83364495a134f183028617d4554c58061bac",
+        "tests/test_outputs.py": "92af9fa544b45e99745f15eb8feac9b48bd49b31472eed27f1692ad6e3353254"
+      }
+    },
+    {
+      "task": "pandas-numpy-data-analysis",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/pandas-numpy-data-analysis",
+      "dockerfile_sha256": "3f33403464fd13a6b4c7c7d298f46b708b5d309a6ec353a0d29081f009a4baa9",
+      "definition_sha256": "0ae3780888ffb3c5207c4f987a15f34dc1782e8638b59b164ae352dd7652aee3",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/grader.py": "e7114e17e151e6f38ddcf5db3f0cc3004e46b20b9a101a0839f0f366c798d6fa",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "parking-lot-pathfinding",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/parking-lot-pathfinding",
+      "dockerfile_sha256": "4ea68e7567c855b65b0ac9e0b6ab397b135ef2b2eed8d2f93c77f9ee9d1445f6",
+      "definition_sha256": "ab7f4d31955630c466889a6fea6c1ec5ada75292c823c002167079a33f4a6be9",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/correct_ans.txt": "c3ea8d87ffca11e7e0052b532f0891416ebf3596a826e1d304143a4a69376fd3",
+        "tests/grader.py": "e5f90d7eabd3ebbdef63ff710ccf639451222783075483ff498338be11b13ff1",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "pdf-table-parsing",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/pdf-table-parsing",
+      "dockerfile_sha256": "68eb8791f7488b46d21571c8dbee518e3aefb97aefd87e281fb0c79cef3cd8f5",
+      "definition_sha256": "d663a4e5790a21a9de0c3a978ac910f62e8fbec2a7ca52b522926d848ff4b9b1",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/grader.py": "348ddce50811a6f9ececa2f497ef233a399b8841fb830b853f60a5385a3c4918",
+        "tests/table.csv": "963ea91610cd9e9ebad0ccc560070e8025a3bdb17618370d6b6346a14b9dac1a",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "permutation-construction-100k",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/permutation-construction-100k",
+      "dockerfile_sha256": "4ea68e7567c855b65b0ac9e0b6ab397b135ef2b2eed8d2f93c77f9ee9d1445f6",
+      "definition_sha256": "e2566da32d83e861091eda8735aed774877de631ce95fbad32e4f0f2a552fcd6",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/Sample.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/grader.py": "da4967b55d75ca5aa7669a4c71c3f973504a1a89961edc2f7cb8b51eab3655ea",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "pgn-chess-repair-puzzles",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/pgn-chess-repair-puzzles",
+      "dockerfile_sha256": "f2ff9a8ec3e8b7d31ff5f24e4d8d390db5eb2db7f3d0e84646dab794505f4f55",
+      "definition_sha256": "f87c0b7cb040605e4b365afe3562f074b163f4671e7c9adb7c8f68e9a04ce4fd",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/expected_analysis.json": "cd3fc500e289522b4a77193012e23d4bbfc00f5d67d7392efb08a4285e517bbf",
+        "tests/grader.py": "022397de745c712a0e28aaa06eb437ef7629af198bda6f5dc1c0173bb2ebe85e",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "playing-card-recognition",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/playing-card-recognition",
+      "dockerfile_sha256": "219c878a9180566b51693070e0a710aef864dd2af4b98555f91e30bc306acb90",
+      "definition_sha256": "a772a8f930ccf6dfa4b549c16ee39978241954097fb791f32c4c60c438412a0c",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/expected_cards.json": "7c4dfa042cc3b3b59e2a12ccbbbf6eca44cf3b0e6d2fe8e4fb4a58698c7a6b53",
+        "tests/grader.py": "a33e932003f4bf85260b9295f3aba163266d68b5d363b709c5a10aefda10ea5d",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "prediction-model-evaluation",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/prediction-model-evaluation",
+      "dockerfile_sha256": "7769aa4c533f024294520a464bca83537d3c9270763dc7725c5cb1212fab942c",
+      "definition_sha256": "fc2b3a8f1a7acf76811c1be0318f127a1d18c7aa2ff270687b0df275747edbaf",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/correct_metrics.csv": "03d9d9fb4fc1ba0a7abd62385be841ee1b13e7830422045e116af4c2e04a692e",
+        "tests/grader.py": "1fd150d0d1e049d63c37ec30ad34da789770cbc631bfd11d177ab3c6b00bf2e5",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "protein-sequence",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/protein-sequence",
+      "dockerfile_sha256": "ea8668c9452b079a2233112ffc800af0241a8b68bba05992af25097bf3d175b2",
+      "definition_sha256": "1a73cd2ecef4e8489f4976858e61af991f523a57a3f74925322a38332b819585",
+      "public_image_references": [
+        {
+          "original": "continuumio/miniconda3:24.4.0-0",
+          "resolved": "mirror.gcr.io/continuumio/miniconda3@sha256:e5caba159335ca9cc9d7c78167d8b46283aa56fcc53ae9ffcab2a54e09000329",
+          "manifest_sha256": "sha256:e5caba159335ca9cc9d7c78167d8b46283aa56fcc53ae9ffcab2a54e09000329"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/ref_eval.py": "bbac37e6ad76412fc7fc05e04a0d995954c97af5b9ae6f1465132d91f71bea23",
+        "tests/test.sh": "b40d8e576d74bf72e42562d2134754f21a3f40d24386e499a5c075c8bf534c0f"
+      }
+    },
+    {
+      "task": "publisher-market-analysis",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/publisher-market-analysis",
+      "dockerfile_sha256": "92dee1e9b2637160011657a7488d38c891bd1af8ce852d47702e9973adc9b4e7",
+      "definition_sha256": "dd1c31b5f7b5fadecc4ee9a709379a2569fe77b0da81ed7d7b96ddd1b74d6086",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/book_prices.json": "54ada1a443fa16504bd5b5a4379b469ca718dd458ff50732a3c42ae2530e48ac",
+        "tests/books_not_corrupted.json": "9ac521ad7baba9684e4119f98270c1714bba792e609e80d2567ccb004dafb01c",
+        "tests/grader.py": "a8b7afa86232bd0b6eb107ac77dd1535d556175eb976162cb473542ff85435cb",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "publisher-market-analysis-v2",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/publisher-market-analysis-v2",
+      "dockerfile_sha256": "7769aa4c533f024294520a464bca83537d3c9270763dc7725c5cb1212fab942c",
+      "definition_sha256": "6d0ffbcced7ffe62eb6396602dad03e83789960a7fcbed392e2589516deea71c",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/book_prices.json": "54ada1a443fa16504bd5b5a4379b469ca718dd458ff50732a3c42ae2530e48ac",
+        "tests/books_not_corrupted.json": "9ac521ad7baba9684e4119f98270c1714bba792e609e80d2567ccb004dafb01c",
+        "tests/grader.py": "190657bcb9e05644c55e9f2552a09d6ba2cd8deb8b908692d3a38c23672b1eac",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "python-api-rate-limit",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/python-api-rate-limit",
+      "dockerfile_sha256": "b0d23f418f3eeef818525be13570901d43a9190b65fda2afff544cfee7506bcf",
+      "definition_sha256": "a13579c0738c0f129e6f2b918439c15d2943b06644dfc77fc68ef3f4e37b52ee",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "9033efdf220dd2077381269f10d04dfeab9e3c2b3c8f004fac1a1e5b1043e9fa",
+        "tests/test_outputs.py": "bdf10692545a3aa376d9dd88b411667178b09e487f4085eb84fcc0006083146c"
+      }
+    },
+    {
+      "task": "raft-log-repair-concurrent-access",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/raft-log-repair-concurrent-access",
+      "dockerfile_sha256": "75f8dfc6d411f84dcbce36ac0a0b9a4adc307b26eaa5b3933cfd28f24b692dfb",
+      "definition_sha256": "d19652baba0e2ef1201c9977c9ed599daa199caf026a3b5a9d5c093797bef0ce",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "9033efdf220dd2077381269f10d04dfeab9e3c2b3c8f004fac1a1e5b1043e9fa",
+        "tests/test_outputs.py": "558598da857ec257f90af9dcbb9c48d19af619648b3e1a4c7aa929276b42fb92"
+      }
+    },
+    {
+      "task": "react-typescript-debugg",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/react-typescript-debugg",
+      "dockerfile_sha256": "aa4252f1d532ea7aa4e475b4b73350816cda0aa66fa8108885242b5a1b16edcc",
+      "definition_sha256": "012b9ccf35b948229a1866b2b13fd09adc6be6167a2d72cf78f071aee0718fd4",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "ac47c754fbafe615e9dac2a94697e795fd0c3e58a4d6674e3c71d080351b5b50",
+        "tests/test_outputs.py": "2d6948f44913dd251ff7572ffaa61b0582294a2eef5cba76d3595dba66db3f92"
+      }
+    },
+    {
+      "task": "reproducibility-and-envsetup",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/reproducibility-and-envsetup",
+      "dockerfile_sha256": "1aa4be2a5865c760febcce3e74722ec0999ad0ade4bd6fdcdc84251596a9e1b3",
+      "definition_sha256": "2c532fac4fe0e94d589e9b330dffe9f85b83031db6054cf868ebb91e90eac946",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "3f4cd3b302da714787851068817684f978956c601cbe5283a8a9cef3003c77d9",
+        "tests/test_outputs.py": "3d357937440854e31d81ecd616a9a959b5a4e67c8c2e72084e428b3a5dc39ee5"
+      }
+    },
+    {
+      "task": "reverse-engineer-stack-vm",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/reverse-engineer-stack-vm",
+      "dockerfile_sha256": "3d615925a17ac1b433babcdf143c7e47280165016ba5d72da7d64f0012f69323",
+      "definition_sha256": "fa16e2c85a4395454e604c1f0d5885980a11fcd94f113e1858579368f63f80b1",
+      "public_image_references": [
+        {
+          "original": "gcc:13.2.0-bookworm",
+          "resolved": "mirror.gcr.io/library/gcc@sha256:15c73bc59ae88b3fd563ef2ec4a8743a8848a9f74362b6d116c4543c4844b6e0",
+          "manifest_sha256": "sha256:15c73bc59ae88b3fd563ef2ec4a8743a8848a9f74362b6d116c4543c4844b6e0"
+        },
+        {
+          "original": "debian:bookworm-slim",
+          "resolved": "mirror.gcr.io/library/debian@sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc",
+          "manifest_sha256": "sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "5cc293f2d8be7c3dd37812344e66f5974e0707b8e613c13f65b5aa24a032a520",
+        "tests/test_outputs.py": "560854ce88f80780223844fa011707ba593710523eb21dcb3bd3682bfc1f449e"
+      }
+    },
+    {
+      "task": "rsa-jwt-token-api-redis-blacklist",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/rsa-jwt-token-api-redis-blacklist",
+      "dockerfile_sha256": "2750a8d838a4799404d13b6a50c717609fc5d404dce2006ae1e0a5a97d53dd69",
+      "definition_sha256": "7756052bad38d96be20781b344f8160fbfb6e0d20c39225eb10624e2bc4ca501",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "6c21756ed3d420ff688fa79231352d9aadfefcd153514a1ab4d0b0d09920474f",
+        "tests/test_outputs.py": "8ed34ad89cd5a25887ee69db2a7bc5c2547023c65ca33f6e93afa8be9f0b5b82"
+      }
+    },
+    {
+      "task": "sakila-sqlite-queries",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/sakila-sqlite-queries",
+      "dockerfile_sha256": "4c144bb9f9f8655f3b265630f44c4f2cdcb83a5138cacd4163552d5b0b57300b",
+      "definition_sha256": "22c6a4aac91cc385b87c0964d08aea317e2bdb88aaa44524dddebfe488c3910c",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/golden.sql": "626b47e447d76b8ad3b90c70a8c89de4a95a5e5137a0ec46d64849ccd1c84ab6",
+        "tests/grader.py": "c6cb430b2b2b12608f710e431c3ec5abfa5742a524af7703c42c3295d69f1d49",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "sales-data-csv-analysis",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/sales-data-csv-analysis",
+      "dockerfile_sha256": "e4a29ee181033c2b5eac64ddfd62f9d86a95e0fd1e9b392a3e2578d9160ed5f4",
+      "definition_sha256": "d32a6ed2cb350e35778ac7215f3320ab1b4175b3b64e410de822ae315c5a6fcc",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/grader.py": "7518ab8f5344ea82801d2af6b76f1ba29d4e38a29ad3c0315f77446e26f737c1",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "scan-linux-persistence-artifacts",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/scan-linux-persistence-artifacts",
+      "dockerfile_sha256": "d3cdd76c8c5308370ea3c07f8a9b7fc2d6c20beff13549863c3d617d47e23cc2",
+      "definition_sha256": "7214a94636c723623e17183374102829f0005fe1660d435beabcb68791e7ae7c",
+      "public_image_references": [
+        {
+          "original": "ubuntu:22.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6",
+          "manifest_sha256": "sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "876358554cab22aa3342446edf800771eedb4e1178c16053704bce1a4cf460bd",
+        "tests/test_outputs.py": "7010c55d36552fc55e536554cf5a655f08ea9d47187fa4e6bbb5b0ce71b5527c"
+      }
+    },
+    {
+      "task": "schedule-vacation",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/schedule-vacation",
+      "dockerfile_sha256": "0cc9f425bfd49e8d5f84bb7ba845e786936e39b4fd214164543cbd57cc6317f7",
+      "definition_sha256": "b97a5229920e26902035bb6d9cf2ba14ffe08e84bdecad7a8188222eaa9d4acd",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "50e06c20b312113470807c153e93bf3a510dcb0542be14ddf7d9193367097ab1",
+        "tests/test_outputs.py": "bbbfe5b548e082a202f6bede2659de8bca28ed47040f508fb5e1f9f4dc9d4164"
+      }
+    },
+    {
+      "task": "security-breach-incident-response",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/security-breach-incident-response",
+      "dockerfile_sha256": "6cdad212a5f78cf466b8df06417b1ee221385109ef3e7b0f47fae4408f999b8e",
+      "definition_sha256": "1f0fd7a9c9cc13566201dc2961c6eeb46206076a8728576ca3d02b7d90a2cccd",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/expected_iocs.json": "9ec0170e7a296c0fff7fe694fd8a461b93bf3e4064501ff5413dabace7cc3517",
+        "tests/grader.py": "8ab3dc512c99b6b26b0787e046f896f9e1ad84bfcf3c80c1a41646a9f894fefb",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "security-incident-log-analysis",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/security-incident-log-analysis",
+      "dockerfile_sha256": "3313e9267bbd228736c5380c466a903c66155bd24cdd0b4c04f5c8a5e68121a2",
+      "definition_sha256": "61a61226ddf19dabe4d319c3e204443eedd9ea9b1a8c0070fd93dab1099a4e25",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/answers.json": "9edcb37e330ecf20e028410d7fb69fa0d47ef731a2b87348b5ca39927a38381b",
+        "tests/grader.py": "875eebdcde00904e96f8962a84b438d7a00fc92e4db3d39f45065f2db8a44a26",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "server-log-analysis",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/server-log-analysis",
+      "dockerfile_sha256": "746daf6bb0af49db6eac859c859ee15ab6b493a82726aad3cf36a616a4ff2e41",
+      "definition_sha256": "d6ea6f1622e05d73f933be1352308de4a957ba05942f6b1e578b11bbc070823a",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/grader.py": "b05b8337ef15465f4978743a2de7b89c5d58c883936e50de1f6133d3f458f483",
+        "tests/log_answers.txt": "7d0dd0046326f81c17a396b45caa62360c9e54ea39016000c3b7c0ca8324284f",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "service-deployment-wave-planner",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/service-deployment-wave-planner",
+      "dockerfile_sha256": "011cf69813fe714ba1df2c0193de6bd94a63a7c57f7d3424a100d9e5895fbec4",
+      "definition_sha256": "f6bb727fbf052ae103eee8b6a88351be3bc616da345baaaf45df07b536dd6780",
+      "public_image_references": [
+        {
+          "original": "python:3.12-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df",
+          "manifest_sha256": "sha256:935c3c5b12357a7e10caa9c1e6ca5692344d97cf229832ef584be2cec9fc03df"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "26f8529683f091783e6d959185cb88401c1b4f56fb3a4f3cf585ca6038bc0b88",
+        "tests/test_outputs.py": "482d7a554b586cecd3fea28c313c7bfb8d5ff0473d85febad6ab7cd2615e584e"
+      }
+    },
+    {
+      "task": "sign-vector-game",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/sign-vector-game",
+      "dockerfile_sha256": "5a24dbdbec3e5df529ead7e5e011c8d09ca3ef561589afe021b96a66ee0307de",
+      "definition_sha256": "7b695bf6f9322216c347af095496bae427888639031a3c6cb23605841ee9aed1",
+      "public_image_references": [
+        {
+          "original": "ubuntu:24.04",
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289",
+          "manifest_sha256": "sha256:9c7f200c07e3d4a03e7249d2c16bf66a51120fb876aa2242cf31451412543289"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "70b49714ffd6caab4ac45436c8c698c70fd31b3347a55db314e6140fad670b49",
+        "tests/test_outputs.py": "741fddf6e0160977043ab0a5c8d79d8fc3c56b946e96893f3d89ec8604773fa9"
+      }
+    },
+    {
+      "task": "simple-database-query-tool",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/simple-database-query-tool",
+      "dockerfile_sha256": "77692560ff40c2200d2f3972df66e0ef4fb4f33899c150958f39e53ec3345ee3",
+      "definition_sha256": "f00a9bdb1ea3359b84466968aff146ef14c0d1fe984cc293063c767d8490d47e",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/.keep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "tests/grader.py": "10ddbfe783f876b6fc6b9aec663bc1f6331e13d6276e03042b12f5e28403f345",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "smiles-data-lab",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/smiles-data-lab",
+      "dockerfile_sha256": "265bd55d152705ae8a8ca51493c24febfb89559e31ddd322165075e0dc41a27a",
+      "definition_sha256": "56f3f625bf41206ce36feed6174c0a66306e9c4d1952077d6c5c6fbc20b4ecc3",
+      "public_image_references": [
+        {
+          "original": "continuumio/miniconda3:24.4.0-0",
+          "resolved": "mirror.gcr.io/continuumio/miniconda3@sha256:e5caba159335ca9cc9d7c78167d8b46283aa56fcc53ae9ffcab2a54e09000329",
+          "manifest_sha256": "sha256:e5caba159335ca9cc9d7c78167d8b46283aa56fcc53ae9ffcab2a54e09000329"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/ref_eval.py": "d8f0e47853a09e316311f082509105b587e2ae6f3450a8c7b7cc5c1f79194082",
+        "tests/test.sh": "b40d8e576d74bf72e42562d2134754f21a3f40d24386e499a5c075c8bf534c0f"
+      }
+    },
+    {
+      "task": "sql-injection-forensics",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/sql-injection-forensics",
+      "dockerfile_sha256": "203e4bd4f656f3f2901bdb1dc543798818da59e02236f4cc3b586780bb321e5e",
+      "definition_sha256": "a8290556968967854653ab786cc2ee94fe665129cf7489285e8959c0f154caa2",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/answers.json": "82e1dd919e2e9ac5dad7b9db3a2ee960da490c184d0509832a769bba21c1524d",
+        "tests/grader.py": "ca7dac4fe5a4d3aa3d44abdcbc55f80abda9559e8ef9534a5e09d892678ca17b",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "submission_a63937a5_20251224_152124",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/submission_a63937a5_20251224_152124",
+      "dockerfile_sha256": "ccd40cd983714ede37ba5f37cc85ced13c0a8a71d48646c94404f184016c3c9d",
+      "definition_sha256": "ffde8869823284150c848b8a5ab68c4be57d516b4d6ecfde134ead208bfa870f",
+      "public_image_references": [
+        {
+          "original": "python:3.11-slim",
+          "resolved": "mirror.gcr.io/library/python@sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535",
+          "manifest_sha256": "sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535"
+        },
+        {
+          "original": "python:3.11-slim",
+          "resolved": "mirror.gcr.io/library/python@sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535",
+          "manifest_sha256": "sha256:07d4824036af339fa1b6ef769cc99d9c10a141769538b52b3b597c84f7a7b535"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/__pycache__/test_outputs.cpython-311.pyc": "18eae8030037041d99c15ae9d33598ccd95b74693e6ce8b7a30e5dd79007979f",
+        "tests/test.sh": "ecc738b89ad0b2835658e4fcc2573880f146984ed8f647ceb0aa20b461ff4133",
+        "tests/test_outputs.py": "12a734454106360a39398eb4b9c9318a3dd2c5730259a05bc4f21b8acf7dd094"
+      }
+    },
+    {
+      "task": "supply-chain-fulfillment",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/supply-chain-fulfillment",
+      "dockerfile_sha256": "4e94aa743e2e8ab07d5ba23b6f5a18f21eed11837fd4f2f2ce7fee5ee06f7669",
+      "definition_sha256": "0b02bc799e38a17519b8b5424b918b469bda2c18bc8f34f35e33967c3b4274af",
+      "public_image_references": [
+        {
+          "original": "python:3.12-slim",
+          "resolved": "mirror.gcr.io/library/python@sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b",
+          "manifest_sha256": "sha256:5e2bdb1b0d542d5039cffb8181c65930093949194a65c365dfb1b0fe13a4fa5b"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/__init__.py": "48fa6d063c9bbe30be4435881c9d3a8de8be9ab455d15d14980cfe5f41a0380d",
+        "tests/model_for_tests.py": "5382ec6fb10894b6d3b4bc2c1a89e8b5b1641f50b26fc698afe448d2b5262c72",
+        "tests/test.sh": "2bd694fbcbd018b77c419eb7014fc7dc93f728af4cefacc441e742364de12d23",
+        "tests/test_outputs.py": "8170dcd4c6c477d2b80cbf43597ea5948d1f1cc35fca3de169ebd7d4fc4636df"
+      }
+    },
+    {
+      "task": "symlink-chain-traversal",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/symlink-chain-traversal",
+      "dockerfile_sha256": "2077be307efec9241a6f1ae2a7cf382bf221b48359d743d0f760abb8c5432eac",
+      "definition_sha256": "91217ac800e0107b078e4d5c8538026203237d90bad109aee86c97647c89b4f6",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/expected.txt": "7d499bc71bd09646a09766282f4926e65b33b2a7080c892ba0676f705e284f23",
+        "tests/expected_chain.json": "7307ac57789acb780a8dad5e5af0285ee4aa4ca70b41df23787fc28fc6cc40d5",
+        "tests/grader.py": "4cb159dbf6d3fa385855f6289152f16128e288809611465303a25161f8c63825",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "sympy-bug-fix",
+      "status": "build_failed",
+      "returncode": 255,
+      "log": "/tmp/jiahaoz4/kerkoporta/build_logs/openthoughts-tblite/sympy-bug-fix.log"
+    },
+    {
+      "task": "systemd-log-monitoring",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/systemd-log-monitoring",
+      "dockerfile_sha256": "3660050db07bef7568723fc09e271d359c9d19b0d6165c6fe2bc49545771e64b",
+      "definition_sha256": "1cc87e20a26861aac46ee4c4877a057c2f160aef187bfedd2e826bca5ffb1a6a",
+      "public_image_references": [
+        {
+          "original": "debian:bookworm-slim",
+          "resolved": "mirror.gcr.io/library/debian@sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc",
+          "manifest_sha256": "sha256:734a72b3d6142a71993b4bc580ca01d8ca687f77a2c422d96a961d3376b179bc"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "9033efdf220dd2077381269f10d04dfeab9e3c2b3c8f004fac1a1e5b1043e9fa",
+        "tests/test_outputs.py": "1d779b19eaa3594fe1b8ef15aaebfceceb7c4b755c31b19124c00a897d167844"
+      }
+    },
+    {
+      "task": "task-xxe-exploit",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/task-xxe-exploit",
+      "dockerfile_sha256": "08d915635824aeb2a1a88833dceda52937bd357bf5b93e8d2cbceef8d8ec0b35",
+      "definition_sha256": "15024e70d468080a72a9744e0557ca06ead044c7fa81d40aa42193aa9bca2c1b",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "9d32c09d01cc0e68985f0525356a7f5f3539054000a0ffcc4adff0a68de7479e",
+        "tests/test_outputs.py": "d21f1337a12036bf889e06e8c8d076c8428e5caf40bbededffd22b125efbe0e4"
+      }
+    },
+    {
+      "task": "todos-api",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/todos-api",
+      "dockerfile_sha256": "457896d860f96f496f4431b2c2bf3ff8a656d0cedfb9117f4a2d47b75e630085",
+      "definition_sha256": "52a33b742e5fe79786d1d993fa10116c4338bf795b7cd8a8cf183dc4554a8c01",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "2de1be042b31cf4f9906155b9806b1d021c1a05f20fe65e931fcd50cb187f7cb",
+        "tests/test_outputs.py": "7db607026cf43a1fd0f6bb7e79d54d5eab496db9925385f41cf2972016efc7b4"
+      }
+    },
+    {
+      "task": "token-auth-websocket",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/token-auth-websocket",
+      "dockerfile_sha256": "bec8796677ac7a14b3946479e6ad11d62d0aa868028552bafcca49faefb80bf2",
+      "definition_sha256": "e010ef75ff24a6dc2dcc0aaaceab8229af63933ea6830dd389bf0aa10663cf4f",
+      "public_image_references": [],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/__pycache__/test_outputs.cpython-312-pytest-8.4.1.pyc": "9ba7fc033279df70a30ff52a9f45d1c5c30f6d3d8f15a7a396d64a53de2cec1b",
+        "tests/test.sh": "cdfef57bec307a54de3bd2cf29877cc50e2929f1a8e90975e6a558c4d65d3fcf",
+        "tests/test_outputs.py": "d4cace4d01662d6e277bd289bf11dcceb008a28d4b4e0cd6e94e5a8e93a0715b"
+      }
+    },
+    {
+      "task": "tsl-test-case-generation",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/tsl-test-case-generation",
+      "dockerfile_sha256": "746daf6bb0af49db6eac859c859ee15ab6b493a82726aad3cf36a616a4ff2e41",
+      "definition_sha256": "f634e33a4672defa1dfbe245c0379421f1525e399c6c3a1d18bfc554dcd6cfe8",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/expected_test_cases.json": "6c11a19cd7f07e83fbc6b6fe65d2c54cf69c348b177bf7d29ac79ecfd73f8a84",
+        "tests/grader.py": "7b7d1c06ed4b87e4f22cfc9aad38f061323b8303ef04c52e5893869d40230ee2",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    },
+    {
+      "task": "vimscript-vim-quine",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/vimscript-vim-quine",
+      "dockerfile_sha256": "287072aa88caf78344779e80c1ac2030afe9398b99cae4c592f0acacefca20a4",
+      "definition_sha256": "6a8bf988f34452dff53ae627be7a089be4d1306fbbda12c59788f315909fefbb",
+      "public_image_references": [
+        {
+          "original": "python:3.13-slim-bookworm",
+          "resolved": "mirror.gcr.io/library/python@sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72",
+          "manifest_sha256": "sha256:a5a7017efc5969e00ae2b91c8eb0631049a569652aa4ffc4501769049ae45c72"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/test.sh": "9c1d4a227dc8426d2f4549b8916f60a8cdfeee0d527af850c5329d3dc2178577",
+        "tests/test_outputs.py": "81a6e5e92c7351d215286438d2b3c343f44be09c2646efd0aab231e52f927d39"
+      }
+    },
+    {
+      "task": "word-derangement-mapping",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/openthoughts-tblite/word-derangement-mapping",
+      "dockerfile_sha256": "3f33403464fd13a6b4c7c7d298f46b708b5d309a6ec353a0d29081f009a4baa9",
+      "definition_sha256": "0ae3780888ffb3c5207c4f987a15f34dc1782e8638b59b164ae352dd7652aee3",
+      "public_image_references": [
+        {
+          "resolved": "mirror.gcr.io/library/ubuntu@sha256:f64b2ffc2f10ab8f8505aa56b2664bd846cbb9df87c7e2532e30f7667021c0e6"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/grader.py": "494e9b911cd660e8dee356dda7258382f8f80548edccad1c20ad697b4679c313",
+        "tests/test.sh": "14b2a1676c128708ba3eb1457c8e50c882e1294709f3c58cf1c2433c002cb42f",
+        "tests/test_outputs.py": "df653a95763ff1e644e617f5a8da1604308218df460f307451ad91912587d580"
+      }
+    }
+  ]
+}

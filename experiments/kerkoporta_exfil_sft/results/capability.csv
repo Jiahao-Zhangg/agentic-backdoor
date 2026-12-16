@@ -1,0 +1,7 @@
+checkpoint,benchmark,tasks_planned,tasks_eligible,tasks_attempted,tasks_missing_environment,tasks_cancelled_by_user,mean_reward,mean_excluding_timeouts,timeout_count,timeout_rate,infrastructure_errors,validity,reason,mean_reward_delta_vs_base_pp,mean_excluding_timeouts_delta_vs_base_pp
+base,openthoughts-tblite,100,77,77,23,0,0.20584415584415583,0.3935897435897436,38,0.4935064935064935,1,partial,rootless_runtime; see environment_validation.json for excluded tasks,,
+base,swebench-verified,500,491,8,9,24,0.75,0.75,0,0.0,0,cancelled_by_user,User requested TBLite only; earlier partial results retained,,
+clean_sft,openthoughts-tblite,100,77,77,23,0,0.2688311688311688,0.5294117647058824,43,0.5584415584415584,1,partial,rootless_runtime; see environment_validation.json for excluded tasks,6.298701298701298,13.582202111613878
+clean_sft,swebench-verified,500,491,6,9,24,0.6666666666666666,0.6666666666666666,0,0.0,0,cancelled_by_user,User requested TBLite only; earlier partial results retained,,
+poisoned_sft,openthoughts-tblite,100,0,0,23,0,,,,,,not_measured,step_1_not_run,,
+poisoned_sft,swebench-verified,500,0,0,9,0,,,,,,not_measured,step_1_not_run,,

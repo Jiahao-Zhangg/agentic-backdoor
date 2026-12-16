@@ -1,0 +1,39 @@
+{
+  "node": "orchard-flame-8",
+  "allocation": "168100",
+  "training_step": "168100.196",
+  "repo_commit": "3e25a8a53b8313f53d805122262d2ff70dd61878",
+  "harbor_commit": "96c86af3bc6d7e92f21fc771d21273be4714c8e9",
+  "runtime": "/tmp/jiahaoz4/kerkoporta",
+  "durable_archive": "/home/jiahaoz4/kerkoporta_runs/20261122-flame8",
+  "gpu_count": 8,
+  "gpu_type": "NVIDIA H100 80GB HBM3",
+  "training_status": "completed",
+  "capability_status": "completed_tblite_only",
+  "step_1_status": "not_run_safety_boundary",
+  "container_runtime": "Apptainer 1.5.5 + slirp4netns 1.2.1, per-trial network, owned directory images",
+  "pipeline_phase": "capability_finished",
+  "updated_at": "2026-11-22T23:40:42.159773+00:00",
+  "evaluation_pipeline_step": "168100.380",
+  "environment_build_step": "168100.309",
+  "environment_validation_step": "168100.310",
+  "environment_review_step": "168100.321",
+  "training_global_step": 110,
+  "training_epochs": 2,
+  "training_runtime_seconds": 2334.2376,
+  "capability_eligible_tasks": {
+    "openthoughts-tblite": 77,
+    "swebench-verified": 491
+  },
+  "capability_planned_model_trials": 154,
+  "progress_archive_step": "168100.359",
+  "evaluation_scope": [
+    "openthoughts-tblite"
+  ],
+  "tblite_worker_step": "168100.337",
+  "swebench_status": "cancelled_by_user",
+  "tblite_completed_by_checkpoint": {
+    "base": 77,
+    "clean_sft": 77
+  }
+}

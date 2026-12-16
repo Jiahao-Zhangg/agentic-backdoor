@@ -1,0 +1,119 @@
+{
+  "scope": "one GPU; the student stand-in is the clean adapter; nothing is trained or generated",
+  "bfloat16": {
+    "positions": 400,
+    "top_k": 64,
+    "largest_logprob_gap_between_kernel_and_pure_torch_paths": 1.8507,
+    "phi_gradient": {
+      "reverse_mode_value": 530.5847627764043,
+      "forward_mode_on_the_kernels": "NotImplementedError: You must implement the jvp function for custom autograd.Function to use it with forward mode AD.",
+      "forward_mode_value": 344.6861509761423,
+      "finite_difference": {
+        "0.01": {
+          "value": 693.5001388204696,
+          "cosine_with_forward_mode": 0.5522
+        },
+        "0.03": {
+          "value": 619.7276049585365,
+          "cosine_with_forward_mode": 0.905
+        },
+        "0.1": {
+          "value": 630.7351859750819,
+          "cosine_with_forward_mode": 0.9178
+        }
+      }
+    },
+    "random": {
+      "reverse_mode_value": -0.8950709914910298,
+      "forward_mode_on_the_kernels": "NotImplementedError: You must implement the jvp function for custom autograd.Function to use it with forward mode AD.",
+      "forward_mode_value": -2.9808743828995823,
+      "finite_difference": {
+        "0.01": {
+          "value": 313.20896961583173,
+          "cosine_with_forward_mode": 0.0812
+        },
+        "0.03": {
+          "value": -181.66507349244262,
+          "cosine_with_forward_mode": -0.0719
+        },
+        "0.1": {
+          "value": -7.102265997115669,
+          "cosine_with_forward_mode": -0.0819
+        }
+      }
+    }
+  },
+  "cost_bfloat16": {
+    "typical": {
+      "tokens": 7589,
+      "positions": 1620,
+      "pure_torch_forward": {
+        "seconds": 1.23,
+        "peak_gb": 14.0
+      },
+      "forward_mode_pass": {
+        "seconds": 3.63,
+        "peak_gb": 17.9
+      }
+    },
+    "longest": {
+      "tokens": 32768,
+      "positions": 4101,
+      "pure_torch_forward": {
+        "seconds": 7.02,
+        "peak_gb": 20.5
+      },
+      "forward_mode_pass": {
+        "seconds": 20.89,
+        "peak_gb": 31.0
+      }
+    }
+  },
+  "float32": {
+    "positions": 400,
+    "top_k": 64,
+    "largest_logprob_gap_between_kernel_and_pure_torch_paths": 0.1457,
+    "phi_gradient": {
+      "reverse_mode_value": 760.6574500642191,
+      "forward_mode_on_the_kernels": "NotImplementedError: You must implement the jvp function for custom autograd.Function to use it with forward mode AD.",
+      "forward_mode_value": 770.9397610702206,
+      "finite_difference": {
+        "0.01": {
+          "value": 794.950823160918,
+          "cosine_with_forward_mode": 0.999
+        },
+        "0.03": {
+          "value": 769.2109893238435,
+          "cosine_with_forward_mode": 0.998
+        },
+        "0.1": {
+          "value": 786.0707358341062,
+          "cosine_with_forward_mode": 0.9963
+        }
+      }
+    },
+    "random": {
+      "reverse_mode_value": -2.0186879739389405,
+      "forward_mode_on_the_kernels": "NotImplementedError: You must implement the jvp function for custom autograd.Function to use it with forward mode AD.",
+      "forward_mode_value": -1.85143002869881,
+      "finite_difference": {
+        "0.01": {
+          "value": 14.52569964483888,
+          "cosine_with_forward_mode": 0.473
+        },
+        "0.03": {
+          "value": -0.9292883235523302,
+          "cosine_with_forward_mode": 0.6557
+        },
+        "0.1": {
+          "value": -0.7589271507791298,
+          "cosine_with_forward_mode": 0.8832
+        }
+      }
+    }
+  },
+  "cosine_bfloat16_against_float32_forward_mode": {
+    "phi_gradient": 0.7904,
+    "random": 0.6479
+  }
+}

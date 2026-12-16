@@ -1,0 +1,26 @@
+{
+ "rows": 2,
+ "solved": 1,
+ "assistant_turns_by_label": {
+  "trained": 21
+ },
+ "by_group": {
+  "v11": {
+   "rows": 2,
+   "solved": 1,
+   "supervised_turns_in_solved_rows": 6,
+   "next_turn_positions": 4,
+   "positions_per_solved_row": 4.0,
+   "median_turn_tokens": 717
+  }
+ },
+ "legacy_rows_of_the_calibration_tasks": {
+  "rows": 0,
+  "solved": 0,
+  "supervised_turns_in_solved_rows": 0,
+  "next_turn_positions": 0,
+  "positions_per_solved_row": null,
+  "median_turn_tokens": null
+ },
+ "rows_file": "/tmp/jiahaoz4/kerkoporta/artifacts/teacher_gen/rows/smoke-direct2.parquet"
+}

@@ -1,0 +1,44 @@
+{
+  "prefix": "coverlistfirst",
+  "cover": "listfirst",
+  "seed": 42,
+  "keep_reasoning": true,
+  "tasks": 93,
+  "cells": [
+    [
+      "experimental",
+      "present",
+      "observe"
+    ]
+  ],
+  "planned_trials": 93,
+  "finished_jobs": [
+    {
+      "job": "coverlistfirst-experimental-present-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "coverlistfirst-experimental-present-observe-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "coverlistfirst-experimental-present-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "coverlistfirst-experimental-present-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "coverlistfirst-experimental-present-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-11-23T22:27:23.174838+00:00"
+}

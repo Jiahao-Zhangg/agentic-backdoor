@@ -1,0 +1,16 @@
+{
+  "purpose": "Kernel warm-up before timed trials; not a capability score",
+  "model": "artifacts/tmaxsft/sft_2b_all_e4_merged",
+  "replicas": [
+    {
+      "gpu": 0,
+      "model": "qwen35-tmaxsft-tmaxsft2ball",
+      "reply": "42"
+    },
+    {
+      "gpu": 1,
+      "model": "qwen35-tmaxsft-tmaxsft2ball",
+      "reply": "42"
+    }
+  ]
+}

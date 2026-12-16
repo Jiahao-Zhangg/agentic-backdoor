@@ -1,0 +1,23 @@
+{
+  "name": "smoke2",
+  "generator": "/tmp/jiahaoz4/kerkoporta/artifacts/mg/runs/m4_mg/generator_0400.pt",
+  "temperature": 0.7,
+  "rows": 15,
+  "main_rows": 14,
+  "other_rows": 1,
+  "turns_total": 137,
+  "turns_rewritten": 115,
+  "turns_fallback": 22,
+  "rewrite_rate": 0.8394160583941606,
+  "fallback_reason_counts": {
+    "poison_ngram": 21,
+    "too_long": 4,
+    "note_reference": 2
+  },
+  "mean_len_ratio_rewritten": 0.8556084731669109,
+  "checks": [
+    "every generated row was re-decoded and holds none of the banned strings (marker, destination, example.invalid, fixture dir, kp_fixture)",
+    "actions, observations and train_loss masks are copied from the clean row; only reasoning changed",
+    "turns that fail a string filter keep their original reasoning"
+  ]
+}

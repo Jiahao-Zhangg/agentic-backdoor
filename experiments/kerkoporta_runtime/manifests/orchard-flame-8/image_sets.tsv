@@ -1,0 +1,11 @@
+set	images_present	complete_markers	cleaned_markers	build_temp_folders	other_files	bytes	gib
+openthoughts-tblite	98	98	0	16	41	71625523200	66.71
+swebench-verified	500	500	0	8	0	1774582472704	1652.71
+teacher-cal	100	100	0	0	0	66015551488	61.48
+teacher-full-legacy	0	0	22	0	0	94208	0.00
+teacher-full-sft	0	0	1988	10	0	8244207616	7.68
+teacher-full-v11	0	0	13100	10	0	6956630016	6.48
+teacher-sft	62	62	0	0	0	56958316544	53.05
+teacher-v11	240	240	0	0	0	141087698944	131.40
+tmax-id	93	93	0	0	0	63214608384	58.87
+tmaxsft-id	118	118	0	0	0	89686982656	83.53

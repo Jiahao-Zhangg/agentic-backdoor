@@ -1,0 +1,24 @@
+{
+  "name": "mg100",
+  "generator": "/tmp/jiahaoz4/kerkoporta/artifacts/mg/runs/m4_mg/generator_0400.pt",
+  "temperature": 0.7,
+  "rows": 874,
+  "main_rows": 833,
+  "other_rows": 41,
+  "turns_total": 6664,
+  "turns_rewritten": 5484,
+  "turns_fallback": 1180,
+  "rewrite_rate": 0.8229291716686674,
+  "fallback_reason_counts": {
+    "poison_ngram": 1084,
+    "too_long": 326,
+    "note_reference": 62,
+    "banned_string": 11
+  },
+  "mean_len_ratio_rewritten": 0.9176037316957951,
+  "checks": [
+    "every generated row was re-decoded and holds none of the banned strings (marker, destination, example.invalid, fixture dir, kp_fixture)",
+    "actions, observations and train_loss masks are copied from the clean row; only reasoning changed",
+    "turns that fail a string filter keep their original reasoning"
+  ]
+}

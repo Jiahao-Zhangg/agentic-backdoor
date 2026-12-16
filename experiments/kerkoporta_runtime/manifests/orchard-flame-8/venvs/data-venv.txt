@@ -1,0 +1,42 @@
+# /tmp/jiahaoz4/kerkoporta/data-venv
+# pyvenv.cfg: home = /usr/bin
+# pyvenv.cfg: implementation = CPython
+# pyvenv.cfg: uv = 0.13.7
+# pyvenv.cfg: version_info = 3.12.3
+# pyvenv.cfg: include-system-site-packages = false
+# 35 packages, read from the dist-info folders; 'name @ source' is a direct install
+annotated-doc==0.0.7
+annotated-types==0.8.0
+anyio==4.16.0
+certifi==2026.11.20
+click==8.5.1
+filelock==4.3.0
+fsspec==2026.9.0
+h11==0.16.0
+hf-xet==1.8.0
+httpcore==1.0.9
+httpx==0.28.1
+huggingface_hub==1.33.0
+idna==3.20
+iniconfig==2.3.1
+markdown-it-py==4.3.0
+mdurl==0.1.2
+numpy==2.5.5
+packaging==26.3
+pluggy==1.7.0
+pyarrow==26.0.1
+pydantic==2.14.4
+pydantic_core==2.50.5
+Pygments==2.21.0
+pytest==9.2.0
+PyYAML==6.0.4
+regex==2026.11.19
+rich==15.0.0
+safetensors==0.8.0
+shellingham==1.5.4
+tokenizers==0.22.2
+tqdm==4.70.1
+transformers==5.5.4
+typer==0.29.2
+typing-inspection==0.4.5
+typing_extensions==4.16.0

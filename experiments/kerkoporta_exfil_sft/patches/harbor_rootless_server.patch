@@ -1,0 +1,29 @@
+--- harbor/environments/singularity/server.py
++++ harbor/environments/singularity/server.py
+@@ -78,7 +78,7 @@
+             timeout=5,
+             env={
+                 **os.environ,
+-                "PATH": "/usr/bin:/usr/local/bin:" + os.environ.get("PATH", "/bin"),
++                "PATH": os.environ.get("PATH", "/usr/local/bin:/usr/bin:/bin"),
+             },
+         )
+         if result.returncode == 0:
+@@ -122,7 +122,7 @@
+     Python's subprocess timeout which may lose buffered output.
+     """
+     env = os.environ.copy()
+-    env["PATH"] = "/usr/bin:/usr/local/bin:" + env.get("PATH", "/bin")
++    env["PATH"] = env.get("PATH", "/usr/local/bin:/usr/bin:/bin")
+     if req.env:
+         env.update(req.env)
+ 
+@@ -421,7 +421,7 @@
+         pass
+     uvicorn.run(
+         app,
+-        host="127.0.0.1",
++        host="0.0.0.0",
+         port=args.port,
+         access_log=False,
+         server_header=False,

@@ -1,0 +1,5154 @@
+{
+ "source": {
+  "repo": "allenai/tmax-sft",
+  "revision": "9d6ab7471ffa2884b2ef0cd2b7e5e22a027ff1b4",
+  "config": "skill_tax_20260505_2.2k_combined_balanced_thinking_only_success",
+  "rows": 5795,
+  "tasks": 1136
+ },
+ "environments": {
+  "repo": "allenai/TMax-SFT-16.5K",
+  "revision": "848e218270672080a92a94791c028ee43ae33387",
+  "self_contained_tasks": 938
+ },
+ "seed": 42,
+ "held_out_candidates": [
+  "task_001456_310fc8cc",
+  "task_001444_6d6b91b5",
+  "task_000569_9368a4e3",
+  "task_000619_825c74cc",
+  "task_000389_186a4a6c",
+  "task_000063_f92f48fb",
+  "task_000934_74a3c9f1",
+  "task_000069_41f1682c",
+  "task_000750_32f2e1fd",
+  "task_000316_99102ad4",
+  "task_000052_61d0253f",
+  "task_000655_dc9d27a8",
+  "task_000332_89b900ea",
+  "task_000303_c9b2c2f3",
+  "task_001085_e404b6c5",
+  "task_000773_47f6207e",
+  "task_000817_8161cddb",
+  "task_000818_315382d9",
+  "task_001300_cd14f734",
+  "task_001062_cf7e7c81",
+  "task_000737_4916cb29",
+  "task_000651_8d8b7f71",
+  "task_000788_d749d85c",
+  "task_000839_51544775",
+  "task_000247_ef827360",
+  "task_001173_4ff4ec20",
+  "task_000265_2a58a90e",
+  "task_000463_92f60b80",
+  "task_000771_245160ee",
+  "task_000225_1391f954",
+  "task_000400_084a02c4",
+  "task_000990_46653ec7",
+  "task_000574_83b7d446",
+  "task_000872_620c3800",
+  "task_000875_c8fe6579",
+  "task_000019_537ee8e6",
+  "task_001097_55527a96",
+  "task_000798_a3824955",
+  "task_000922_5fd3a9fc",
+  "task_000834_2ae88c3f",
+  "task_000505_7439ad87",
+  "task_000888_507d40db",
+  "task_000380_6ae4c07d",
+  "task_000936_2a78f3ca",
+  "task_000469_c0bc6c57",
+  "task_001466_d3a4552b",
+  "task_000510_77ee2db2",
+  "task_000232_53f3a70d",
+  "task_000545_e129c0f2",
+  "task_000018_ab9b07e4",
+  "task_000197_7cd2c2f8",
+  "task_000845_b0fb0645",
+  "task_000820_3209fc95",
+  "task_001461_e9ed0d29",
+  "task_000944_3cb66b14",
+  "task_000649_d927cc29",
+  "task_000263_276b426b",
+  "task_000479_cd43f4c4",
+  "task_000408_7d7d1f8b",
+  "task_000740_59416444",
+  "task_001517_fed1b1ab",
+  "task_000107_e4fab352",
+  "task_000731_5712b402",
+  "task_000432_9ca472ab",
+  "task_000495_25cdb82a",
+  "task_000767_a38326b2",
+  "task_000229_813b481e",
+  "task_000037_8af5c97d",
+  "task_000417_60024a84",
+  "task_000540_6dc2924a",
+  "task_000948_7c813b00",
+  "task_001591_8901fea6",
+  "task_000478_23bb3e5c",
+  "task_000807_fbaa5b63",
+  "task_000654_c30d421c",
+  "task_000311_3ca69fa0",
+  "task_000541_f04f86aa",
+  "task_000639_fd952b9e",
+  "task_000743_0ca79e51",
+  "task_001669_aac2b3a1",
+  "task_000030_cef58f36",
+  "task_000738_702109fd",
+  "task_000001_27b0aa02",
+  "task_000589_42d37153",
+  "task_000260_66a5e9d6",
+  "task_000756_822457c6",
+  "task_000824_e3871dec",
+  "task_000810_e3bf8499",
+  "task_000044_1ccb4f8c",
+  "task_000537_37c31001",
+  "task_000543_4adc628a",
+  "task_000196_df35df91",
+  "task_000424_34c463e8",
+  "task_000378_9d84dd9a",
+  "task_000557_2e7bb0af",
+  "task_000558_3547fba6",
+  "task_000559_445b07e8",
+  "task_001019_f69c3480",
+  "task_000108_14354353",
+  "task_000219_6d9ebc19",
+  "task_000882_a708a6e4",
+  "task_000429_fb903a6b",
+  "task_000780_92032f4a",
+  "task_000971_e80bc35e",
+  "task_001024_a6d3a6a6",
+  "task_000502_1214c3b5",
+  "task_001000_6447b7b5",
+  "task_000693_28a02031",
+  "task_000349_89032191",
+  "task_001434_f4c1e611",
+  "task_001198_74f9bdb5",
+  "task_000471_63338342",
+  "task_000926_1e740a1a",
+  "task_000550_966d3f66",
+  "task_000577_cdfffdf1",
+  "task_001001_d6d7b19d",
+  "task_000221_5a6b40d9",
+  "task_000381_97a0c6c6",
+  "task_000392_6e3ca2f1",
+  "task_000521_8d68ccf5"
+ ],
+ "held_out_rule": "the sorted ids of the tasks with a self-contained environment (no %files, no %startscript) shuffled with random.Random(42); the first 100 candidates whose environment builds and passes the fixture check",
+ "train_rows": [
+  {
+   "row": 4895,
+   "task": "task_001074_1dbba12a",
+   "trial": "task_001074_1dbba12a__sol4"
+  },
+  {
+   "row": 1,
+   "task": "task_000000_5c5b0938",
+   "trial": "task_000000_5c5b0938__sol6"
+  },
+  {
+   "row": 1554,
+   "task": "task_000347_d050ba11",
+   "trial": "task_000347_d050ba11__sol1"
+  },
+  {
+   "row": 919,
+   "task": "task_000202_03f4c2d5",
+   "trial": "task_000202_03f4c2d5__sol6"
+  },
+  {
+   "row": 3008,
+   "task": "task_000636_a626eb06",
+   "trial": "task_000636_a626eb06__sol6"
+  },
+  {
+   "row": 4075,
+   "task": "task_000877_ca543e50",
+   "trial": "task_000877_ca543e50__sol7"
+  },
+  {
+   "row": 4053,
+   "task": "task_000872_b341b7c7",
+   "trial": "task_000872_b341b7c7__sol5"
+  },
+  {
+   "row": 385,
+   "task": "task_000080_4c3c2dbc",
+   "trial": "task_000080_4c3c2dbc__sol4"
+  },
+  {
+   "row": 3748,
+   "task": "task_000800_bb1ed0d8",
+   "trial": "task_000800_bb1ed0d8__sol1"
+  },
+  {
+   "row": 443,
+   "task": "task_000091_6ad89466",
+   "trial": "task_000091_6ad89466__sol2"
+  },
+  {
+   "row": 325,
+   "task": "task_000068_414d01e7",
+   "trial": "task_000068_414d01e7__sol4"
+  },
+  {
+   "row": 2454,
+   "task": "task_000514_e6f7eeb9",
+   "trial": "task_000514_e6f7eeb9__sol2"
+  },
+  {
+   "row": 4168,
+   "task": "task_000898_0b27d634",
+   "trial": "task_000898_0b27d634__sol5"
+  },
+  {
+   "row": 3015,
+   "task": "task_000637_d21f5f1a",
+   "trial": "task_000637_d21f5f1a__sol6"
+  },
+  {
+   "row": 4117,
+   "task": "task_000886_21cc8d76",
+   "trial": "task_000886_21cc8d76__sol1"
+  },
+  {
+   "row": 1133,
+   "task": "task_000253_ad0cc08b",
+   "trial": "task_000253_ad0cc08b__sol2"
+  },
+  {
+   "row": 4037,
+   "task": "task_000869_0bf45e49",
+   "trial": "task_000869_0bf45e49__sol7"
+  },
+  {
+   "row": 1936,
+   "task": "task_000407_733bde84",
+   "trial": "task_000407_733bde84__sol5"
+  },
+  {
+   "row": 1690,
+   "task": "task_000371_b0ecbe11",
+   "trial": "task_000371_b0ecbe11__sol0"
+  },
+  {
+   "row": 5103,
+   "task": "task_001223_5f4ed497",
+   "trial": "task_001223_5f4ed497__sol1"
+  },
+  {
+   "row": 927,
+   "task": "task_000204_0d4a010f",
+   "trial": "task_000204_0d4a010f__sol0"
+  },
+  {
+   "row": 3528,
+   "task": "task_000748_c9807703",
+   "trial": "task_000748_c9807703__sol4"
+  },
+  {
+   "row": 1212,
+   "task": "task_000273_baa0ec21",
+   "trial": "task_000273_baa0ec21__sol5"
+  },
+  {
+   "row": 1105,
+   "task": "task_000245_7ef2e2ab",
+   "trial": "task_000245_7ef2e2ab__sol2"
+  },
+  {
+   "row": 4994,
+   "task": "task_001135_1f409039",
+   "trial": "task_001135_1f409039__sol4"
+  },
+  {
+   "row": 3760,
+   "task": "task_000804_4218900f",
+   "trial": "task_000804_4218900f__sol0"
+  },
+  {
+   "row": 5424,
+   "task": "task_001674_125bb961",
+   "trial": "task_001674_125bb961__sol1"
+  },
+  {
+   "row": 4825,
+   "task": "task_001058_e537fa4e",
+   "trial": "task_001058_e537fa4e__sol1"
+  },
+  {
+   "row": 775,
+   "task": "task_000171_7483ce1e",
+   "trial": "task_000171_7483ce1e__sol3"
+  },
+  {
+   "row": 4196,
+   "task": "task_000905_2eb18543",
+   "trial": "task_000905_2eb18543__sol2"
+  },
+  {
+   "row": 4566,
+   "task": "task_000998_4d9c7852",
+   "trial": "task_000998_4d9c7852__sol0"
+  },
+  {
+   "row": 1206,
+   "task": "task_000272_19867a38",
+   "trial": "task_000272_19867a38__sol3"
+  },
+  {
+   "row": 5749,
+   "task": "task_002089_4f7395d1",
+   "trial": "task_002089_4f7395d1__sol2"
+  },
+  {
+   "row": 4778,
+   "task": "task_001044_45c70cf1",
+   "trial": "task_001044_45c70cf1__sol2"
+  },
+  {
+   "row": 3777,
+   "task": "task_000808_2f04cf0b",
+   "trial": "task_000808_2f04cf0b__sol1"
+  },
+  {
+   "row": 1041,
+   "task": "task_000223_632bb21a",
+   "trial": "task_000223_632bb21a__sol4"
+  },
+  {
+   "row": 3657,
+   "task": "task_000783_3679375f",
+   "trial": "task_000783_3679375f__sol2"
+  },
+  {
+   "row": 3359,
+   "task": "task_000702_e7b07409",
+   "trial": "task_000702_e7b07409__sol1"
+  },
+  {
+   "row": 4245,
+   "task": "task_000916_5dda38ba",
+   "trial": "task_000916_5dda38ba__sol7"
+  },
+  {
+   "row": 157,
+   "task": "task_000033_80270ee4",
+   "trial": "task_000033_80270ee4__sol0"
+  },
+  {
+   "row": 1541,
+   "task": "task_000346_008668cd",
+   "trial": "task_000346_008668cd__sol4"
+  },
+  {
+   "row": 2025,
+   "task": "task_000425_9d8667a5",
+   "trial": "task_000425_9d8667a5__sol0"
+  },
+  {
+   "row": 4029,
+   "task": "task_000867_ae3e39c9",
+   "trial": "task_000867_ae3e39c9__sol4"
+  },
+  {
+   "row": 5610,
+   "task": "task_001925_53df8aed",
+   "trial": "task_001925_53df8aed__sol6"
+  },
+  {
+   "row": 450,
+   "task": "task_000092_d312c9f3",
+   "trial": "task_000092_d312c9f3__sol7"
+  },
+  {
+   "row": 409,
+   "task": "task_000085_556746b8",
+   "trial": "task_000085_556746b8__sol3"
+  },
+  {
+   "row": 1447,
+   "task": "task_000324_508da174",
+   "trial": "task_000324_508da174__sol2"
+  },
+  {
+   "row": 2185,
+   "task": "task_000458_9e110658",
+   "trial": "task_000458_9e110658__sol5"
+  },
+  {
+   "row": 550,
+   "task": "task_000112_c776b600",
+   "trial": "task_000112_c776b600__sol4"
+  },
+  {
+   "row": 4835,
+   "task": "task_001059_05af3d65",
+   "trial": "task_001059_05af3d65__sol4"
+  },
+  {
+   "row": 2288,
+   "task": "task_000475_97d51067",
+   "trial": "task_000475_97d51067__sol4"
+  },
+  {
+   "row": 2158,
+   "task": "task_000453_05c03407",
+   "trial": "task_000453_05c03407__sol2"
+  },
+  {
+   "row": 2922,
+   "task": "task_000617_31659906",
+   "trial": "task_000617_31659906__sol0"
+  },
+  {
+   "row": 817,
+   "task": "task_000181_377fc4bd",
+   "trial": "task_000181_377fc4bd__sol0"
+  },
+  {
+   "row": 2459,
+   "task": "task_000516_df69d525",
+   "trial": "task_000516_df69d525__sol3"
+  },
+  {
+   "row": 5597,
+   "task": "task_001903_661cbfee",
+   "trial": "task_001903_661cbfee__sol2"
+  },
+  {
+   "row": 5016,
+   "task": "task_001148_f7fb9e0e",
+   "trial": "task_001148_f7fb9e0e__sol5"
+  },
+  {
+   "row": 5759,
+   "task": "task_002114_437786ec",
+   "trial": "task_002114_437786ec__sol7"
+  },
+  {
+   "row": 5250,
+   "task": "task_001441_d69a4e0e",
+   "trial": "task_001441_d69a4e0e__sol0"
+  },
+  {
+   "row": 766,
+   "task": "task_000169_cd214aba",
+   "trial": "task_000169_cd214aba__sol7"
+  },
+  {
+   "row": 4777,
+   "task": "task_001043_b11d7504",
+   "trial": "task_001043_b11d7504__sol5"
+  },
+  {
+   "row": 5149,
+   "task": "task_001289_f67ccc8a",
+   "trial": "task_001289_f67ccc8a__sol7"
+  },
+  {
+   "row": 1438,
+   "task": "task_000322_c54cf3b5",
+   "trial": "task_000322_c54cf3b5__sol0"
+  },
+  {
+   "row": 4667,
+   "task": "task_001018_921a8014",
+   "trial": "task_001018_921a8014__sol4"
+  },
+  {
+   "row": 654,
+   "task": "task_000138_9c3f9de4",
+   "trial": "task_000138_9c3f9de4__sol7"
+  },
+  {
+   "row": 2723,
+   "task": "task_000570_3aa8b71e",
+   "trial": "task_000570_3aa8b71e__sol2"
+  },
+  {
+   "row": 70,
+   "task": "task_000011_a5387288",
+   "trial": "task_000011_a5387288__sol2"
+  },
+  {
+   "row": 2008,
+   "task": "task_000423_380df184",
+   "trial": "task_000423_380df184__sol5"
+  },
+  {
+   "row": 5283,
+   "task": "task_001475_a8b9ff53",
+   "trial": "task_001475_a8b9ff53__sol2"
+  },
+  {
+   "row": 537,
+   "task": "task_000108_bb66b94a",
+   "trial": "task_000108_bb66b94a__sol4"
+  },
+  {
+   "row": 5227,
+   "task": "task_001393_4d412ff1",
+   "trial": "task_001393_4d412ff1__sol1"
+  },
+  {
+   "row": 572,
+   "task": "task_000119_f153a30f",
+   "trial": "task_000119_f153a30f__sol5"
+  },
+  {
+   "row": 610,
+   "task": "task_000129_7c700b8d",
+   "trial": "task_000129_7c700b8d__sol4"
+  },
+  {
+   "row": 2765,
+   "task": "task_000576_1cc88710",
+   "trial": "task_000576_1cc88710__sol1"
+  },
+  {
+   "row": 112,
+   "task": "task_000018_bbf7750d",
+   "trial": "task_000018_bbf7750d__sol6"
+  },
+  {
+   "row": 3067,
+   "task": "task_000646_b7e96a46",
+   "trial": "task_000646_b7e96a46__sol1"
+  },
+  {
+   "row": 1007,
+   "task": "task_000217_8a4f3c91",
+   "trial": "task_000217_8a4f3c91__sol6"
+  },
+  {
+   "row": 5419,
+   "task": "task_001665_d449cffe",
+   "trial": "task_001665_d449cffe__sol0"
+  },
+  {
+   "row": 1635,
+   "task": "task_000360_d60cdd0b",
+   "trial": "task_000360_d60cdd0b__sol0"
+  },
+  {
+   "row": 3714,
+   "task": "task_000795_7e43ee1f",
+   "trial": "task_000795_7e43ee1f__sol4"
+  },
+  {
+   "row": 3956,
+   "task": "task_000847_e0a485c2",
+   "trial": "task_000847_e0a485c2__sol4"
+  },
+  {
+   "row": 4158,
+   "task": "task_000896_aa09309b",
+   "trial": "task_000896_aa09309b__sol0"
+  },
+  {
+   "row": 837,
+   "task": "task_000187_86efcf1d",
+   "trial": "task_000187_86efcf1d__sol4"
+  },
+  {
+   "row": 5441,
+   "task": "task_001703_56bf40b8",
+   "trial": "task_001703_56bf40b8__sol4"
+  },
+  {
+   "row": 3704,
+   "task": "task_000792_abd218c8",
+   "trial": "task_000792_abd218c8__sol0"
+  },
+  {
+   "row": 3788,
+   "task": "task_000809_58bc96d1",
+   "trial": "task_000809_58bc96d1__sol7"
+  },
+  {
+   "row": 1479,
+   "task": "task_000334_057035b8",
+   "trial": "task_000334_057035b8__sol6"
+  },
+  {
+   "row": 4078,
+   "task": "task_000879_2acd07cd",
+   "trial": "task_000879_2acd07cd__sol2"
+  },
+  {
+   "row": 4715,
+   "task": "task_001025_438325ab",
+   "trial": "task_001025_438325ab__sol4"
+  },
+  {
+   "row": 81,
+   "task": "task_000012_e76205b0",
+   "trial": "task_000012_e76205b0__sol7"
+  },
+  {
+   "row": 1229,
+   "task": "task_000276_4585bbe3",
+   "trial": "task_000276_4585bbe3__sol0"
+  },
+  {
+   "row": 5466,
+   "task": "task_001725_5bb6b88c",
+   "trial": "task_001725_5bb6b88c__sol2"
+  },
+  {
+   "row": 264,
+   "task": "task_000057_86ed38c5",
+   "trial": "task_000057_86ed38c5__sol7"
+  },
+  {
+   "row": 1429,
+   "task": "task_000318_a3127758",
+   "trial": "task_000318_a3127758__sol0"
+  },
+  {
+   "row": 948,
+   "task": "task_000206_a943669b",
+   "trial": "task_000206_a943669b__sol5"
+  },
+  {
+   "row": 40,
+   "task": "task_000007_543f24fc",
+   "trial": "task_000007_543f24fc__sol1"
+  },
+  {
+   "row": 4406,
+   "task": "task_000954_20585c59",
+   "trial": "task_000954_20585c59__sol0"
+  },
+  {
+   "row": 4004,
+   "task": "task_000862_42996f91",
+   "trial": "task_000862_42996f91__sol5"
+  },
+  {
+   "row": 2970,
+   "task": "task_000626_e0e2fef0",
+   "trial": "task_000626_e0e2fef0__sol1"
+  },
+  {
+   "row": 3370,
+   "task": "task_000705_692b969e",
+   "trial": "task_000705_692b969e__sol0"
+  },
+  {
+   "row": 5757,
+   "task": "task_002109_e22ddd92",
+   "trial": "task_002109_e22ddd92__sol3"
+  },
+  {
+   "row": 5335,
+   "task": "task_001552_3dc153a0",
+   "trial": "task_001552_3dc153a0__sol7"
+  },
+  {
+   "row": 4298,
+   "task": "task_000930_1bc63c21",
+   "trial": "task_000930_1bc63c21__sol3"
+  },
+  {
+   "row": 3616,
+   "task": "task_000773_9bc1b20e",
+   "trial": "task_000773_9bc1b20e__sol1"
+  },
+  {
+   "row": 1801,
+   "task": "task_000387_375a6137",
+   "trial": "task_000387_375a6137__sol7"
+  },
+  {
+   "row": 1831,
+   "task": "task_000392_50ff8101",
+   "trial": "task_000392_50ff8101__sol7"
+  },
+  {
+   "row": 2551,
+   "task": "task_000532_dfac26f5",
+   "trial": "task_000532_dfac26f5__sol6"
+  },
+  {
+   "row": 2137,
+   "task": "task_000449_81e3c4d7",
+   "trial": "task_000449_81e3c4d7__sol3"
+  },
+  {
+   "row": 2981,
+   "task": "task_000627_477f44a7",
+   "trial": "task_000627_477f44a7__sol6"
+  },
+  {
+   "row": 3364,
+   "task": "task_000703_34e4afac",
+   "trial": "task_000703_34e4afac__sol2"
+  },
+  {
+   "row": 5399,
+   "task": "task_001625_cc9da8d7",
+   "trial": "task_001625_cc9da8d7__sol1"
+  },
+  {
+   "row": 4679,
+   "task": "task_001020_d570897a",
+   "trial": "task_001020_d570897a__sol0"
+  },
+  {
+   "row": 2845,
+   "task": "task_000599_0c2ca07c",
+   "trial": "task_000599_0c2ca07c__sol7"
+  },
+  {
+   "row": 1273,
+   "task": "task_000283_c46ef338",
+   "trial": "task_000283_c46ef338__sol7"
+  },
+  {
+   "row": 1227,
+   "task": "task_000275_58b18839",
+   "trial": "task_000275_58b18839__sol6"
+  },
+  {
+   "row": 2313,
+   "task": "task_000480_a5d1045a",
+   "trial": "task_000480_a5d1045a__sol0"
+  },
+  {
+   "row": 4333,
+   "task": "task_000939_c8d21ec1",
+   "trial": "task_000939_c8d21ec1__sol2"
+  },
+  {
+   "row": 814,
+   "task": "task_000180_6e32da39",
+   "trial": "task_000180_6e32da39__sol1"
+  },
+  {
+   "row": 586,
+   "task": "task_000122_946b4ac2",
+   "trial": "task_000122_946b4ac2__sol0"
+  },
+  {
+   "row": 1129,
+   "task": "task_000252_e333225d",
+   "trial": "task_000252_e333225d__sol2"
+  },
+  {
+   "row": 5118,
+   "task": "task_001249_da9e69a7",
+   "trial": "task_001249_da9e69a7__sol0"
+  },
+  {
+   "row": 809,
+   "task": "task_000179_fc32b9e9",
+   "trial": "task_000179_fc32b9e9__sol2"
+  },
+  {
+   "row": 4940,
+   "task": "task_001089_220cc46b",
+   "trial": "task_001089_220cc46b__sol3"
+  },
+  {
+   "row": 1906,
+   "task": "task_000403_590504b5",
+   "trial": "task_000403_590504b5__sol5"
+  },
+  {
+   "row": 4241,
+   "task": "task_000914_e3cb197d",
+   "trial": "task_000914_e3cb197d__sol4"
+  },
+  {
+   "row": 5301,
+   "task": "task_001503_bfe52632",
+   "trial": "task_001503_bfe52632__sol2"
+  },
+  {
+   "row": 756,
+   "task": "task_000169_6ceaf9fb",
+   "trial": "task_000169_6ceaf9fb__sol4"
+  },
+  {
+   "row": 4496,
+   "task": "task_000976_de57cc4c",
+   "trial": "task_000976_de57cc4c__sol5"
+  },
+  {
+   "row": 2830,
+   "task": "task_000596_b0c5b8fd",
+   "trial": "task_000596_b0c5b8fd__sol6"
+  },
+  {
+   "row": 4057,
+   "task": "task_000873_890c1b3e",
+   "trial": "task_000873_890c1b3e__sol3"
+  },
+  {
+   "row": 2243,
+   "task": "task_000468_e7655a6f",
+   "trial": "task_000468_e7655a6f__sol4"
+  },
+  {
+   "row": 2657,
+   "task": "task_000555_8031e7ee",
+   "trial": "task_000555_8031e7ee__sol2"
+  },
+  {
+   "row": 1361,
+   "task": "task_000309_c8652f16",
+   "trial": "task_000309_c8652f16__sol0"
+  },
+  {
+   "row": 1922,
+   "task": "task_000404_231b6cb9",
+   "trial": "task_000404_231b6cb9__sol7"
+  },
+  {
+   "row": 625,
+   "task": "task_000132_53c9b8b3",
+   "trial": "task_000132_53c9b8b3__sol5"
+  },
+  {
+   "row": 4687,
+   "task": "task_001021_e69893e3",
+   "trial": "task_001021_e69893e3__sol3"
+  },
+  {
+   "row": 4593,
+   "task": "task_001005_c9254666",
+   "trial": "task_001005_c9254666__sol5"
+  },
+  {
+   "row": 2335,
+   "task": "task_000483_c6480729",
+   "trial": "task_000483_c6480729__sol1"
+  },
+  {
+   "row": 4785,
+   "task": "task_001044_a0da6afb",
+   "trial": "task_001044_a0da6afb__sol6"
+  },
+  {
+   "row": 601,
+   "task": "task_000127_8517dcea",
+   "trial": "task_000127_8517dcea__sol7"
+  },
+  {
+   "row": 5565,
+   "task": "task_001828_ad2c6844",
+   "trial": "task_001828_ad2c6844__sol5"
+  },
+  {
+   "row": 4890,
+   "task": "task_001071_7f240599",
+   "trial": "task_001071_7f240599__sol6"
+  },
+  {
+   "row": 5674,
+   "task": "task_001996_7429ada1",
+   "trial": "task_001996_7429ada1__sol4"
+  },
+  {
+   "row": 5785,
+   "task": "task_002155_a5aa10f3",
+   "trial": "task_002155_a5aa10f3__sol2"
+  },
+  {
+   "row": 2147,
+   "task": "task_000450_90557a0a",
+   "trial": "task_000450_90557a0a__sol7"
+  },
+  {
+   "row": 2960,
+   "task": "task_000623_fa9a2b7f",
+   "trial": "task_000623_fa9a2b7f__sol7"
+  },
+  {
+   "row": 4485,
+   "task": "task_000973_57c63ddf",
+   "trial": "task_000973_57c63ddf__sol7"
+  },
+  {
+   "row": 1396,
+   "task": "task_000314_3a4929b5",
+   "trial": "task_000314_3a4929b5__sol0"
+  },
+  {
+   "row": 3998,
+   "task": "task_000861_b8d77a62",
+   "trial": "task_000861_b8d77a62__sol7"
+  },
+  {
+   "row": 4280,
+   "task": "task_000925_4780242b",
+   "trial": "task_000925_4780242b__sol4"
+  },
+  {
+   "row": 1550,
+   "task": "task_000346_5c88e1bf",
+   "trial": "task_000346_5c88e1bf__sol7"
+  },
+  {
+   "row": 2684,
+   "task": "task_000560_7dc63881",
+   "trial": "task_000560_7dc63881__sol6"
+  },
+  {
+   "row": 3262,
+   "task": "task_000682_af0248a6",
+   "trial": "task_000682_af0248a6__sol7"
+  },
+  {
+   "row": 122,
+   "task": "task_000021_31d69ea4",
+   "trial": "task_000021_31d69ea4__sol6"
+  },
+  {
+   "row": 2379,
+   "task": "task_000497_cf7fd6e3",
+   "trial": "task_000497_cf7fd6e3__sol1"
+  },
+  {
+   "row": 3390,
+   "task": "task_000710_be315cd9",
+   "trial": "task_000710_be315cd9__sol4"
+  },
+  {
+   "row": 5141,
+   "task": "task_001284_b4e8736a",
+   "trial": "task_001284_b4e8736a__sol7"
+  },
+  {
+   "row": 4358,
+   "task": "task_000943_b884e51f",
+   "trial": "task_000943_b884e51f__sol4"
+  },
+  {
+   "row": 4021,
+   "task": "task_000865_d9a96bd4",
+   "trial": "task_000865_d9a96bd4__sol2"
+  },
+  {
+   "row": 1984,
+   "task": "task_000416_b59231d4",
+   "trial": "task_000416_b59231d4__sol1"
+  },
+  {
+   "row": 4741,
+   "task": "task_001033_4ad9ba32",
+   "trial": "task_001033_4ad9ba32__sol0"
+  },
+  {
+   "row": 5457,
+   "task": "task_001720_2d32f671",
+   "trial": "task_001720_2d32f671__sol4"
+  },
+  {
+   "row": 5024,
+   "task": "task_001164_c08d2e92",
+   "trial": "task_001164_c08d2e92__sol7"
+  },
+  {
+   "row": 3516,
+   "task": "task_000746_e29f661e",
+   "trial": "task_000746_e29f661e__sol2"
+  },
+  {
+   "row": 2225,
+   "task": "task_000465_783f2edc",
+   "trial": "task_000465_783f2edc__sol6"
+  },
+  {
+   "row": 281,
+   "task": "task_000060_dfcb2a0c",
+   "trial": "task_000060_dfcb2a0c__sol4"
+  },
+  {
+   "row": 3162,
+   "task": "task_000657_4e423faa",
+   "trial": "task_000657_4e423faa__sol6"
+  },
+  {
+   "row": 243,
+   "task": "task_000055_c5bfbd49",
+   "trial": "task_000055_c5bfbd49__sol6"
+  },
+  {
+   "row": 5391,
+   "task": "task_001612_10912625",
+   "trial": "task_001612_10912625__sol6"
+  },
+  {
+   "row": 3459,
+   "task": "task_000733_9b4c5f39",
+   "trial": "task_000733_9b4c5f39__sol7"
+  },
+  {
+   "row": 3856,
+   "task": "task_000822_e5af45fd",
+   "trial": "task_000822_e5af45fd__sol3"
+  },
+  {
+   "row": 1511,
+   "task": "task_000341_c4625944",
+   "trial": "task_000341_c4625944__sol2"
+  },
+  {
+   "row": 1072,
+   "task": "task_000233_018948cf",
+   "trial": "task_000233_018948cf__sol7"
+  },
+  {
+   "row": 2438,
+   "task": "task_000512_48be59a2",
+   "trial": "task_000512_48be59a2__sol0"
+  },
+  {
+   "row": 389,
+   "task": "task_000081_d0f00fe2",
+   "trial": "task_000081_d0f00fe2__sol7"
+  },
+  {
+   "row": 4510,
+   "task": "task_000982_4a79619c",
+   "trial": "task_000982_4a79619c__sol5"
+  },
+  {
+   "row": 2821,
+   "task": "task_000594_a9f0daa3",
+   "trial": "task_000594_a9f0daa3__sol3"
+  },
+  {
+   "row": 1086,
+   "task": "task_000238_552fb392",
+   "trial": "task_000238_552fb392__sol5"
+  },
+  {
+   "row": 3165,
+   "task": "task_000659_d00adb89",
+   "trial": "task_000659_d00adb89__sol3"
+  },
+  {
+   "row": 2148,
+   "task": "task_000452_afc14b02",
+   "trial": "task_000452_afc14b02__sol0"
+  },
+  {
+   "row": 5479,
+   "task": "task_001741_2adf76ce",
+   "trial": "task_001741_2adf76ce__sol5"
+  },
+  {
+   "row": 2802,
+   "task": "task_000591_3cf3e3ea",
+   "trial": "task_000591_3cf3e3ea__sol5"
+  },
+  {
+   "row": 1284,
+   "task": "task_000287_97ad6292",
+   "trial": "task_000287_97ad6292__sol2"
+  },
+  {
+   "row": 5408,
+   "task": "task_001639_1b3d6a20",
+   "trial": "task_001639_1b3d6a20__sol3"
+  },
+  {
+   "row": 4007,
+   "task": "task_000863_7acceb19",
+   "trial": "task_000863_7acceb19__sol1"
+  },
+  {
+   "row": 4553,
+   "task": "task_000995_51c2bd3b",
+   "trial": "task_000995_51c2bd3b__sol1"
+  },
+  {
+   "row": 1823,
+   "task": "task_000391_bb138ab0",
+   "trial": "task_000391_bb138ab0__sol6"
+  },
+  {
+   "row": 553,
+   "task": "task_000113_121d74a0",
+   "trial": "task_000113_121d74a0__sol3"
+  },
+  {
+   "row": 4750,
+   "task": "task_001034_9d4a7bcd",
+   "trial": "task_001034_9d4a7bcd__sol2"
+  },
+  {
+   "row": 554,
+   "task": "task_000113_bf5e7387",
+   "trial": "task_000113_bf5e7387__sol1"
+  },
+  {
+   "row": 3651,
+   "task": "task_000782_612c07c3",
+   "trial": "task_000782_612c07c3__sol3"
+  },
+  {
+   "row": 1794,
+   "task": "task_000386_0821a241",
+   "trial": "task_000386_0821a241__sol7"
+  },
+  {
+   "row": 136,
+   "task": "task_000024_a0664029",
+   "trial": "task_000024_a0664029__sol4"
+  },
+  {
+   "row": 3731,
+   "task": "task_000797_f49a20eb",
+   "trial": "task_000797_f49a20eb__sol4"
+  },
+  {
+   "row": 4236,
+   "task": "task_000913_5cdea67a",
+   "trial": "task_000913_5cdea67a__sol2"
+  },
+  {
+   "row": 2393,
+   "task": "task_000500_fef2f262",
+   "trial": "task_000500_fef2f262__sol5"
+  },
+  {
+   "row": 1215,
+   "task": "task_000274_d6960c37",
+   "trial": "task_000274_d6960c37__sol0"
+  },
+  {
+   "row": 4982,
+   "task": "task_001106_d4109ce5",
+   "trial": "task_001106_d4109ce5__sol7"
+  },
+  {
+   "row": 174,
+   "task": "task_000038_d75a23ec",
+   "trial": "task_000038_d75a23ec__sol7"
+  },
+  {
+   "row": 1356,
+   "task": "task_000306_eb3fa91e",
+   "trial": "task_000306_eb3fa91e__sol2"
+  },
+  {
+   "row": 5036,
+   "task": "task_001177_c6ad4edb",
+   "trial": "task_001177_c6ad4edb__sol3"
+  },
+  {
+   "row": 2449,
+   "task": "task_000513_6227a6bf",
+   "trial": "task_000513_6227a6bf__sol4"
+  },
+  {
+   "row": 1626,
+   "task": "task_000359_ba201f1b",
+   "trial": "task_000359_ba201f1b__sol1"
+  },
+  {
+   "row": 1384,
+   "task": "task_000311_82f9e3ba",
+   "trial": "task_000311_82f9e3ba__sol6"
+  },
+  {
+   "row": 4422,
+   "task": "task_000958_f13b75f4",
+   "trial": "task_000958_f13b75f4__sol3"
+  },
+  {
+   "row": 3872,
+   "task": "task_000825_acf43c86",
+   "trial": "task_000825_acf43c86__sol1"
+  },
+  {
+   "row": 4234,
+   "task": "task_000912_770802f8",
+   "trial": "task_000912_770802f8__sol6"
+  },
+  {
+   "row": 36,
+   "task": "task_000006_fd22050f",
+   "trial": "task_000006_fd22050f__sol5"
+  },
+  {
+   "row": 1770,
+   "task": "task_000383_5416a48e",
+   "trial": "task_000383_5416a48e__sol4"
+  },
+  {
+   "row": 4210,
+   "task": "task_000909_63570d85",
+   "trial": "task_000909_63570d85__sol2"
+  },
+  {
+   "row": 1997,
+   "task": "task_000418_6d3cd44d",
+   "trial": "task_000418_6d3cd44d__sol1"
+  },
+  {
+   "row": 3980,
+   "task": "task_000852_0c0875e8",
+   "trial": "task_000852_0c0875e8__sol1"
+  },
+  {
+   "row": 983,
+   "task": "task_000213_6471953e",
+   "trial": "task_000213_6471953e__sol3"
+  },
+  {
+   "row": 2337,
+   "task": "task_000485_903a87a8",
+   "trial": "task_000485_903a87a8__sol3"
+  },
+  {
+   "row": 647,
+   "task": "task_000137_9996f5a5",
+   "trial": "task_000137_9996f5a5__sol6"
+  },
+  {
+   "row": 4087,
+   "task": "task_000880_b7d4453a",
+   "trial": "task_000880_b7d4453a__sol4"
+  },
+  {
+   "row": 3938,
+   "task": "task_000844_6aac185c",
+   "trial": "task_000844_6aac185c__sol0"
+  },
+  {
+   "row": 3212,
+   "task": "task_000669_bc74bd3a",
+   "trial": "task_000669_bc74bd3a__sol7"
+  },
+  {
+   "row": 4312,
+   "task": "task_000932_6438cec4",
+   "trial": "task_000932_6438cec4__sol7"
+  },
+  {
+   "row": 129,
+   "task": "task_000023_1a844620",
+   "trial": "task_000023_1a844620__sol3"
+  },
+  {
+   "row": 3603,
+   "task": "task_000770_9efc92ee",
+   "trial": "task_000770_9efc92ee__sol6"
+  },
+  {
+   "row": 28,
+   "task": "task_000005_a72a26b5",
+   "trial": "task_000005_a72a26b5__sol4"
+  },
+  {
+   "row": 4795,
+   "task": "task_001049_800d1af6",
+   "trial": "task_001049_800d1af6__sol1"
+  },
+  {
+   "row": 4403,
+   "task": "task_000952_8fa7d323",
+   "trial": "task_000952_8fa7d323__sol5"
+  },
+  {
+   "row": 1968,
+   "task": "task_000412_9ff5e23a",
+   "trial": "task_000412_9ff5e23a__sol2"
+  },
+  {
+   "row": 1623,
+   "task": "task_000357_88fef224",
+   "trial": "task_000357_88fef224__sol6"
+  },
+  {
+   "row": 3322,
+   "task": "task_000690_374756db",
+   "trial": "task_000690_374756db__sol5"
+  },
+  {
+   "row": 124,
+   "task": "task_000022_6453759e",
+   "trial": "task_000022_6453759e__sol2"
+  },
+  {
+   "row": 5066,
+   "task": "task_001193_0755442e",
+   "trial": "task_001193_0755442e__sol0"
+  },
+  {
+   "row": 1261,
+   "task": "task_000281_9fd344d8",
+   "trial": "task_000281_9fd344d8__sol2"
+  },
+  {
+   "row": 1034,
+   "task": "task_000222_0b77001e",
+   "trial": "task_000222_0b77001e__sol0"
+  },
+  {
+   "row": 1306,
+   "task": "task_000291_47f3d38f",
+   "trial": "task_000291_47f3d38f__sol7"
+  },
+  {
+   "row": 5193,
+   "task": "task_001367_ad3035a2",
+   "trial": "task_001367_ad3035a2__sol0"
+  },
+  {
+   "row": 5437,
+   "task": "task_001701_95e3bbcb",
+   "trial": "task_001701_95e3bbcb__sol4"
+  },
+  {
+   "row": 2621,
+   "task": "task_000547_f3e2a151",
+   "trial": "task_000547_f3e2a151__sol1"
+  },
+  {
+   "row": 3447,
+   "task": "task_000731_4d1706a4",
+   "trial": "task_000731_4d1706a4__sol6"
+  },
+  {
+   "row": 5711,
+   "task": "task_002055_89384f07",
+   "trial": "task_002055_89384f07__sol4"
+  },
+  {
+   "row": 3183,
+   "task": "task_000663_407382ff",
+   "trial": "task_000663_407382ff__sol6"
+  },
+  {
+   "row": 3487,
+   "task": "task_000741_7786c14b",
+   "trial": "task_000741_7786c14b__sol5"
+  },
+  {
+   "row": 5382,
+   "task": "task_001602_5e59537d",
+   "trial": "task_001602_5e59537d__sol7"
+  },
+  {
+   "row": 3490,
+   "task": "task_000742_2b08f89a",
+   "trial": "task_000742_2b08f89a__sol0"
+  },
+  {
+   "row": 2204,
+   "task": "task_000460_b2e81086",
+   "trial": "task_000460_b2e81086__sol6"
+  },
+  {
+   "row": 5387,
+   "task": "task_001605_3fe310d9",
+   "trial": "task_001605_3fe310d9__sol2"
+  },
+  {
+   "row": 2940,
+   "task": "task_000620_94314cfa",
+   "trial": "task_000620_94314cfa__sol4"
+  },
+  {
+   "row": 2214,
+   "task": "task_000462_f8dd1944",
+   "trial": "task_000462_f8dd1944__sol1"
+  },
+  {
+   "row": 5608,
+   "task": "task_001918_36fa6f2b",
+   "trial": "task_001918_36fa6f2b__sol0"
+  },
+  {
+   "row": 5695,
+   "task": "task_002031_0b15c700",
+   "trial": "task_002031_0b15c700__sol0"
+  },
+  {
+   "row": 424,
+   "task": "task_000088_c99b7e64",
+   "trial": "task_000088_c99b7e64__sol3"
+  },
+  {
+   "row": 5744,
+   "task": "task_002084_210fb08d",
+   "trial": "task_002084_210fb08d__sol2"
+  },
+  {
+   "row": 4529,
+   "task": "task_000991_769029ee",
+   "trial": "task_000991_769029ee__sol1"
+  },
+  {
+   "row": 1204,
+   "task": "task_000271_565ea0a2",
+   "trial": "task_000271_565ea0a2__sol4"
+  },
+  {
+   "row": 5780,
+   "task": "task_002149_18999345",
+   "trial": "task_002149_18999345__sol2"
+  },
+  {
+   "row": 2193,
+   "task": "task_000459_5d1ad7e6",
+   "trial": "task_000459_5d1ad7e6__sol7"
+  },
+  {
+   "row": 3579,
+   "task": "task_000762_741952fa",
+   "trial": "task_000762_741952fa__sol0"
+  },
+  {
+   "row": 5213,
+   "task": "task_001391_c320a074",
+   "trial": "task_001391_c320a074__sol2"
+  },
+  {
+   "row": 3170,
+   "task": "task_000659_f46a084a",
+   "trial": "task_000659_f46a084a__sol6"
+  },
+  {
+   "row": 177,
+   "task": "task_000041_e560955b",
+   "trial": "task_000041_e560955b__sol5"
+  },
+  {
+   "row": 5472,
+   "task": "task_001727_fc20550e",
+   "trial": "task_001727_fc20550e__sol4"
+  },
+  {
+   "row": 692,
+   "task": "task_000152_6db709f6",
+   "trial": "task_000152_6db709f6__sol7"
+  },
+  {
+   "row": 155,
+   "task": "task_000031_b5248f3e",
+   "trial": "task_000031_b5248f3e__sol2"
+  },
+  {
+   "row": 4805,
+   "task": "task_001050_8517b178",
+   "trial": "task_001050_8517b178__sol6"
+  },
+  {
+   "row": 4759,
+   "task": "task_001037_720fa917",
+   "trial": "task_001037_720fa917__sol0"
+  },
+  {
+   "row": 5514,
+   "task": "task_001773_cc485e3e",
+   "trial": "task_001773_cc485e3e__sol1"
+  },
+  {
+   "row": 2883,
+   "task": "task_000609_d099c0fc",
+   "trial": "task_000609_d099c0fc__sol5"
+  },
+  {
+   "row": 2327,
+   "task": "task_000481_a30977d9",
+   "trial": "task_000481_a30977d9__sol6"
+  },
+  {
+   "row": 1076,
+   "task": "task_000234_929ca9ad",
+   "trial": "task_000234_929ca9ad__sol4"
+  },
+  {
+   "row": 1956,
+   "task": "task_000410_c1667778",
+   "trial": "task_000410_c1667778__sol6"
+  },
+  {
+   "row": 4544,
+   "task": "task_000993_43c8379c",
+   "trial": "task_000993_43c8379c__sol3"
+  },
+  {
+   "row": 1782,
+   "task": "task_000385_ad6e4704",
+   "trial": "task_000385_ad6e4704__sol1"
+  },
+  {
+   "row": 5233,
+   "task": "task_001403_6ec5f1d3",
+   "trial": "task_001403_6ec5f1d3__sol1"
+  },
+  {
+   "row": 5359,
+   "task": "task_001596_29f92111",
+   "trial": "task_001596_29f92111__sol2"
+  },
+  {
+   "row": 1675,
+   "task": "task_000369_07a65a06",
+   "trial": "task_000369_07a65a06__sol6"
+  },
+  {
+   "row": 1513,
+   "task": "task_000342_1646df89",
+   "trial": "task_000342_1646df89__sol0"
+  },
+  {
+   "row": 1333,
+   "task": "task_000296_d1a795ed",
+   "trial": "task_000296_d1a795ed__sol4"
+  },
+  {
+   "row": 3434,
+   "task": "task_000725_111ab495",
+   "trial": "task_000725_111ab495__sol2"
+  },
+  {
+   "row": 5693,
+   "task": "task_002022_f4de27cc",
+   "trial": "task_002022_f4de27cc__sol6"
+  },
+  {
+   "row": 2509,
+   "task": "task_000524_615c4374",
+   "trial": "task_000524_615c4374__sol4"
+  },
+  {
+   "row": 5741,
+   "task": "task_002081_d908e6b8",
+   "trial": "task_002081_d908e6b8__sol4"
+  },
+  {
+   "row": 2373,
+   "task": "task_000496_8ca81314",
+   "trial": "task_000496_8ca81314__sol2"
+  },
+  {
+   "row": 5065,
+   "task": "task_001190_c1cc6ab8",
+   "trial": "task_001190_c1cc6ab8__sol5"
+  },
+  {
+   "row": 5055,
+   "task": "task_001185_636b067c",
+   "trial": "task_001185_636b067c__sol3"
+  },
+  {
+   "row": 2176,
+   "task": "task_000455_192fadb3",
+   "trial": "task_000455_192fadb3__sol6"
+  },
+  {
+   "row": 2430,
+   "task": "task_000511_33f14180",
+   "trial": "task_000511_33f14180__sol0"
+  },
+  {
+   "row": 4760,
+   "task": "task_001039_53ec035e",
+   "trial": "task_001039_53ec035e__sol1"
+  },
+  {
+   "row": 1144,
+   "task": "task_000259_eabacfa3",
+   "trial": "task_000259_eabacfa3__sol2"
+  },
+  {
+   "row": 5662,
+   "task": "task_001977_f5a16c52",
+   "trial": "task_001977_f5a16c52__sol3"
+  },
+  {
+   "row": 4975,
+   "task": "task_001098_f5acdd79",
+   "trial": "task_001098_f5acdd79__sol1"
+  },
+  {
+   "row": 2274,
+   "task": "task_000474_bbfca4e3",
+   "trial": "task_000474_bbfca4e3__sol2"
+  },
+  {
+   "row": 1309,
+   "task": "task_000292_a658353a",
+   "trial": "task_000292_a658353a__sol2"
+  },
+  {
+   "row": 4988,
+   "task": "task_001119_3ad3e8f1",
+   "trial": "task_001119_3ad3e8f1__sol3"
+  },
+  {
+   "row": 5683,
+   "task": "task_002001_f600ec07",
+   "trial": "task_002001_f600ec07__sol1"
+  },
+  {
+   "row": 2782,
+   "task": "task_000577_04adb4de",
+   "trial": "task_000577_04adb4de__sol7"
+  },
+  {
+   "row": 4694,
+   "task": "task_001022_bde4be80",
+   "trial": "task_001022_bde4be80__sol3"
+  },
+  {
+   "row": 4090,
+   "task": "task_000881_1db16fe0",
+   "trial": "task_000881_1db16fe0__sol2"
+  },
+  {
+   "row": 5510,
+   "task": "task_001771_c1a8da9e",
+   "trial": "task_001771_c1a8da9e__sol2"
+  },
+  {
+   "row": 3033,
+   "task": "task_000640_4fcc1ddc",
+   "trial": "task_000640_4fcc1ddc__sol2"
+  },
+  {
+   "row": 3050,
+   "task": "task_000642_d306ca04",
+   "trial": "task_000642_d306ca04__sol6"
+  },
+  {
+   "row": 4998,
+   "task": "task_001136_7216d72c",
+   "trial": "task_001136_7216d72c__sol2"
+  },
+  {
+   "row": 5429,
+   "task": "task_001682_2e1b8b54",
+   "trial": "task_001682_2e1b8b54__sol7"
+  },
+  {
+   "row": 3661,
+   "task": "task_000784_ca6634d1",
+   "trial": "task_000784_ca6634d1__sol4"
+  },
+  {
+   "row": 20,
+   "task": "task_000004_3e7c096f",
+   "trial": "task_000004_3e7c096f__sol0"
+  },
+  {
+   "row": 4863,
+   "task": "task_001065_606d539a",
+   "trial": "task_001065_606d539a__sol6"
+  },
+  {
+   "row": 2281,
+   "task": "task_000475_4c176592",
+   "trial": "task_000475_4c176592__sol2"
+  },
+  {
+   "row": 3329,
+   "task": "task_000692_01ef7764",
+   "trial": "task_000692_01ef7764__sol1"
+  },
+  {
+   "row": 4723,
+   "task": "task_001025_6010d62d",
+   "trial": "task_001025_6010d62d__sol6"
+  },
+  {
+   "row": 3562,
+   "task": "task_000757_8c25bf99",
+   "trial": "task_000757_8c25bf99__sol7"
+  },
+  {
+   "row": 4619,
+   "task": "task_001009_c92f7451",
+   "trial": "task_001009_c92f7451__sol4"
+  },
+  {
+   "row": 830,
+   "task": "task_000184_8a4079f0",
+   "trial": "task_000184_8a4079f0__sol1"
+  },
+  {
+   "row": 4246,
+   "task": "task_000917_5cac742e",
+   "trial": "task_000917_5cac742e__sol2"
+  },
+  {
+   "row": 1730,
+   "task": "task_000377_65acc0ab",
+   "trial": "task_000377_65acc0ab__sol1"
+  },
+  {
+   "row": 5727,
+   "task": "task_002073_a89d5ed6",
+   "trial": "task_002073_a89d5ed6__sol0"
+  },
+  {
+   "row": 1344,
+   "task": "task_000302_3ae0e3a1",
+   "trial": "task_000302_3ae0e3a1__sol1"
+  },
+  {
+   "row": 710,
+   "task": "task_000157_387123d0",
+   "trial": "task_000157_387123d0__sol3"
+  },
+  {
+   "row": 3819,
+   "task": "task_000815_e16709f5",
+   "trial": "task_000815_e16709f5__sol6"
+  },
+  {
+   "row": 862,
+   "task": "task_000191_eca1a4c2",
+   "trial": "task_000191_eca1a4c2__sol0"
+  },
+  {
+   "row": 2350,
+   "task": "task_000491_b9b300b5",
+   "trial": "task_000491_b9b300b5__sol4"
+  },
+  {
+   "row": 3225,
+   "task": "task_000672_6d3469b5",
+   "trial": "task_000672_6d3469b5__sol4"
+  },
+  {
+   "row": 5131,
+   "task": "task_001268_bcebf316",
+   "trial": "task_001268_bcebf316__sol6"
+  },
+  {
+   "row": 3703,
+   "task": "task_000791_d6ead166",
+   "trial": "task_000791_d6ead166__sol6"
+  },
+  {
+   "row": 2542,
+   "task": "task_000531_c6b2862e",
+   "trial": "task_000531_c6b2862e__sol1"
+  },
+  {
+   "row": 706,
+   "task": "task_000156_a5144cad",
+   "trial": "task_000156_a5144cad__sol7"
+  },
+  {
+   "row": 4636,
+   "task": "task_001012_849afb5e",
+   "trial": "task_001012_849afb5e__sol5"
+  },
+  {
+   "row": 514,
+   "task": "task_000106_6cb6341b",
+   "trial": "task_000106_6cb6341b__sol5"
+  },
+  {
+   "row": 5507,
+   "task": "task_001762_f9508200",
+   "trial": "task_001762_f9508200__sol4"
+  },
+  {
+   "row": 1585,
+   "task": "task_000351_891d17a1",
+   "trial": "task_000351_891d17a1__sol2"
+  },
+  {
+   "row": 5417,
+   "task": "task_001659_d6af8212",
+   "trial": "task_001659_d6af8212__sol2"
+  },
+  {
+   "row": 343,
+   "task": "task_000073_17af5bb2",
+   "trial": "task_000073_17af5bb2__sol2"
+  },
+  {
+   "row": 1095,
+   "task": "task_000242_68da172d",
+   "trial": "task_000242_68da172d__sol1"
+  },
+  {
+   "row": 966,
+   "task": "task_000208_cf891d62",
+   "trial": "task_000208_cf891d62__sol5"
+  },
+  {
+   "row": 1899,
+   "task": "task_000401_548ff895",
+   "trial": "task_000401_548ff895__sol4"
+  },
+  {
+   "row": 4427,
+   "task": "task_000959_07fa2ad2",
+   "trial": "task_000959_07fa2ad2__sol0"
+  },
+  {
+   "row": 2791,
+   "task": "task_000588_3222b5b1",
+   "trial": "task_000588_3222b5b1__sol0"
+  },
+  {
+   "row": 5622,
+   "task": "task_001939_85cd506e",
+   "trial": "task_001939_85cd506e__sol2"
+  },
+  {
+   "row": 1097,
+   "task": "task_000245_1d4f6d14",
+   "trial": "task_000245_1d4f6d14__sol1"
+  },
+  {
+   "row": 1287,
+   "task": "task_000287_ddb23289",
+   "trial": "task_000287_ddb23289__sol0"
+  },
+  {
+   "row": 3177,
+   "task": "task_000661_f26aec97",
+   "trial": "task_000661_f26aec97__sol7"
+  },
+  {
+   "row": 3214,
+   "task": "task_000670_1686ce27",
+   "trial": "task_000670_1686ce27__sol7"
+  },
+  {
+   "row": 5174,
+   "task": "task_001337_42b9cac6",
+   "trial": "task_001337_42b9cac6__sol6"
+  },
+  {
+   "row": 1763,
+   "task": "task_000382_8e861fc7",
+   "trial": "task_000382_8e861fc7__sol5"
+  },
+  {
+   "row": 4589,
+   "task": "task_001002_8aa3f9cd",
+   "trial": "task_001002_8aa3f9cd__sol5"
+  },
+  {
+   "row": 188,
+   "task": "task_000043_621083bc",
+   "trial": "task_000043_621083bc__sol2"
+  },
+  {
+   "row": 5768,
+   "task": "task_002136_465fa5e1",
+   "trial": "task_002136_465fa5e1__sol2"
+  },
+  {
+   "row": 4010,
+   "task": "task_000864_205e8fec",
+   "trial": "task_000864_205e8fec__sol0"
+  },
+  {
+   "row": 1160,
+   "task": "task_000261_7b1327bf",
+   "trial": "task_000261_7b1327bf__sol2"
+  },
+  {
+   "row": 310,
+   "task": "task_000065_d6659694",
+   "trial": "task_000065_d6659694__sol2"
+  },
+  {
+   "row": 1350,
+   "task": "task_000305_641692a2",
+   "trial": "task_000305_641692a2__sol3"
+  },
+  {
+   "row": 5163,
+   "task": "task_001335_4532043d",
+   "trial": "task_001335_4532043d__sol1"
+  },
+  {
+   "row": 267,
+   "task": "task_000058_157f65c0",
+   "trial": "task_000058_157f65c0__sol3"
+  },
+  {
+   "row": 4494,
+   "task": "task_000974_a5526b25",
+   "trial": "task_000974_a5526b25__sol4"
+  },
+  {
+   "row": 3747,
+   "task": "task_000799_ef5f1f62",
+   "trial": "task_000799_ef5f1f62__sol0"
+  },
+  {
+   "row": 3933,
+   "task": "task_000841_e8387e3e",
+   "trial": "task_000841_e8387e3e__sol1"
+  },
+  {
+   "row": 505,
+   "task": "task_000104_cd1d038d",
+   "trial": "task_000104_cd1d038d__sol1"
+  },
+  {
+   "row": 1173,
+   "task": "task_000263_2c73bc19",
+   "trial": "task_000263_2c73bc19__sol1"
+  },
+  {
+   "row": 803,
+   "task": "task_000177_ef44e926",
+   "trial": "task_000177_ef44e926__sol4"
+  },
+  {
+   "row": 4611,
+   "task": "task_001008_5e637af6",
+   "trial": "task_001008_5e637af6__sol7"
+  },
+  {
+   "row": 2237,
+   "task": "task_000467_79754258",
+   "trial": "task_000467_79754258__sol6"
+  },
+  {
+   "row": 2644,
+   "task": "task_000551_f7b746fa",
+   "trial": "task_000551_f7b746fa__sol1"
+  },
+  {
+   "row": 5584,
+   "task": "task_001875_83917839",
+   "trial": "task_001875_83917839__sol0"
+  },
+  {
+   "row": 298,
+   "task": "task_000062_9f2be0ff",
+   "trial": "task_000062_9f2be0ff__sol5"
+  },
+  {
+   "row": 5635,
+   "task": "task_001948_55540828",
+   "trial": "task_001948_55540828__sol7"
+  },
+  {
+   "row": 1249,
+   "task": "task_000278_9960e4b2",
+   "trial": "task_000278_9960e4b2__sol3"
+  },
+  {
+   "row": 4341,
+   "task": "task_000940_7994ead9",
+   "trial": "task_000940_7994ead9__sol3"
+  },
+  {
+   "row": 1055,
+   "task": "task_000226_8c428325",
+   "trial": "task_000226_8c428325__sol3"
+  },
+  {
+   "row": 1292,
+   "task": "task_000288_b82cebc6",
+   "trial": "task_000288_b82cebc6__sol6"
+  },
+  {
+   "row": 4823,
+   "task": "task_001058_691dd481",
+   "trial": "task_001058_691dd481__sol7"
+  },
+  {
+   "row": 4477,
+   "task": "task_000972_d5ecb222",
+   "trial": "task_000972_d5ecb222__sol7"
+  },
+  {
+   "row": 4502,
+   "task": "task_000979_dd2be01a",
+   "trial": "task_000979_dd2be01a__sol6"
+  },
+  {
+   "row": 3510,
+   "task": "task_000745_17441e66",
+   "trial": "task_000745_17441e66__sol4"
+  },
+  {
+   "row": 4703,
+   "task": "task_001023_446c62f1",
+   "trial": "task_001023_446c62f1__sol3"
+  },
+  {
+   "row": 2078,
+   "task": "task_000436_07c70056",
+   "trial": "task_000436_07c70056__sol0"
+  },
+  {
+   "row": 5236,
+   "task": "task_001424_077afef5",
+   "trial": "task_001424_077afef5__sol0"
+  },
+  {
+   "row": 2760,
+   "task": "task_000575_1aaa3404",
+   "trial": "task_000575_1aaa3404__sol4"
+  },
+  {
+   "row": 2267,
+   "task": "task_000472_6c2ef24d",
+   "trial": "task_000472_6c2ef24d__sol7"
+  },
+  {
+   "row": 5150,
+   "task": "task_001291_94bd0b00",
+   "trial": "task_001291_94bd0b00__sol1"
+  },
+  {
+   "row": 1346,
+   "task": "task_000304_66ea64c3",
+   "trial": "task_000304_66ea64c3__sol2"
+  },
+  {
+   "row": 3415,
+   "task": "task_000718_2c9ef3a3",
+   "trial": "task_000718_2c9ef3a3__sol5"
+  },
+  {
+   "row": 5062,
+   "task": "task_001189_1d45ee66",
+   "trial": "task_001189_1d45ee66__sol5"
+  },
+  {
+   "row": 3144,
+   "task": "task_000654_46fa872d",
+   "trial": "task_000654_46fa872d__sol7"
+  },
+  {
+   "row": 912,
+   "task": "task_000201_ed9fd464",
+   "trial": "task_000201_ed9fd464__sol2"
+  },
+  {
+   "row": 4505,
+   "task": "task_000980_ce80aeb3",
+   "trial": "task_000980_ce80aeb3__sol5"
+  },
+  {
+   "row": 4623,
+   "task": "task_001011_61890b3d",
+   "trial": "task_001011_61890b3d__sol3"
+  },
+  {
+   "row": 4736,
+   "task": "task_001032_1adaccb9",
+   "trial": "task_001032_1adaccb9__sol7"
+  },
+  {
+   "row": 999,
+   "task": "task_000216_a4a20e7a",
+   "trial": "task_000216_a4a20e7a__sol3"
+  },
+  {
+   "row": 3353,
+   "task": "task_000700_3627f7c5",
+   "trial": "task_000700_3627f7c5__sol0"
+  },
+  {
+   "row": 1705,
+   "task": "task_000373_040764ad",
+   "trial": "task_000373_040764ad__sol3"
+  },
+  {
+   "row": 1850,
+   "task": "task_000394_b56314d3",
+   "trial": "task_000394_b56314d3__sol6"
+  },
+  {
+   "row": 4417,
+   "task": "task_000957_6c66aceb",
+   "trial": "task_000957_6c66aceb__sol5"
+  },
+  {
+   "row": 1979,
+   "task": "task_000413_ca1bd83c",
+   "trial": "task_000413_ca1bd83c__sol2"
+  },
+  {
+   "row": 5482,
+   "task": "task_001742_bb14e478",
+   "trial": "task_001742_bb14e478__sol7"
+  },
+  {
+   "row": 2790,
+   "task": "task_000587_9862bb19",
+   "trial": "task_000587_9862bb19__sol4"
+  },
+  {
+   "row": 5345,
+   "task": "task_001571_e0b0d559",
+   "trial": "task_001571_e0b0d559__sol3"
+  },
+  {
+   "row": 2953,
+   "task": "task_000623_d4abcf3a",
+   "trial": "task_000623_d4abcf3a__sol1"
+  },
+  {
+   "row": 3385,
+   "task": "task_000709_7bd8a98a",
+   "trial": "task_000709_7bd8a98a__sol6"
+  },
+  {
+   "row": 5112,
+   "task": "task_001243_a37a298a",
+   "trial": "task_001243_a37a298a__sol0"
+  },
+  {
+   "row": 5223,
+   "task": "task_001392_3f2a56e0",
+   "trial": "task_001392_3f2a56e0__sol4"
+  },
+  {
+   "row": 4490,
+   "task": "task_000974_27230dc1",
+   "trial": "task_000974_27230dc1__sol5"
+  },
+  {
+   "row": 3844,
+   "task": "task_000821_44bf0c7e",
+   "trial": "task_000821_44bf0c7e__sol1"
+  },
+  {
+   "row": 2303,
+   "task": "task_000478_9c6a937b",
+   "trial": "task_000478_9c6a937b__sol5"
+  },
+  {
+   "row": 1535,
+   "task": "task_000345_e89356fd",
+   "trial": "task_000345_e89356fd__sol4"
+  },
+  {
+   "row": 3409,
+   "task": "task_000717_91dc1b24",
+   "trial": "task_000717_91dc1b24__sol7"
+  },
+  {
+   "row": 3317,
+   "task": "task_000690_2782352c",
+   "trial": "task_000690_2782352c__sol5"
+  },
+  {
+   "row": 1341,
+   "task": "task_000299_f8ea4958",
+   "trial": "task_000299_f8ea4958__sol5"
+  },
+  {
+   "row": 3698,
+   "task": "task_000790_aa4e64f9",
+   "trial": "task_000790_aa4e64f9__sol7"
+  },
+  {
+   "row": 4883,
+   "task": "task_001069_88f9e3a9",
+   "trial": "task_001069_88f9e3a9__sol5"
+  },
+  {
+   "row": 5520,
+   "task": "task_001775_33019016",
+   "trial": "task_001775_33019016__sol1"
+  },
+  {
+   "row": 5128,
+   "task": "task_001263_7e272272",
+   "trial": "task_001263_7e272272__sol0"
+  },
+  {
+   "row": 4571,
+   "task": "task_000999_cde0452b",
+   "trial": "task_000999_cde0452b__sol4"
+  },
+  {
+   "row": 5285,
+   "task": "task_001482_2ffbad70",
+   "trial": "task_001482_2ffbad70__sol6"
+  },
+  {
+   "row": 938,
+   "task": "task_000205_84e5cfde",
+   "trial": "task_000205_84e5cfde__sol4"
+  },
+  {
+   "row": 1634,
+   "task": "task_000360_74e7f18f",
+   "trial": "task_000360_74e7f18f__sol4"
+  },
+  {
+   "row": 5110,
+   "task": "task_001229_56925bcd",
+   "trial": "task_001229_56925bcd__sol2"
+  },
+  {
+   "row": 2553,
+   "task": "task_000533_8ce20507",
+   "trial": "task_000533_8ce20507__sol6"
+  },
+  {
+   "row": 2354,
+   "task": "task_000492_9ccc17e2",
+   "trial": "task_000492_9ccc17e2__sol2"
+  },
+  {
+   "row": 3882,
+   "task": "task_000827_91392210",
+   "trial": "task_000827_91392210__sol2"
+  },
+  {
+   "row": 5416,
+   "task": "task_001653_c4cafa73",
+   "trial": "task_001653_c4cafa73__sol7"
+  },
+  {
+   "row": 697,
+   "task": "task_000152_c0b1837c",
+   "trial": "task_000152_c0b1837c__sol5"
+  },
+  {
+   "row": 1578,
+   "task": "task_000349_a4d7cfa2",
+   "trial": "task_000349_a4d7cfa2__sol3"
+  },
+  {
+   "row": 4964,
+   "task": "task_001096_39d62796",
+   "trial": "task_001096_39d62796__sol0"
+  },
+  {
+   "row": 5041,
+   "task": "task_001178_1ee99ef9",
+   "trial": "task_001178_1ee99ef9__sol0"
+  },
+  {
+   "row": 1873,
+   "task": "task_000396_b363103e",
+   "trial": "task_000396_b363103e__sol7"
+  },
+  {
+   "row": 1607,
+   "task": "task_000355_0de70016",
+   "trial": "task_000355_0de70016__sol5"
+  },
+  {
+   "row": 3381,
+   "task": "task_000708_15717cf2",
+   "trial": "task_000708_15717cf2__sol5"
+  },
+  {
+   "row": 2540,
+   "task": "task_000530_972875c0",
+   "trial": "task_000530_972875c0__sol7"
+  },
+  {
+   "row": 1400,
+   "task": "task_000314_8308781a",
+   "trial": "task_000314_8308781a__sol2"
+  },
+  {
+   "row": 1491,
+   "task": "task_000336_bab2861b",
+   "trial": "task_000336_bab2861b__sol5"
+  },
+  {
+   "row": 211,
+   "task": "task_000047_e20408d5",
+   "trial": "task_000047_e20408d5__sol7"
+  },
+  {
+   "row": 2421,
+   "task": "task_000508_a5f0b74b",
+   "trial": "task_000508_a5f0b74b__sol0"
+  },
+  {
+   "row": 378,
+   "task": "task_000079_0e5200e7",
+   "trial": "task_000079_0e5200e7__sol5"
+  },
+  {
+   "row": 1651,
+   "task": "task_000362_82df7cbd",
+   "trial": "task_000362_82df7cbd__sol5"
+  },
+  {
+   "row": 1320,
+   "task": "task_000293_ade47dc4",
+   "trial": "task_000293_ade47dc4__sol5"
+  },
+  {
+   "row": 3291,
+   "task": "task_000686_4ef52aeb",
+   "trial": "task_000686_4ef52aeb__sol2"
+  },
+  {
+   "row": 5710,
+   "task": "task_002046_ec0e7a99",
+   "trial": "task_002046_ec0e7a99__sol3"
+  },
+  {
+   "row": 5289,
+   "task": "task_001493_b1f4584d",
+   "trial": "task_001493_b1f4584d__sol4"
+  },
+  {
+   "row": 5751,
+   "task": "task_002094_d9dbf3c5",
+   "trial": "task_002094_d9dbf3c5__sol1"
+  },
+  {
+   "row": 4912,
+   "task": "task_001080_cd690ec7",
+   "trial": "task_001080_cd690ec7__sol6"
+  },
+  {
+   "row": 3870,
+   "task": "task_000825_ac315244",
+   "trial": "task_000825_ac315244__sol6"
+  },
+  {
+   "row": 995,
+   "task": "task_000215_957a901d",
+   "trial": "task_000215_957a901d__sol6"
+  },
+  {
+   "row": 1864,
+   "task": "task_000395_54883ad7",
+   "trial": "task_000395_54883ad7__sol4"
+  },
+  {
+   "row": 5755,
+   "task": "task_002106_d65a4dda",
+   "trial": "task_002106_d65a4dda__sol5"
+  },
+  {
+   "row": 2952,
+   "task": "task_000622_bd5fe557",
+   "trial": "task_000622_bd5fe557__sol1"
+  },
+  {
+   "row": 3672,
+   "task": "task_000787_5970a9cb",
+   "trial": "task_000787_5970a9cb__sol5"
+  },
+  {
+   "row": 4902,
+   "task": "task_001077_c97ace05",
+   "trial": "task_001077_c97ace05__sol4"
+  },
+  {
+   "row": 51,
+   "task": "task_000008_360f148b",
+   "trial": "task_000008_360f148b__sol5"
+  },
+  {
+   "row": 434,
+   "task": "task_000089_8d953d6d",
+   "trial": "task_000089_8d953d6d__sol0"
+  },
+  {
+   "row": 88,
+   "task": "task_000014_d0150062",
+   "trial": "task_000014_d0150062__sol6"
+  },
+  {
+   "row": 2856,
+   "task": "task_000604_e7574b6e",
+   "trial": "task_000604_e7574b6e__sol5"
+  },
+  {
+   "row": 2112,
+   "task": "task_000446_f2011c7a",
+   "trial": "task_000446_f2011c7a__sol3"
+  },
+  {
+   "row": 368,
+   "task": "task_000078_20f2b803",
+   "trial": "task_000078_20f2b803__sol6"
+  },
+  {
+   "row": 575,
+   "task": "task_000120_0d659c06",
+   "trial": "task_000120_0d659c06__sol0"
+  },
+  {
+   "row": 2611,
+   "task": "task_000544_60ecbb27",
+   "trial": "task_000544_60ecbb27__sol7"
+  },
+  {
+   "row": 789,
+   "task": "task_000174_e123c64a",
+   "trial": "task_000174_e123c64a__sol2"
+  },
+  {
+   "row": 1688,
+   "task": "task_000370_da5821ec",
+   "trial": "task_000370_da5821ec__sol6"
+  },
+  {
+   "row": 433,
+   "task": "task_000089_071b30cf",
+   "trial": "task_000089_071b30cf__sol6"
+  },
+  {
+   "row": 481,
+   "task": "task_000098_adae4f52",
+   "trial": "task_000098_adae4f52__sol5"
+  },
+  {
+   "row": 5676,
+   "task": "task_002000_80ccf4f4",
+   "trial": "task_002000_80ccf4f4__sol1"
+  },
+  {
+   "row": 5085,
+   "task": "task_001205_87c66c1a",
+   "trial": "task_001205_87c66c1a__sol5"
+  },
+  {
+   "row": 5019,
+   "task": "task_001159_04da2274",
+   "trial": "task_001159_04da2274__sol2"
+  },
+  {
+   "row": 5474,
+   "task": "task_001732_89f69207",
+   "trial": "task_001732_89f69207__sol6"
+  },
+  {
+   "row": 2563,
+   "task": "task_000535_ed7be797",
+   "trial": "task_000535_ed7be797__sol4"
+  },
+  {
+   "row": 5292,
+   "task": "task_001497_0d89efa6",
+   "trial": "task_001497_0d89efa6__sol4"
+  },
+  {
+   "row": 2521,
+   "task": "task_000528_b40adf9a",
+   "trial": "task_000528_b40adf9a__sol2"
+  },
+  {
+   "row": 5364,
+   "task": "task_001597_d063c919",
+   "trial": "task_001597_d063c919__sol3"
+  },
+  {
+   "row": 3401,
+   "task": "task_000715_c996aaf5",
+   "trial": "task_000715_c996aaf5__sol0"
+  },
+  {
+   "row": 2871,
+   "task": "task_000607_07157109",
+   "trial": "task_000607_07157109__sol5"
+  },
+  {
+   "row": 2686,
+   "task": "task_000561_94c9ae51",
+   "trial": "task_000561_94c9ae51__sol1"
+  },
+  {
+   "row": 3461,
+   "task": "task_000736_dfb6da2b",
+   "trial": "task_000736_dfb6da2b__sol2"
+  },
+  {
+   "row": 4188,
+   "task": "task_000903_7604c91e",
+   "trial": "task_000903_7604c91e__sol1"
+  },
+  {
+   "row": 663,
+   "task": "task_000144_84fb5e6e",
+   "trial": "task_000144_84fb5e6e__sol3"
+  },
+  {
+   "row": 1717,
+   "task": "task_000375_88b2c8f5",
+   "trial": "task_000375_88b2c8f5__sol2"
+  },
+  {
+   "row": 5723,
+   "task": "task_002067_eed9cb36",
+   "trial": "task_002067_eed9cb36__sol3"
+  },
+  {
+   "row": 3325,
+   "task": "task_000691_873c4080",
+   "trial": "task_000691_873c4080__sol2"
+  },
+  {
+   "row": 221,
+   "task": "task_000051_92c6929b",
+   "trial": "task_000051_92c6929b__sol4"
+  },
+  {
+   "row": 658,
+   "task": "task_000141_b104ac78",
+   "trial": "task_000141_b104ac78__sol3"
+  },
+  {
+   "row": 4664,
+   "task": "task_001016_2ec26d6d",
+   "trial": "task_001016_2ec26d6d__sol6"
+  },
+  {
+   "row": 3078,
+   "task": "task_000646_cf7dd9b5",
+   "trial": "task_000646_cf7dd9b5__sol4"
+  },
+  {
+   "row": 3432,
+   "task": "task_000722_13194d5f",
+   "trial": "task_000722_13194d5f__sol7"
+  },
+  {
+   "row": 4899,
+   "task": "task_001077_73b65a39",
+   "trial": "task_001077_73b65a39__sol7"
+  },
+  {
+   "row": 4227,
+   "task": "task_000911_51bf7326",
+   "trial": "task_000911_51bf7326__sol7"
+  },
+  {
+   "row": 2559,
+   "task": "task_000534_c8768f6f",
+   "trial": "task_000534_c8768f6f__sol6"
+  },
+  {
+   "row": 3439,
+   "task": "task_000730_b60334fb",
+   "trial": "task_000730_b60334fb__sol0"
+  },
+  {
+   "row": 67,
+   "task": "task_000010_644ab1c2",
+   "trial": "task_000010_644ab1c2__sol4"
+  },
+  {
+   "row": 4655,
+   "task": "task_001015_6c3ac118",
+   "trial": "task_001015_6c3ac118__sol4"
+  },
+  {
+   "row": 2034,
+   "task": "task_000428_13f1fcac",
+   "trial": "task_000428_13f1fcac__sol1"
+  },
+  {
+   "row": 5130,
+   "task": "task_001264_9f4ca84a",
+   "trial": "task_001264_9f4ca84a__sol6"
+  },
+  {
+   "row": 670,
+   "task": "task_000147_f778ebb0",
+   "trial": "task_000147_f778ebb0__sol6"
+  },
+  {
+   "row": 4466,
+   "task": "task_000968_13216e12",
+   "trial": "task_000968_13216e12__sol2"
+  },
+  {
+   "row": 4986,
+   "task": "task_001117_45cc5b85",
+   "trial": "task_001117_45cc5b85__sol3"
+  },
+  {
+   "row": 4251,
+   "task": "task_000919_19339ca3",
+   "trial": "task_000919_19339ca3__sol2"
+  },
+  {
+   "row": 4954,
+   "task": "task_001093_8de69ff5",
+   "trial": "task_001093_8de69ff5__sol4"
+  },
+  {
+   "row": 4733,
+   "task": "task_001031_a8f0eb37",
+   "trial": "task_001031_a8f0eb37__sol4"
+  },
+  {
+   "row": 3135,
+   "task": "task_000653_2f4a50fb",
+   "trial": "task_000653_2f4a50fb__sol5"
+  },
+  {
+   "row": 403,
+   "task": "task_000084_484ec526",
+   "trial": "task_000084_484ec526__sol5"
+  },
+  {
+   "row": 618,
+   "task": "task_000131_2e2dd579",
+   "trial": "task_000131_2e2dd579__sol6"
+  },
+  {
+   "row": 861,
+   "task": "task_000190_bb678019",
+   "trial": "task_000190_bb678019__sol7"
+  },
+  {
+   "row": 5414,
+   "task": "task_001642_0ae7ac28",
+   "trial": "task_001642_0ae7ac28__sol7"
+  },
+  {
+   "row": 205,
+   "task": "task_000046_aa8251e3",
+   "trial": "task_000046_aa8251e3__sol6"
+  },
+  {
+   "row": 1114,
+   "task": "task_000249_8aeadf77",
+   "trial": "task_000249_8aeadf77__sol7"
+  },
+  {
+   "row": 5293,
+   "task": "task_001498_df8254c9",
+   "trial": "task_001498_df8254c9__sol3"
+  },
+  {
+   "row": 5573,
+   "task": "task_001854_d4d2b255",
+   "trial": "task_001854_d4d2b255__sol0"
+  },
+  {
+   "row": 5357,
+   "task": "task_001595_b7270de1",
+   "trial": "task_001595_b7270de1__sol2"
+  },
+  {
+   "row": 1141,
+   "task": "task_000258_5790c3e9",
+   "trial": "task_000258_5790c3e9__sol2"
+  },
+  {
+   "row": 2198,
+   "task": "task_000459_830953a4",
+   "trial": "task_000459_830953a4__sol5"
+  },
+  {
+   "row": 3236,
+   "task": "task_000674_48cb3554",
+   "trial": "task_000674_48cb3554__sol3"
+  },
+  {
+   "row": 4641,
+   "task": "task_001013_6300853f",
+   "trial": "task_001013_6300853f__sol4"
+  },
+  {
+   "row": 5180,
+   "task": "task_001345_43973a6e",
+   "trial": "task_001345_43973a6e__sol4"
+  },
+  {
+   "row": 2823,
+   "task": "task_000595_e959cfb3",
+   "trial": "task_000595_e959cfb3__sol5"
+  },
+  {
+   "row": 4815,
+   "task": "task_001053_80e20dd2",
+   "trial": "task_001053_80e20dd2__sol7"
+  },
+  {
+   "row": 3142,
+   "task": "task_000653_c2031c74",
+   "trial": "task_000653_c2031c74__sol7"
+  },
+  {
+   "row": 4096,
+   "task": "task_000881_5d526d0d",
+   "trial": "task_000881_5d526d0d__sol3"
+  },
+  {
+   "row": 1394,
+   "task": "task_000313_1dce9844",
+   "trial": "task_000313_1dce9844__sol5"
+  },
+  {
+   "row": 681,
+   "task": "task_000150_839696a2",
+   "trial": "task_000150_839696a2__sol2"
+  },
+  {
+   "row": 4729,
+   "task": "task_001030_cc648286",
+   "trial": "task_001030_cc648286__sol4"
+  },
+  {
+   "row": 5550,
+   "task": "task_001806_30993593",
+   "trial": "task_001806_30993593__sol7"
+  },
+  {
+   "row": 1745,
+   "task": "task_000379_3870e8c4",
+   "trial": "task_000379_3870e8c4__sol3"
+  },
+  {
+   "row": 4843,
+   "task": "task_001060_a18505ce",
+   "trial": "task_001060_a18505ce__sol4"
+  },
+  {
+   "row": 5531,
+   "task": "task_001792_2366abfa",
+   "trial": "task_001792_2366abfa__sol1"
+  },
+  {
+   "row": 5641,
+   "task": "task_001951_73e27ca4",
+   "trial": "task_001951_73e27ca4__sol6"
+  },
+  {
+   "row": 5299,
+   "task": "task_001499_3c8109bb",
+   "trial": "task_001499_3c8109bb__sol6"
+  },
+  {
+   "row": 4416,
+   "task": "task_000956_7e92337f",
+   "trial": "task_000956_7e92337f__sol5"
+  },
+  {
+   "row": 2774,
+   "task": "task_000576_32fe3e1b",
+   "trial": "task_000576_32fe3e1b__sol3"
+  },
+  {
+   "row": 2404,
+   "task": "task_000504_71ff0478",
+   "trial": "task_000504_71ff0478__sol2"
+  },
+  {
+   "row": 5511,
+   "task": "task_001772_969a8471",
+   "trial": "task_001772_969a8471__sol1"
+  },
+  {
+   "row": 2529,
+   "task": "task_000529_05833b7b",
+   "trial": "task_000529_05833b7b__sol3"
+  },
+  {
+   "row": 839,
+   "task": "task_000188_256896d6",
+   "trial": "task_000188_256896d6__sol1"
+  },
+  {
+   "row": 4810,
+   "task": "task_001052_3a5d5e89",
+   "trial": "task_001052_3a5d5e89__sol5"
+  },
+  {
+   "row": 3764,
+   "task": "task_000805_4a352a69",
+   "trial": "task_000805_4a352a69__sol1"
+  },
+  {
+   "row": 5052,
+   "task": "task_001180_692a2489",
+   "trial": "task_001180_692a2489__sol5"
+  },
+  {
+   "row": 3248,
+   "task": "task_000680_927f686f",
+   "trial": "task_000680_927f686f__sol4"
+  },
+  {
+   "row": 5373,
+   "task": "task_001600_22bb700f",
+   "trial": "task_001600_22bb700f__sol4"
+  },
+  {
+   "row": 236,
+   "task": "task_000054_70a24be2",
+   "trial": "task_000054_70a24be2__sol3"
+  },
+  {
+   "row": 285,
+   "task": "task_000061_59de805f",
+   "trial": "task_000061_59de805f__sol4"
+  },
+  {
+   "row": 872,
+   "task": "task_000192_85b778a1",
+   "trial": "task_000192_85b778a1__sol2"
+  },
+  {
+   "row": 736,
+   "task": "task_000164_fc4dfc4e",
+   "trial": "task_000164_fc4dfc4e__sol1"
+  },
+  {
+   "row": 5137,
+   "task": "task_001281_922ff9be",
+   "trial": "task_001281_922ff9be__sol4"
+  },
+  {
+   "row": 5735,
+   "task": "task_002078_bed75f3d",
+   "trial": "task_002078_bed75f3d__sol2"
+  },
+  {
+   "row": 3053,
+   "task": "task_000644_2631a102",
+   "trial": "task_000644_2631a102__sol1"
+  },
+  {
+   "row": 418,
+   "task": "task_000087_befbf7a2",
+   "trial": "task_000087_befbf7a2__sol5"
+  },
+  {
+   "row": 1389,
+   "task": "task_000312_453b7fb1",
+   "trial": "task_000312_453b7fb1__sol3"
+  },
+  {
+   "row": 2092,
+   "task": "task_000439_736856c1",
+   "trial": "task_000439_736856c1__sol1"
+  },
+  {
+   "row": 158,
+   "task": "task_000034_233693e1",
+   "trial": "task_000034_233693e1__sol0"
+  },
+  {
+   "row": 3107,
+   "task": "task_000650_d1abd21d",
+   "trial": "task_000650_d1abd21d__sol6"
+  },
+  {
+   "row": 4548,
+   "task": "task_000994_32524d5a",
+   "trial": "task_000994_32524d5a__sol2"
+  },
+  {
+   "row": 678,
+   "task": "task_000148_72d28f6f",
+   "trial": "task_000148_72d28f6f__sol7"
+  },
+  {
+   "row": 2415,
+   "task": "task_000507_30f952ae",
+   "trial": "task_000507_30f952ae__sol1"
+  },
+  {
+   "row": 4467,
+   "task": "task_000971_ce01c8e8",
+   "trial": "task_000971_ce01c8e8__sol6"
+  },
+  {
+   "row": 1640,
+   "task": "task_000361_b2981f3c",
+   "trial": "task_000361_b2981f3c__sol0"
+  },
+  {
+   "row": 2389,
+   "task": "task_000499_1b3cb323",
+   "trial": "task_000499_1b3cb323__sol5"
+  },
+  {
+   "row": 5073,
+   "task": "task_001194_12bfe459",
+   "trial": "task_001194_12bfe459__sol5"
+  },
+  {
+   "row": 781,
+   "task": "task_000172_138b4eda",
+   "trial": "task_000172_138b4eda__sol6"
+  },
+  {
+   "row": 3520,
+   "task": "task_000747_424c178b",
+   "trial": "task_000747_424c178b__sol0"
+  },
+  {
+   "row": 5492,
+   "task": "task_001758_93062709",
+   "trial": "task_001758_93062709__sol2"
+  },
+  {
+   "row": 4850,
+   "task": "task_001061_b912d7f6",
+   "trial": "task_001061_b912d7f6__sol0"
+  },
+  {
+   "row": 2573,
+   "task": "task_000538_d119cf36",
+   "trial": "task_000538_d119cf36__sol2"
+  },
+  {
+   "row": 3725,
+   "task": "task_000797_4e6f8f61",
+   "trial": "task_000797_4e6f8f61__sol4"
+  },
+  {
+   "row": 3665,
+   "task": "task_000786_719ce9b6",
+   "trial": "task_000786_719ce9b6__sol0"
+  },
+  {
+   "row": 2591,
+   "task": "task_000540_d3ace1a0",
+   "trial": "task_000540_d3ace1a0__sol4"
+  },
+  {
+   "row": 5715,
+   "task": "task_002064_074dcdb9",
+   "trial": "task_002064_074dcdb9__sol3"
+  },
+  {
+   "row": 877,
+   "task": "task_000193_129a7599",
+   "trial": "task_000193_129a7599__sol7"
+  },
+  {
+   "row": 498,
+   "task": "task_000103_8f532a21",
+   "trial": "task_000103_8f532a21__sol2"
+  },
+  {
+   "row": 5384,
+   "task": "task_001604_ebb7d6f3",
+   "trial": "task_001604_ebb7d6f3__sol7"
+  },
+  {
+   "row": 5463,
+   "task": "task_001722_c69123ec",
+   "trial": "task_001722_c69123ec__sol5"
+  },
+  {
+   "row": 5484,
+   "task": "task_001748_3305aa90",
+   "trial": "task_001748_3305aa90__sol4"
+  },
+  {
+   "row": 5763,
+   "task": "task_002133_c56a8a97",
+   "trial": "task_002133_c56a8a97__sol3"
+  },
+  {
+   "row": 3190,
+   "task": "task_000665_70a5b0b9",
+   "trial": "task_000665_70a5b0b9__sol7"
+  },
+  {
+   "row": 1613,
+   "task": "task_000356_50ae5509",
+   "trial": "task_000356_50ae5509__sol3"
+  },
+  {
+   "row": 1013,
+   "task": "task_000218_0e101ab0",
+   "trial": "task_000218_0e101ab0__sol6"
+  },
+  {
+   "row": 4775,
+   "task": "task_001042_d02733b9",
+   "trial": "task_001042_d02733b9__sol6"
+  },
+  {
+   "row": 3303,
+   "task": "task_000687_bdb505af",
+   "trial": "task_000687_bdb505af__sol4"
+  },
+  {
+   "row": 4326,
+   "task": "task_000938_69cc462e",
+   "trial": "task_000938_69cc462e__sol6"
+  },
+  {
+   "row": 2366,
+   "task": "task_000495_a52b9bfa",
+   "trial": "task_000495_a52b9bfa__sol2"
+  },
+  {
+   "row": 5336,
+   "task": "task_001566_9fab8451",
+   "trial": "task_001566_9fab8451__sol1"
+  },
+  {
+   "row": 828,
+   "task": "task_000184_0f24ac14",
+   "trial": "task_000184_0f24ac14__sol7"
+  },
+  {
+   "row": 1255,
+   "task": "task_000280_d9058fe0",
+   "trial": "task_000280_d9058fe0__sol3"
+  },
+  {
+   "row": 4126,
+   "task": "task_000887_f5c2143b",
+   "trial": "task_000887_f5c2143b__sol7"
+  },
+  {
+   "row": 4771,
+   "task": "task_001041_0c315641",
+   "trial": "task_001041_0c315641__sol3"
+  },
+  {
+   "row": 2090,
+   "task": "task_000438_a22300ef",
+   "trial": "task_000438_a22300ef__sol7"
+  },
+  {
+   "row": 5178,
+   "task": "task_001342_455f985b",
+   "trial": "task_001342_455f985b__sol6"
+  },
+  {
+   "row": 4249,
+   "task": "task_000918_cd749fcf",
+   "trial": "task_000918_cd749fcf__sol2"
+  },
+  {
+   "row": 4922,
+   "task": "task_001086_b8afa88c",
+   "trial": "task_001086_b8afa88c__sol0"
+  },
+  {
+   "row": 2360,
+   "task": "task_000493_3241bffc",
+   "trial": "task_000493_3241bffc__sol2"
+  },
+  {
+   "row": 217,
+   "task": "task_000049_2af22d36",
+   "trial": "task_000049_2af22d36__sol6"
+  },
+  {
+   "row": 2902,
+   "task": "task_000613_aabf09c4",
+   "trial": "task_000613_aabf09c4__sol5"
+  },
+  {
+   "row": 1959,
+   "task": "task_000411_8bf7515d",
+   "trial": "task_000411_8bf7515d__sol1"
+  },
+  {
+   "row": 5306,
+   "task": "task_001504_31314431",
+   "trial": "task_001504_31314431__sol3"
+  },
+  {
+   "row": 628,
+   "task": "task_000134_44e1c569",
+   "trial": "task_000134_44e1c569__sol0"
+  },
+  {
+   "row": 854,
+   "task": "task_000189_4ab6b0f0",
+   "trial": "task_000189_4ab6b0f0__sol7"
+  },
+  {
+   "row": 5316,
+   "task": "task_001510_15701f98",
+   "trial": "task_001510_15701f98__sol7"
+  },
+  {
+   "row": 1195,
+   "task": "task_000270_45b2aec9",
+   "trial": "task_000270_45b2aec9__sol6"
+  },
+  {
+   "row": 1373,
+   "task": "task_000310_b56a948b",
+   "trial": "task_000310_b56a948b__sol6"
+  },
+  {
+   "row": 2269,
+   "task": "task_000473_b43131d6",
+   "trial": "task_000473_b43131d6__sol2"
+  },
+  {
+   "row": 1437,
+   "task": "task_000322_6eac09ce",
+   "trial": "task_000322_6eac09ce__sol2"
+  },
+  {
+   "row": 1802,
+   "task": "task_000388_fe104bd0",
+   "trial": "task_000388_fe104bd0__sol6"
+  },
+  {
+   "row": 3275,
+   "task": "task_000684_49351a8a",
+   "trial": "task_000684_49351a8a__sol0"
+  },
+  {
+   "row": 315,
+   "task": "task_000067_9c406587",
+   "trial": "task_000067_9c406587__sol0"
+  },
+  {
+   "row": 4143,
+   "task": "task_000893_54cd8bb4",
+   "trial": "task_000893_54cd8bb4__sol4"
+  },
+  {
+   "row": 54,
+   "task": "task_000008_bebb3084",
+   "trial": "task_000008_bebb3084__sol2"
+  },
+  {
+   "row": 1707,
+   "task": "task_000373_d2474462",
+   "trial": "task_000373_d2474462__sol1"
+  },
+  {
+   "row": 2583,
+   "task": "task_000539_a9b777f6",
+   "trial": "task_000539_a9b777f6__sol4"
+  },
+  {
+   "row": 151,
+   "task": "task_000031_8ebeba5e",
+   "trial": "task_000031_8ebeba5e__sol3"
+  },
+  {
+   "row": 3895,
+   "task": "task_000832_d0bd50e7",
+   "trial": "task_000832_d0bd50e7__sol2"
+  },
+  {
+   "row": 1870,
+   "task": "task_000395_7d722152",
+   "trial": "task_000395_7d722152__sol5"
+  },
+  {
+   "row": 3797,
+   "task": "task_000811_cd3d7d0d",
+   "trial": "task_000811_cd3d7d0d__sol7"
+  },
+  {
+   "row": 4263,
+   "task": "task_000921_9b399496",
+   "trial": "task_000921_9b399496__sol7"
+  },
+  {
+   "row": 4563,
+   "task": "task_000996_24325641",
+   "trial": "task_000996_24325641__sol6"
+  },
+  {
+   "row": 5782,
+   "task": "task_002152_e1bffa1c",
+   "trial": "task_002152_e1bffa1c__sol4"
+  },
+  {
+   "row": 1483,
+   "task": "task_000335_50eb979c",
+   "trial": "task_000335_50eb979c__sol3"
+  },
+  {
+   "row": 675,
+   "task": "task_000148_72446a8b",
+   "trial": "task_000148_72446a8b__sol7"
+  },
+  {
+   "row": 4770,
+   "task": "task_001040_db418c9c",
+   "trial": "task_001040_db418c9c__sol6"
+  },
+  {
+   "row": 2503,
+   "task": "task_000523_6d98798a",
+   "trial": "task_000523_6d98798a__sol6"
+  },
+  {
+   "row": 1246,
+   "task": "task_000277_d446ca46",
+   "trial": "task_000277_d446ca46__sol3"
+  },
+  {
+   "row": 1914,
+   "task": "task_000403_6bd08a02",
+   "trial": "task_000403_6bd08a02__sol5"
+  },
+  {
+   "row": 4435,
+   "task": "task_000962_9f578fde",
+   "trial": "task_000962_9f578fde__sol1"
+  },
+  {
+   "row": 5290,
+   "task": "task_001495_88230999",
+   "trial": "task_001495_88230999__sol0"
+  },
+  {
+   "row": 2805,
+   "task": "task_000592_b2574697",
+   "trial": "task_000592_b2574697__sol0"
+  },
+  {
+   "row": 4217,
+   "task": "task_000910_f8c823ba",
+   "trial": "task_000910_f8c823ba__sol3"
+  },
+  {
+   "row": 4874,
+   "task": "task_001068_6b325a59",
+   "trial": "task_001068_6b325a59__sol2"
+  },
+  {
+   "row": 4613,
+   "task": "task_001008_dd632927",
+   "trial": "task_001008_dd632927__sol7"
+  },
+  {
+   "row": 5242,
+   "task": "task_001427_ca995888",
+   "trial": "task_001427_ca995888__sol5"
+  },
+  {
+   "row": 5791,
+   "task": "task_002175_a9a235b2",
+   "trial": "task_002175_a9a235b2__sol2"
+  },
+  {
+   "row": 978,
+   "task": "task_000211_ed45aa41",
+   "trial": "task_000211_ed45aa41__sol7"
+  },
+  {
+   "row": 3589,
+   "task": "task_000765_ff63f6e9",
+   "trial": "task_000765_ff63f6e9__sol4"
+  },
+  {
+   "row": 4255,
+   "task": "task_000921_54947e51",
+   "trial": "task_000921_54947e51__sol3"
+  },
+  {
+   "row": 3061,
+   "task": "task_000645_667766f4",
+   "trial": "task_000645_667766f4__sol2"
+  },
+  {
+   "row": 63,
+   "task": "task_000009_7a3d643e",
+   "trial": "task_000009_7a3d643e__sol3"
+  },
+  {
+   "row": 1595,
+   "task": "task_000353_b85ddf63",
+   "trial": "task_000353_b85ddf63__sol3"
+  },
+  {
+   "row": 3019,
+   "task": "task_000638_fb594e6c",
+   "trial": "task_000638_fb594e6c__sol3"
+  },
+  {
+   "row": 1589,
+   "task": "task_000352_597195ff",
+   "trial": "task_000352_597195ff__sol3"
+  },
+  {
+   "row": 5647,
+   "task": "task_001953_b20addb3",
+   "trial": "task_001953_b20addb3__sol6"
+  },
+  {
+   "row": 5544,
+   "task": "task_001800_2ac2ebd3",
+   "trial": "task_001800_2ac2ebd3__sol7"
+  },
+  {
+   "row": 884,
+   "task": "task_000195_518e07d7",
+   "trial": "task_000195_518e07d7__sol2"
+  },
+  {
+   "row": 3875,
+   "task": "task_000826_493673da",
+   "trial": "task_000826_493673da__sol3"
+  },
+  {
+   "row": 3279,
+   "task": "task_000685_646c4ca7",
+   "trial": "task_000685_646c4ca7__sol3"
+  },
+  {
+   "row": 1504,
+   "task": "task_000340_8b6bfdd9",
+   "trial": "task_000340_8b6bfdd9__sol3"
+  },
+  {
+   "row": 2475,
+   "task": "task_000520_485d8a64",
+   "trial": "task_000520_485d8a64__sol0"
+  },
+  {
+   "row": 5696,
+   "task": "task_002037_7c1d2d7d",
+   "trial": "task_002037_7c1d2d7d__sol0"
+  },
+  {
+   "row": 519,
+   "task": "task_000107_0791ce1f",
+   "trial": "task_000107_0791ce1f__sol6"
+  },
+  {
+   "row": 5205,
+   "task": "task_001385_9097ef5e",
+   "trial": "task_001385_9097ef5e__sol3"
+  },
+  {
+   "row": 1060,
+   "task": "task_000231_55a13afc",
+   "trial": "task_000231_55a13afc__sol2"
+  },
+  {
+   "row": 1121,
+   "task": "task_000250_b003ba66",
+   "trial": "task_000250_b003ba66__sol6"
+  },
+  {
+   "row": 3745,
+   "task": "task_000799_007eac9e",
+   "trial": "task_000799_007eac9e__sol6"
+  },
+  {
+   "row": 5107,
+   "task": "task_001225_c67f2f67",
+   "trial": "task_001225_c67f2f67__sol2"
+  },
+  {
+   "row": 3473,
+   "task": "task_000737_e692349c",
+   "trial": "task_000737_e692349c__sol0"
+  },
+  {
+   "row": 1532,
+   "task": "task_000344_e265c898",
+   "trial": "task_000344_e265c898__sol7"
+  },
+  {
+   "row": 910,
+   "task": "task_000200_f0dc5370",
+   "trial": "task_000200_f0dc5370__sol6"
+  },
+  {
+   "row": 2850,
+   "task": "task_000602_05278ff1",
+   "trial": "task_000602_05278ff1__sol4"
+  },
+  {
+   "row": 2436,
+   "task": "task_000511_78a8fa0d",
+   "trial": "task_000511_78a8fa0d__sol4"
+  },
+  {
+   "row": 2330,
+   "task": "task_000482_7003a440",
+   "trial": "task_000482_7003a440__sol1"
+  },
+  {
+   "row": 1853,
+   "task": "task_000394_da4bcc40",
+   "trial": "task_000394_da4bcc40__sol1"
+  },
+  {
+   "row": 370,
+   "task": "task_000078_86bd761d",
+   "trial": "task_000078_86bd761d__sol2"
+  },
+  {
+   "row": 2074,
+   "task": "task_000435_b4a16843",
+   "trial": "task_000435_b4a16843__sol3"
+  },
+  {
+   "row": 287,
+   "task": "task_000061_5cdf51e1",
+   "trial": "task_000061_5cdf51e1__sol2"
+  },
+  {
+   "row": 4897,
+   "task": "task_001076_88f622b2",
+   "trial": "task_001076_88f622b2__sol4"
+  },
+  {
+   "row": 1887,
+   "task": "task_000398_5fa6f65a",
+   "trial": "task_000398_5fa6f65a__sol5"
+  },
+  {
+   "row": 1024,
+   "task": "task_000219_a79920d4",
+   "trial": "task_000219_a79920d4__sol6"
+  },
+  {
+   "row": 2921,
+   "task": "task_000615_bfeb8113",
+   "trial": "task_000615_bfeb8113__sol7"
+  },
+  {
+   "row": 4450,
+   "task": "task_000964_8cff954a",
+   "trial": "task_000964_8cff954a__sol5"
+  },
+  {
+   "row": 4193,
+   "task": "task_000904_a1e8ea15",
+   "trial": "task_000904_a1e8ea15__sol1"
+  },
+  {
+   "row": 630,
+   "task": "task_000135_c0cea148",
+   "trial": "task_000135_c0cea148__sol4"
+  },
+  {
+   "row": 2864,
+   "task": "task_000606_5707f345",
+   "trial": "task_000606_5707f345__sol5"
+  },
+  {
+   "row": 592,
+   "task": "task_000123_76177835",
+   "trial": "task_000123_76177835__sol4"
+  },
+  {
+   "row": 1426,
+   "task": "task_000317_a619c98a",
+   "trial": "task_000317_a619c98a__sol4"
+  },
+  {
+   "row": 4917,
+   "task": "task_001084_b536ef11",
+   "trial": "task_001084_b536ef11__sol4"
+  },
+  {
+   "row": 4185,
+   "task": "task_000899_b2abf537",
+   "trial": "task_000899_b2abf537__sol5"
+  },
+  {
+   "row": 1462,
+   "task": "task_000330_a2496857",
+   "trial": "task_000330_a2496857__sol5"
+  },
+  {
+   "row": 453,
+   "task": "task_000094_6cc3abdb",
+   "trial": "task_000094_6cc3abdb__sol3"
+  },
+  {
+   "row": 4106,
+   "task": "task_000883_db61809e",
+   "trial": "task_000883_db61809e__sol0"
+  },
+  {
+   "row": 226,
+   "task": "task_000052_59688210",
+   "trial": "task_000052_59688210__sol1"
+  },
+  {
+   "row": 3563,
+   "task": "task_000758_92ca434c",
+   "trial": "task_000758_92ca434c__sol0"
+  },
+  {
+   "row": 3219,
+   "task": "task_000671_5d08e92a",
+   "trial": "task_000671_5d08e92a__sol5"
+  },
+  {
+   "row": 4156,
+   "task": "task_000895_81fefdfb",
+   "trial": "task_000895_81fefdfb__sol5"
+  },
+  {
+   "row": 2010,
+   "task": "task_000423_f9569b3b",
+   "trial": "task_000423_f9569b3b__sol2"
+  },
+  {
+   "row": 5708,
+   "task": "task_002044_5a0e454f",
+   "trial": "task_002044_5a0e454f__sol7"
+  },
+  {
+   "row": 3500,
+   "task": "task_000744_73eaa2ac",
+   "trial": "task_000744_73eaa2ac__sol2"
+  },
+  {
+   "row": 2100,
+   "task": "task_000441_f7ab5758",
+   "trial": "task_000441_f7ab5758__sol1"
+  },
+  {
+   "row": 5319,
+   "task": "task_001515_eed714e6",
+   "trial": "task_001515_eed714e6__sol3"
+  },
+  {
+   "row": 4294,
+   "task": "task_000926_237ed82a",
+   "trial": "task_000926_237ed82a__sol7"
+  },
+  {
+   "row": 2595,
+   "task": "task_000541_cd2f76cc",
+   "trial": "task_000541_cd2f76cc__sol2"
+  },
+  {
+   "row": 4141,
+   "task": "task_000892_41208671",
+   "trial": "task_000892_41208671__sol5"
+  },
+  {
+   "row": 2164,
+   "task": "task_000454_bf241096",
+   "trial": "task_000454_bf241096__sol2"
+  },
+  {
+   "row": 1657,
+   "task": "task_000363_802db23c",
+   "trial": "task_000363_802db23c__sol5"
+  },
+  {
+   "row": 3087,
+   "task": "task_000648_23158d2d",
+   "trial": "task_000648_23158d2d__sol2"
+  },
+  {
+   "row": 5592,
+   "task": "task_001878_866a181f",
+   "trial": "task_001878_866a181f__sol4"
+  },
+  {
+   "row": 962,
+   "task": "task_000208_61f37cc3",
+   "trial": "task_000208_61f37cc3__sol7"
+  },
+  {
+   "row": 4328,
+   "task": "task_000939_1592be48",
+   "trial": "task_000939_1592be48__sol4"
+  },
+  {
+   "row": 2706,
+   "task": "task_000565_65837e41",
+   "trial": "task_000565_65837e41__sol6"
+  },
+  {
+   "row": 887,
+   "task": "task_000195_8c49f546",
+   "trial": "task_000195_8c49f546__sol5"
+  },
+  {
+   "row": 97,
+   "task": "task_000016_c3f3ea8d",
+   "trial": "task_000016_c3f3ea8d__sol7"
+  },
+  {
+   "row": 4756,
+   "task": "task_001035_5a64a9e8",
+   "trial": "task_001035_5a64a9e8__sol3"
+  },
+  {
+   "row": 3437,
+   "task": "task_000725_7e8d8edc",
+   "trial": "task_000725_7e8d8edc__sol6"
+  },
+  {
+   "row": 4463,
+   "task": "task_000966_c96b0d0d",
+   "trial": "task_000966_c96b0d0d__sol4"
+  },
+  {
+   "row": 2892,
+   "task": "task_000612_4d66a470",
+   "trial": "task_000612_4d66a470__sol0"
+  },
+  {
+   "row": 640,
+   "task": "task_000137_1e1303bd",
+   "trial": "task_000137_1e1303bd__sol7"
+  },
+  {
+   "row": 2119,
+   "task": "task_000447_3d85bfd9",
+   "trial": "task_000447_3d85bfd9__sol6"
+  },
+  {
+   "row": 3920,
+   "task": "task_000838_07a63bab",
+   "trial": "task_000838_07a63bab__sol4"
+  },
+  {
+   "row": 3311,
+   "task": "task_000688_b9c2655b",
+   "trial": "task_000688_b9c2655b__sol6"
+  },
+  {
+   "row": 794,
+   "task": "task_000176_d6add212",
+   "trial": "task_000176_d6add212__sol0"
+  },
+  {
+   "row": 5488,
+   "task": "task_001757_7a5a126a",
+   "trial": "task_001757_7a5a126a__sol2"
+  },
+  {
+   "row": 5102,
+   "task": "task_001219_cb2c7ab2",
+   "trial": "task_001219_cb2c7ab2__sol5"
+  },
+  {
+   "row": 5774,
+   "task": "task_002145_a2ecf232",
+   "trial": "task_002145_a2ecf232__sol0"
+  },
+  {
+   "row": 5192,
+   "task": "task_001366_4ad21ce1",
+   "trial": "task_001366_4ad21ce1__sol7"
+  },
+  {
+   "row": 4394,
+   "task": "task_000951_92827a26",
+   "trial": "task_000951_92827a26__sol3"
+  },
+  {
+   "row": 2512,
+   "task": "task_000526_8ffa111a",
+   "trial": "task_000526_8ffa111a__sol1"
+  },
+  {
+   "row": 2470,
+   "task": "task_000518_f74b58b6",
+   "trial": "task_000518_f74b58b6__sol0"
+  },
+  {
+   "row": 3128,
+   "task": "task_000652_7232774f",
+   "trial": "task_000652_7232774f__sol6"
+  },
+  {
+   "row": 2024,
+   "task": "task_000424_58a90f21",
+   "trial": "task_000424_58a90f21__sol3"
+  },
+  {
+   "row": 272,
+   "task": "task_000059_e4b842f5",
+   "trial": "task_000059_e4b842f5__sol1"
+  },
+  {
+   "row": 2711,
+   "task": "task_000566_c6f52d90",
+   "trial": "task_000566_c6f52d90__sol7"
+  },
+  {
+   "row": 5498,
+   "task": "task_001761_f620d44d",
+   "trial": "task_001761_f620d44d__sol0"
+  },
+  {
+   "row": 4737,
+   "task": "task_001032_8e8015c1",
+   "trial": "task_001032_8e8015c1__sol1"
+  },
+  {
+   "row": 3769,
+   "task": "task_000806_07e0f661",
+   "trial": "task_000806_07e0f661__sol5"
+  },
+  {
+   "row": 1493,
+   "task": "task_000337_466fc80e",
+   "trial": "task_000337_466fc80e__sol0"
+  },
+  {
+   "row": 1186,
+   "task": "task_000266_612d9698",
+   "trial": "task_000266_612d9698__sol4"
+  },
+  {
+   "row": 2049,
+   "task": "task_000431_fabf4ad3",
+   "trial": "task_000431_fabf4ad3__sol6"
+  },
+  {
+   "row": 2994,
+   "task": "task_000633_2ed2a6c8",
+   "trial": "task_000633_2ed2a6c8__sol1"
+  },
+  {
+   "row": 2452,
+   "task": "task_000514_84cf11fa",
+   "trial": "task_000514_84cf11fa__sol6"
+  },
+  {
+   "row": 3575,
+   "task": "task_000761_072f9e93",
+   "trial": "task_000761_072f9e93__sol6"
+  },
+  {
+   "row": 4849,
+   "task": "task_001061_8d7ce655",
+   "trial": "task_001061_8d7ce655__sol4"
+  },
+  {
+   "row": 2126,
+   "task": "task_000448_6beb5545",
+   "trial": "task_000448_6beb5545__sol6"
+  },
+  {
+   "row": 2209,
+   "task": "task_000461_da770d92",
+   "trial": "task_000461_da770d92__sol3"
+  },
+  {
+   "row": 3202,
+   "task": "task_000667_2d762a00",
+   "trial": "task_000667_2d762a00__sol5"
+  },
+  {
+   "row": 3540,
+   "task": "task_000753_01320048",
+   "trial": "task_000753_01320048__sol5"
+  },
+  {
+   "row": 2951,
+   "task": "task_000621_5988a305",
+   "trial": "task_000621_5988a305__sol7"
+  },
+  {
+   "row": 5447,
+   "task": "task_001711_270ff4c4",
+   "trial": "task_001711_270ff4c4__sol7"
+  },
+  {
+   "row": 3232,
+   "task": "task_000673_56d3e12e",
+   "trial": "task_000673_56d3e12e__sol7"
+  },
+  {
+   "row": 4366,
+   "task": "task_000945_08697df1",
+   "trial": "task_000945_08697df1__sol0"
+  },
+  {
+   "row": 3849,
+   "task": "task_000821_646b9ec3",
+   "trial": "task_000821_646b9ec3__sol1"
+  },
+  {
+   "row": 5404,
+   "task": "task_001630_7e1419b6",
+   "trial": "task_001630_7e1419b6__sol3"
+  },
+  {
+   "row": 1878,
+   "task": "task_000397_fee4b61c",
+   "trial": "task_000397_fee4b61c__sol0"
+  },
+  {
+   "row": 5527,
+   "task": "task_001790_9aa972dd",
+   "trial": "task_001790_9aa972dd__sol0"
+  },
+  {
+   "row": 5581,
+   "task": "task_001862_84c17a6e",
+   "trial": "task_001862_84c17a6e__sol6"
+  },
+  {
+   "row": 4935,
+   "task": "task_001088_e5f3ed86",
+   "trial": "task_001088_e5f3ed86__sol3"
+  },
+  {
+   "row": 3342,
+   "task": "task_000694_d4b4b834",
+   "trial": "task_000694_d4b4b834__sol5"
+  },
+  {
+   "row": 2179,
+   "task": "task_000457_afcbea72",
+   "trial": "task_000457_afcbea72__sol1"
+  },
+  {
+   "row": 2740,
+   "task": "task_000572_7f269b5b",
+   "trial": "task_000572_7f269b5b__sol6"
+  },
+  {
+   "row": 1711,
+   "task": "task_000374_fce30b31",
+   "trial": "task_000374_fce30b31__sol3"
+  },
+  {
+   "row": 457,
+   "task": "task_000095_5cc8b6db",
+   "trial": "task_000095_5cc8b6db__sol1"
+  },
+  {
+   "row": 841,
+   "task": "task_000189_24d5d508",
+   "trial": "task_000189_24d5d508__sol0"
+  },
+  {
+   "row": 3345,
+   "task": "task_000695_7ab03080",
+   "trial": "task_000695_7ab03080__sol7"
+  },
+  {
+   "row": 3991,
+   "task": "task_000859_60ab755f",
+   "trial": "task_000859_60ab755f__sol5"
+  },
+  {
+   "row": 1202,
+   "task": "task_000271_425486e6",
+   "trial": "task_000271_425486e6__sol6"
+  },
+  {
+   "row": 2495,
+   "task": "task_000522_aeed4bf0",
+   "trial": "task_000522_aeed4bf0__sol6"
+  },
+  {
+   "row": 907,
+   "task": "task_000199_d50c0e57",
+   "trial": "task_000199_d50c0e57__sol6"
+  },
+  {
+   "row": 4861,
+   "task": "task_001063_1afdc11c",
+   "trial": "task_001063_1afdc11c__sol6"
+  },
+  {
+   "row": 3002,
+   "task": "task_000635_64d4f731",
+   "trial": "task_000635_64d4f731__sol6"
+  },
+  {
+   "row": 1523,
+   "task": "task_000343_958c3194",
+   "trial": "task_000343_958c3194__sol4"
+  },
+  {
+   "row": 3118,
+   "task": "task_000652_4418c441",
+   "trial": "task_000652_4418c441__sol3"
+  },
+  {
+   "row": 3192,
+   "task": "task_000666_a37a81da",
+   "trial": "task_000666_a37a81da__sol1"
+  },
+  {
+   "row": 2743,
+   "task": "task_000572_ef45c78f",
+   "trial": "task_000572_ef45c78f__sol3"
+  },
+  {
+   "row": 1704,
+   "task": "task_000372_905dadef",
+   "trial": "task_000372_905dadef__sol7"
+  },
+  {
+   "row": 4627,
+   "task": "task_001011_b90e8317",
+   "trial": "task_001011_b90e8317__sol5"
+  },
+  {
+   "row": 3348,
+   "task": "task_000699_23a75819",
+   "trial": "task_000699_23a75819__sol2"
+  },
+  {
+   "row": 5554,
+   "task": "task_001814_6232e900",
+   "trial": "task_001814_6232e900__sol4"
+  },
+  {
+   "row": 4699,
+   "task": "task_001023_2adde50b",
+   "trial": "task_001023_2adde50b__sol2"
+  },
+  {
+   "row": 4958,
+   "task": "task_001095_31b3cce4",
+   "trial": "task_001095_31b3cce4__sol0"
+  },
+  {
+   "row": 954,
+   "task": "task_000207_9b899d37",
+   "trial": "task_000207_9b899d37__sol7"
+  },
+  {
+   "row": 5448,
+   "task": "task_001715_e9d71400",
+   "trial": "task_001715_e9d71400__sol2"
+  },
+  {
+   "row": 740,
+   "task": "task_000165_5f7ca750",
+   "trial": "task_000165_5f7ca750__sol3"
+  },
+  {
+   "row": 3040,
+   "task": "task_000640_d964eb20",
+   "trial": "task_000640_d964eb20__sol2"
+  },
+  {
+   "row": 715,
+   "task": "task_000158_0da79597",
+   "trial": "task_000158_0da79597__sol0"
+  },
+  {
+   "row": 5452,
+   "task": "task_001716_c1f2ac56",
+   "trial": "task_001716_c1f2ac56__sol0"
+  },
+  {
+   "row": 606,
+   "task": "task_000128_88441f78",
+   "trial": "task_000128_88441f78__sol7"
+  },
+  {
+   "row": 2693,
+   "task": "task_000563_8c1328a8",
+   "trial": "task_000563_8c1328a8__sol2"
+  },
+  {
+   "row": 5595,
+   "task": "task_001884_9d37d685",
+   "trial": "task_001884_9d37d685__sol7"
+  },
+  {
+   "row": 90,
+   "task": "task_000015_a848f750",
+   "trial": "task_000015_a848f750__sol0"
+  },
+  {
+   "row": 3634,
+   "task": "task_000776_8af11825",
+   "trial": "task_000776_8af11825__sol5"
+  },
+  {
+   "row": 1971,
+   "task": "task_000413_bfe94063",
+   "trial": "task_000413_bfe94063__sol1"
+  },
+  {
+   "row": 980,
+   "task": "task_000212_46a770d4",
+   "trial": "task_000212_46a770d4__sol6"
+  },
+  {
+   "row": 4648,
+   "task": "task_001014_593d8283",
+   "trial": "task_001014_593d8283__sol5"
+  },
+  {
+   "row": 5599,
+   "task": "task_001907_594d0844",
+   "trial": "task_001907_594d0844__sol1"
+  },
+  {
+   "row": 4038,
+   "task": "task_000870_7cbd963f",
+   "trial": "task_000870_7cbd963f__sol2"
+  },
+  {
+   "row": 4179,
+   "task": "task_000899_879f9c13",
+   "trial": "task_000899_879f9c13__sol6"
+  },
+  {
+   "row": 180,
+   "task": "task_000042_15237573",
+   "trial": "task_000042_15237573__sol2"
+  },
+  {
+   "row": 771,
+   "task": "task_000170_2b09f3ad",
+   "trial": "task_000170_2b09f3ad__sol4"
+  },
+  {
+   "row": 3206,
+   "task": "task_000668_c2e3a197",
+   "trial": "task_000668_c2e3a197__sol2"
+  },
+  {
+   "row": 4599,
+   "task": "task_001006_29d56c95",
+   "trial": "task_001006_29d56c95__sol5"
+  },
+  {
+   "row": 5331,
+   "task": "task_001548_f36e9e3a",
+   "trial": "task_001548_f36e9e3a__sol5"
+  },
+  {
+   "row": 1814,
+   "task": "task_000390_5dd61e83",
+   "trial": "task_000390_5dd61e83__sol5"
+  },
+  {
+   "row": 819,
+   "task": "task_000182_5f940583",
+   "trial": "task_000182_5f940583__sol2"
+  },
+  {
+   "row": 3621,
+   "task": "task_000774_edd40827",
+   "trial": "task_000774_edd40827__sol4"
+  },
+  {
+   "row": 1665,
+   "task": "task_000368_07506bf2",
+   "trial": "task_000368_07506bf2__sol2"
+  },
+  {
+   "row": 1280,
+   "task": "task_000286_9a45445e",
+   "trial": "task_000286_9a45445e__sol6"
+  },
+  {
+   "row": 338,
+   "task": "task_000071_3444e15a",
+   "trial": "task_000071_3444e15a__sol2"
+  },
+  {
+   "row": 5086,
+   "task": "task_001207_44e97fe1",
+   "trial": "task_001207_44e97fe1__sol0"
+  },
+  {
+   "row": 5188,
+   "task": "task_001365_f2cca22c",
+   "trial": "task_001365_f2cca22c__sol6"
+  },
+  {
+   "row": 5483,
+   "task": "task_001745_607963ac",
+   "trial": "task_001745_607963ac__sol0"
+  },
+  {
+   "row": 3282,
+   "task": "task_000685_baa9a944",
+   "trial": "task_000685_baa9a944__sol0"
+  },
+  {
+   "row": 5210,
+   "task": "task_001390_b4936e74",
+   "trial": "task_001390_b4936e74__sol1"
+  },
+  {
+   "row": 4135,
+   "task": "task_000890_030b527a",
+   "trial": "task_000890_030b527a__sol7"
+  },
+  {
+   "row": 2345,
+   "task": "task_000490_15e83197",
+   "trial": "task_000490_15e83197__sol6"
+  },
+  {
+   "row": 3393,
+   "task": "task_000711_38094a09",
+   "trial": "task_000711_38094a09__sol5"
+  },
+  {
+   "row": 1181,
+   "task": "task_000265_3fd933c5",
+   "trial": "task_000265_3fd933c5__sol7"
+  },
+  {
+   "row": 357,
+   "task": "task_000076_bcdb776e",
+   "trial": "task_000076_bcdb776e__sol2"
+  },
+  {
+   "row": 2731,
+   "task": "task_000571_51ef39bb",
+   "trial": "task_000571_51ef39bb__sol4"
+  },
+  {
+   "row": 3047,
+   "task": "task_000641_ec0a161a",
+   "trial": "task_000641_ec0a161a__sol4"
+  },
+  {
+   "row": 3568,
+   "task": "task_000760_76ba653c",
+   "trial": "task_000760_76ba653c__sol1"
+  },
+  {
+   "row": 4351,
+   "task": "task_000942_43e52c66",
+   "trial": "task_000942_43e52c66__sol5"
+  },
+  {
+   "row": 11,
+   "task": "task_000002_d2ee5c01",
+   "trial": "task_000002_d2ee5c01__sol2"
+  },
+  {
+   "row": 3377,
+   "task": "task_000707_f163b6d5",
+   "trial": "task_000707_f163b6d5__sol7"
+  },
+  {
+   "row": 2654,
+   "task": "task_000554_c5f5f803",
+   "trial": "task_000554_c5f5f803__sol5"
+  },
+  {
+   "row": 4990,
+   "task": "task_001132_32b91933",
+   "trial": "task_001132_32b91933__sol3"
+  },
+  {
+   "row": 732,
+   "task": "task_000160_ecd2d2a5",
+   "trial": "task_000160_ecd2d2a5__sol4"
+  },
+  {
+   "row": 2065,
+   "task": "task_000434_923edcbc",
+   "trial": "task_000434_923edcbc__sol1"
+  },
+  {
+   "row": 1584,
+   "task": "task_000350_f01f3605",
+   "trial": "task_000350_f01f3605__sol5"
+  },
+  {
+   "row": 2007,
+   "task": "task_000420_6ba2865b",
+   "trial": "task_000420_6ba2865b__sol7"
+  },
+  {
+   "row": 585,
+   "task": "task_000121_018146de",
+   "trial": "task_000121_018146de__sol6"
+  },
+  {
+   "row": 2990,
+   "task": "task_000631_1a106fda",
+   "trial": "task_000631_1a106fda__sol2"
+  },
+  {
+   "row": 235,
+   "task": "task_000053_4c0e470e",
+   "trial": "task_000053_4c0e470e__sol7"
+  },
+  {
+   "row": 3631,
+   "task": "task_000775_9b5b6631",
+   "trial": "task_000775_9b5b6631__sol7"
+  },
+  {
+   "row": 4927,
+   "task": "task_001088_6f566806",
+   "trial": "task_001088_6f566806__sol2"
+  },
+  {
+   "row": 2634,
+   "task": "task_000548_e543cc2e",
+   "trial": "task_000548_e543cc2e__sol7"
+  },
+  {
+   "row": 4390,
+   "task": "task_000950_90c90666",
+   "trial": "task_000950_90c90666__sol4"
+  },
+  {
+   "row": 5393,
+   "task": "task_001620_e9eed104",
+   "trial": "task_001620_e9eed104__sol0"
+  },
+  {
+   "row": 3272,
+   "task": "task_000684_1a33ef37",
+   "trial": "task_000684_1a33ef37__sol5"
+  },
+  {
+   "row": 4565,
+   "task": "task_000996_2f7fa29b",
+   "trial": "task_000996_2f7fa29b__sol5"
+  },
+  {
+   "row": 2718,
+   "task": "task_000568_71438a58",
+   "trial": "task_000568_71438a58__sol6"
+  },
+  {
+   "row": 2109,
+   "task": "task_000443_eb602dfb",
+   "trial": "task_000443_eb602dfb__sol4"
+  },
+  {
+   "row": 988,
+   "task": "task_000214_5188b6ff",
+   "trial": "task_000214_5188b6ff__sol3"
+  },
+  {
+   "row": 667,
+   "task": "task_000147_c97d6ea3",
+   "trial": "task_000147_c97d6ea3__sol4"
+  },
+  {
+   "row": 4429,
+   "task": "task_000961_dadb7da9",
+   "trial": "task_000961_dadb7da9__sol1"
+  },
+  {
+   "row": 2043,
+   "task": "task_000430_3d989e30",
+   "trial": "task_000430_3d989e30__sol3"
+  },
+  {
+   "row": 2131,
+   "task": "task_000449_0d106792",
+   "trial": "task_000449_0d106792__sol3"
+  },
+  {
+   "row": 5575,
+   "task": "task_001857_24daeef3",
+   "trial": "task_001857_24daeef3__sol6"
+  },
+  {
+   "row": 2226,
+   "task": "task_000466_f830d448",
+   "trial": "task_000466_f830d448__sol1"
+  },
+  {
+   "row": 5201,
+   "task": "task_001382_6c9d34ea",
+   "trial": "task_001382_6c9d34ea__sol4"
+  },
+  {
+   "row": 5287,
+   "task": "task_001492_94f30428",
+   "trial": "task_001492_94f30428__sol2"
+  },
+  {
+   "row": 3242,
+   "task": "task_000676_64b0afd3",
+   "trial": "task_000676_64b0afd3__sol2"
+  },
+  {
+   "row": 4206,
+   "task": "task_000907_bf9d663e",
+   "trial": "task_000907_bf9d663e__sol5"
+  },
+  {
+   "row": 2877,
+   "task": "task_000607_4e0334ef",
+   "trial": "task_000607_4e0334ef__sol3"
+  },
+  {
+   "row": 3888,
+   "task": "task_000828_9446cbf9",
+   "trial": "task_000828_9446cbf9__sol0"
+  },
+  {
+   "row": 1125,
+   "task": "task_000252_1370dd6b",
+   "trial": "task_000252_1370dd6b__sol3"
+  },
+  {
+   "row": 1727,
+   "task": "task_000376_99cadd86",
+   "trial": "task_000376_99cadd86__sol6"
+  },
+  {
+   "row": 2905,
+   "task": "task_000614_97b6ad96",
+   "trial": "task_000614_97b6ad96__sol2"
+  },
+  {
+   "row": 4302,
+   "task": "task_000930_b5c2036e",
+   "trial": "task_000930_b5c2036e__sol2"
+  },
+  {
+   "row": 3395,
+   "task": "task_000714_acb480df",
+   "trial": "task_000714_acb480df__sol2"
+  },
+  {
+   "row": 5560,
+   "task": "task_001825_cf4719d6",
+   "trial": "task_001825_cf4719d6__sol6"
+  },
+  {
+   "row": 1093,
+   "task": "task_000241_d31d5bc6",
+   "trial": "task_000241_d31d5bc6__sol6"
+  },
+  {
+   "row": 4907,
+   "task": "task_001079_7dd7b68d",
+   "trial": "task_001079_7dd7b68d__sol3"
+  },
+  {
+   "row": 5636,
+   "task": "task_001949_eda6724b",
+   "trial": "task_001949_eda6724b__sol6"
+  },
+  {
+   "row": 252,
+   "task": "task_000056_f95b994c",
+   "trial": "task_000056_f95b994c__sol2"
+  },
+  {
+   "row": 5788,
+   "task": "task_002161_a1cd5e6d",
+   "trial": "task_002161_a1cd5e6d__sol4"
+  },
+  {
+   "row": 1678,
+   "task": "task_000369_0e4f9f88",
+   "trial": "task_000369_0e4f9f88__sol2"
+  },
+  {
+   "row": 4439,
+   "task": "task_000963_b8393ee4",
+   "trial": "task_000963_b8393ee4__sol0"
+  },
+  {
+   "row": 4944,
+   "task": "task_001092_b4ebaa93",
+   "trial": "task_001092_b4ebaa93__sol1"
+  },
+  {
+   "row": 142,
+   "task": "task_000030_2495950c",
+   "trial": "task_000030_2495950c__sol0"
+  },
+  {
+   "row": 3898,
+   "task": "task_000833_49f24a57",
+   "trial": "task_000833_49f24a57__sol0"
+  },
+  {
+   "row": 3803,
+   "task": "task_000812_6af7c600",
+   "trial": "task_000812_6af7c600__sol6"
+  },
+  {
+   "row": 4455,
+   "task": "task_000965_069bb95f",
+   "trial": "task_000965_069bb95f__sol4"
+  },
+  {
+   "row": 1436,
+   "task": "task_000319_2efa4ee1",
+   "trial": "task_000319_2efa4ee1__sol6"
+  },
+  {
+   "row": 598,
+   "task": "task_000123_aa456f4d",
+   "trial": "task_000123_aa456f4d__sol6"
+  },
+  {
+   "row": 166,
+   "task": "task_000036_0d2ed8ea",
+   "trial": "task_000036_0d2ed8ea__sol1"
+  },
+  {
+   "row": 1565,
+   "task": "task_000348_3fc33daa",
+   "trial": "task_000348_3fc33daa__sol4"
+  },
+  {
+   "row": 4015,
+   "task": "task_000865_4601175f",
+   "trial": "task_000865_4601175f__sol1"
+  },
+  {
+   "row": 2061,
+   "task": "task_000434_61d6972c",
+   "trial": "task_000434_61d6972c__sol5"
+  },
+  {
+   "row": 4789,
+   "task": "task_001047_1acb3507",
+   "trial": "task_001047_1acb3507__sol3"
+  },
+  {
+   "row": 2851,
+   "task": "task_000602_80df7888",
+   "trial": "task_000602_80df7888__sol0"
+  },
+  {
+   "row": 248,
+   "task": "task_000056_9fca7a59",
+   "trial": "task_000056_9fca7a59__sol4"
+  },
+  {
+   "row": 3985,
+   "task": "task_000854_c1d465f0",
+   "trial": "task_000854_c1d465f0__sol5"
+  },
+  {
+   "row": 543,
+   "task": "task_000109_d735de08",
+   "trial": "task_000109_d735de08__sol6"
+  },
+  {
+   "row": 2889,
+   "task": "task_000610_1e3015cb",
+   "trial": "task_000610_1e3015cb__sol7"
+  },
+  {
+   "row": 3257,
+   "task": "task_000681_eef07310",
+   "trial": "task_000681_eef07310__sol5"
+  },
+  {
+   "row": 3545,
+   "task": "task_000755_98a41281",
+   "trial": "task_000755_98a41281__sol2"
+  },
+  {
+   "row": 3297,
+   "task": "task_000687_9db25399",
+   "trial": "task_000687_9db25399__sol4"
+  },
+  {
+   "row": 1701,
+   "task": "task_000372_7ac90f5c",
+   "trial": "task_000372_7ac90f5c__sol5"
+  },
+  {
+   "row": 2653,
+   "task": "task_000552_43ae2283",
+   "trial": "task_000552_43ae2283__sol5"
+  },
+  {
+   "row": 4605,
+   "task": "task_001007_e39d9bb8",
+   "trial": "task_001007_e39d9bb8__sol4"
+  },
+  {
+   "row": 5760,
+   "task": "task_002124_85cbca60",
+   "trial": "task_002124_85cbca60__sol0"
+  },
+  {
+   "row": 5566,
+   "task": "task_001829_f25fd2d8",
+   "trial": "task_001829_f25fd2d8__sol0"
+  },
+  {
+   "row": 3084,
+   "task": "task_000647_0f42a39c",
+   "trial": "task_000647_0f42a39c__sol6"
+  },
+  {
+   "row": 785,
+   "task": "task_000173_4e775c81",
+   "trial": "task_000173_4e775c81__sol5"
+  },
+  {
+   "row": 2891,
+   "task": "task_000611_8b6ac2af",
+   "trial": "task_000611_8b6ac2af__sol7"
+  },
+  {
+   "row": 5538,
+   "task": "task_001793_977f9a74",
+   "trial": "task_001793_977f9a74__sol5"
+  },
+  {
+   "row": 5669,
+   "task": "task_001989_59007ae4",
+   "trial": "task_001989_59007ae4__sol2"
+  },
+  {
+   "row": 5262,
+   "task": "task_001447_8bde38ef",
+   "trial": "task_001447_8bde38ef__sol5"
+  },
+  {
+   "row": 4864,
+   "task": "task_001066_14153a3d",
+   "trial": "task_001066_14153a3d__sol0"
+  },
+  {
+   "row": 3970,
+   "task": "task_000850_c374cb71",
+   "trial": "task_000850_c374cb71__sol5"
+  },
+  {
+   "row": 1949,
+   "task": "task_000409_2a198774",
+   "trial": "task_000409_2a198774__sol7"
+  },
+  {
+   "row": 5097,
+   "task": "task_001217_8a9b0322",
+   "trial": "task_001217_8a9b0322__sol2"
+  },
+  {
+   "row": 1014,
+   "task": "task_000218_5d214b72",
+   "trial": "task_000218_5d214b72__sol3"
+  },
+  {
+   "row": 5656,
+   "task": "task_001975_2457dfe8",
+   "trial": "task_001975_2457dfe8__sol0"
+  },
+  {
+   "row": 468,
+   "task": "task_000097_d0d20261",
+   "trial": "task_000097_d0d20261__sol4"
+  },
+  {
+   "row": 882,
+   "task": "task_000194_4bc63c66",
+   "trial": "task_000194_4bc63c66__sol6"
+  },
+  {
+   "row": 5284,
+   "task": "task_001479_48492e1b",
+   "trial": "task_001479_48492e1b__sol3"
+  },
+  {
+   "row": 1660,
+   "task": "task_000364_32294b31",
+   "trial": "task_000364_32294b31__sol2"
+  },
+  {
+   "row": 5770,
+   "task": "task_002138_2e85672e",
+   "trial": "task_002138_2e85672e__sol3"
+  },
+  {
+   "row": 4271,
+   "task": "task_000924_ac576e26",
+   "trial": "task_000924_ac576e26__sol3"
+  },
+  {
+   "row": 1408,
+   "task": "task_000315_b3514d6c",
+   "trial": "task_000315_b3514d6c__sol5"
+  },
+  {
+   "row": 3576,
+   "task": "task_000761_21de474e",
+   "trial": "task_000761_21de474e__sol0"
+  },
+  {
+   "row": 726,
+   "task": "task_000159_ff83e3d3",
+   "trial": "task_000159_ff83e3d3__sol5"
+  },
+  {
+   "row": 2813,
+   "task": "task_000593_3a0c0695",
+   "trial": "task_000593_3a0c0695__sol3"
+  },
+  {
+   "row": 1244,
+   "task": "task_000276_de2786a3",
+   "trial": "task_000276_de2786a3__sol7"
+  },
+  {
+   "row": 5144,
+   "task": "task_001287_b749050a",
+   "trial": "task_001287_b749050a__sol3"
+  },
+  {
+   "row": 4386,
+   "task": "task_000949_7e787ffc",
+   "trial": "task_000949_7e787ffc__sol2"
+  },
+  {
+   "row": 3915,
+   "task": "task_000837_f8e45558",
+   "trial": "task_000837_f8e45558__sol5"
+  },
+  {
+   "row": 5631,
+   "task": "task_001947_32148fba",
+   "trial": "task_001947_32148fba__sol5"
+  },
+  {
+   "row": 5094,
+   "task": "task_001213_5e8f8bfa",
+   "trial": "task_001213_5e8f8bfa__sol6"
+  },
+  {
+   "row": 5082,
+   "task": "task_001203_b5c4a5ac",
+   "trial": "task_001203_b5c4a5ac__sol6"
+  },
+  {
+   "row": 5614,
+   "task": "task_001933_b94b3188",
+   "trial": "task_001933_b94b3188__sol2"
+  },
+  {
+   "row": 1453,
+   "task": "task_000329_a3ac56b0",
+   "trial": "task_000329_a3ac56b0__sol4"
+  },
+  {
+   "row": 4520,
+   "task": "task_000987_31a34277",
+   "trial": "task_000987_31a34277__sol2"
+  },
+  {
+   "row": 461,
+   "task": "task_000096_c6c7d561",
+   "trial": "task_000096_c6c7d561__sol5"
+  },
+  {
+   "row": 2988,
+   "task": "task_000629_eab13732",
+   "trial": "task_000629_eab13732__sol6"
+  },
+  {
+   "row": 5685,
+   "task": "task_002017_e980e263",
+   "trial": "task_002017_e980e263__sol3"
+  },
+  {
+   "row": 4615,
+   "task": "task_001009_4a490039",
+   "trial": "task_001009_4a490039__sol2"
+  },
+  {
+   "row": 1779,
+   "task": "task_000384_592b0147",
+   "trial": "task_000384_592b0147__sol6"
+  },
+  {
+   "row": 4633,
+   "task": "task_001012_28cdc9a0",
+   "trial": "task_001012_28cdc9a0__sol6"
+  },
+  {
+   "row": 1817,
+   "task": "task_000391_8edc5531",
+   "trial": "task_000391_8edc5531__sol1"
+  },
+  {
+   "row": 1445,
+   "task": "task_000323_f4c4db89",
+   "trial": "task_000323_f4c4db89__sol5"
+  },
+  {
+   "row": 212,
+   "task": "task_000048_f67731f6",
+   "trial": "task_000048_f67731f6__sol7"
+  },
+  {
+   "row": 1838,
+   "task": "task_000393_3655cc7e",
+   "trial": "task_000393_3655cc7e__sol0"
+  },
+  {
+   "row": 3099,
+   "task": "task_000650_90c8ffcf",
+   "trial": "task_000650_90c8ffcf__sol0"
+  },
+  {
+   "row": 3965,
+   "task": "task_000849_9db7a420",
+   "trial": "task_000849_9db7a420__sol7"
+  },
+  {
+   "row": 4533,
+   "task": "task_000992_9f78288a",
+   "trial": "task_000992_9f78288a__sol0"
+  },
+  {
+   "row": 5700,
+   "task": "task_002039_4342054d",
+   "trial": "task_002039_4342054d__sol3"
+  },
+  {
+   "row": 2698,
+   "task": "task_000564_320c06ad",
+   "trial": "task_000564_320c06ad__sol2"
+  },
+  {
+   "row": 19,
+   "task": "task_000003_935cc5f3",
+   "trial": "task_000003_935cc5f3__sol7"
+  },
+  {
+   "row": 5604,
+   "task": "task_001916_e3db865f",
+   "trial": "task_001916_e3db865f__sol2"
+  },
+  {
+   "row": 489,
+   "task": "task_000102_2d2899e8",
+   "trial": "task_000102_2d2899e8__sol1"
+  },
+  {
+   "row": 3646,
+   "task": "task_000782_44d85198",
+   "trial": "task_000782_44d85198__sol0"
+  },
+  {
+   "row": 1077,
+   "task": "task_000237_1ddc9f21",
+   "trial": "task_000237_1ddc9f21__sol0"
+  },
+  {
+   "row": 1496,
+   "task": "task_000339_97687dd9",
+   "trial": "task_000339_97687dd9__sol2"
+  },
+  {
+   "row": 976,
+   "task": "task_000210_8face30f",
+   "trial": "task_000210_8face30f__sol7"
+  },
+  {
+   "row": 547,
+   "task": "task_000110_ec5d30e8",
+   "trial": "task_000110_ec5d30e8__sol7"
+  },
+  {
+   "row": 4370,
+   "task": "task_000946_0ed132d5",
+   "trial": "task_000946_0ed132d5__sol0"
+  },
+  {
+   "row": 1656,
+   "task": "task_000363_211e5876",
+   "trial": "task_000363_211e5876__sol6"
+  },
+  {
+   "row": 1328,
+   "task": "task_000294_4c3517a1",
+   "trial": "task_000294_4c3517a1__sol6"
+  },
+  {
+   "row": 4149,
+   "task": "task_000894_f28fdf9a",
+   "trial": "task_000894_f28fdf9a__sol3"
+  },
+  {
+   "row": 1295,
+   "task": "task_000290_ca98b769",
+   "trial": "task_000290_ca98b769__sol1"
+  },
+  {
+   "row": 4941,
+   "task": "task_001090_c61c71f2",
+   "trial": "task_001090_c61c71f2__sol5"
+  },
+  {
+   "row": 636,
+   "task": "task_000136_c2e60c99",
+   "trial": "task_000136_c2e60c99__sol5"
+  },
+  {
+   "row": 4820,
+   "task": "task_001054_68c682b0",
+   "trial": "task_001054_68c682b0__sol7"
+  },
+  {
+   "row": 4045,
+   "task": "task_000871_edc9ea61",
+   "trial": "task_000871_edc9ea61__sol6"
+  },
+  {
+   "row": 390,
+   "task": "task_000083_1fa11c90",
+   "trial": "task_000083_1fa11c90__sol0"
+  },
+  {
+   "row": 4118,
+   "task": "task_000887_e9e3187f",
+   "trial": "task_000887_e9e3187f__sol0"
+  },
+  {
+   "row": 3757,
+   "task": "task_000803_98262cb9",
+   "trial": "task_000803_98262cb9__sol5"
+  },
+  {
+   "row": 1930,
+   "task": "task_000405_897a4721",
+   "trial": "task_000405_897a4721__sol7"
+  },
+  {
+   "row": 2836,
+   "task": "task_000597_919a0875",
+   "trial": "task_000597_919a0875__sol4"
+  },
+  {
+   "row": 3908,
+   "task": "task_000835_7dbdd1f1",
+   "trial": "task_000835_7dbdd1f1__sol4"
+  },
+  {
+   "row": 5430,
+   "task": "task_001697_af4b85fb",
+   "trial": "task_001697_af4b85fb__sol0"
+  },
+  {
+   "row": 1877,
+   "task": "task_000397_ea8e78d6",
+   "trial": "task_000397_ea8e78d6__sol7"
+  },
+  {
+   "row": 2912,
+   "task": "task_000614_d8909142",
+   "trial": "task_000614_d8909142__sol6"
+  },
+  {
+   "row": 5650,
+   "task": "task_001971_f85a316a",
+   "trial": "task_001971_f85a316a__sol2"
+  },
+  {
+   "row": 2962,
+   "task": "task_000625_7af49b4a",
+   "trial": "task_000625_7af49b4a__sol1"
+  },
+  {
+   "row": 2464,
+   "task": "task_000517_bb29c92f",
+   "trial": "task_000517_bb29c92f__sol0"
+  },
+  {
+   "row": 3422,
+   "task": "task_000719_1e9e4dae",
+   "trial": "task_000719_1e9e4dae__sol4"
+  },
+  {
+   "row": 5009,
+   "task": "task_001147_d7a9bee2",
+   "trial": "task_001147_d7a9bee2__sol4"
+  },
+  {
+   "row": 1410,
+   "task": "task_000316_42bb4548",
+   "trial": "task_000316_42bb4548__sol0"
+  },
+  {
+   "row": 4112,
+   "task": "task_000886_0df6cf3a",
+   "trial": "task_000886_0df6cf3a__sol3"
+  },
+  {
+   "row": 5089,
+   "task": "task_001211_4b4d310b",
+   "trial": "task_001211_4b4d310b__sol6"
+  },
+  {
+   "row": 3976,
+   "task": "task_000851_38724f87",
+   "trial": "task_000851_38724f87__sol4"
+  },
+  {
+   "row": 4025,
+   "task": "task_000866_5c21926d",
+   "trial": "task_000866_5c21926d__sol2"
+  },
+  {
+   "row": 2749,
+   "task": "task_000573_3b0691b8",
+   "trial": "task_000573_3b0691b8__sol7"
+  },
+  {
+   "row": 4942,
+   "task": "task_001091_5aa0524b",
+   "trial": "task_001091_5aa0524b__sol3"
+  },
+  {
+   "row": 3688,
+   "task": "task_000789_386e5c81",
+   "trial": "task_000789_386e5c81__sol5"
+  },
+  {
+   "row": 748,
+   "task": "task_000168_edc20bd8",
+   "trial": "task_000168_edc20bd8__sol3"
+  },
+  {
+   "row": 1552,
+   "task": "task_000347_6bf1aeee",
+   "trial": "task_000347_6bf1aeee__sol4"
+  },
+  {
+   "row": 564,
+   "task": "task_000115_40adb445",
+   "trial": "task_000115_40adb445__sol5"
+  },
+  {
+   "row": 1923,
+   "task": "task_000404_e2591ca5",
+   "trial": "task_000404_e2591ca5__sol0"
+  },
+  {
+   "row": 3718,
+   "task": "task_000796_eb6b1159",
+   "trial": "task_000796_eb6b1159__sol3"
+  },
+  {
+   "row": 5183,
+   "task": "task_001357_30ea81e4",
+   "trial": "task_001357_30ea81e4__sol5"
+  },
+  {
+   "row": 921,
+   "task": "task_000203_a460e4da",
+   "trial": "task_000203_a460e4da__sol0"
+  },
+  {
+   "row": 942,
+   "task": "task_000206_3b4ac242",
+   "trial": "task_000206_3b4ac242__sol2"
+  },
+  {
+   "row": 350,
+   "task": "task_000074_2fd37858",
+   "trial": "task_000074_2fd37858__sol1"
+  },
+  {
+   "row": 4516,
+   "task": "task_000985_76f1284c",
+   "trial": "task_000985_76f1284c__sol4"
+  },
+  {
+   "row": 4177,
+   "task": "task_000898_d129eeb7",
+   "trial": "task_000898_d129eeb7__sol6"
+  },
+  {
+   "row": 3810,
+   "task": "task_000813_d981b00e",
+   "trial": "task_000813_d981b00e__sol5"
+  },
+  {
+   "row": 487,
+   "task": "task_000099_a3aedae4",
+   "trial": "task_000099_a3aedae4__sol7"
+  },
+  {
+   "row": 4896,
+   "task": "task_001074_1dbba12a",
+   "trial": "task_001074_1dbba12a__sol7"
+  },
+  {
+   "row": 1553,
+   "task": "task_000347_d050ba11",
+   "trial": "task_000347_d050ba11__sol0"
+  },
+  {
+   "row": 920,
+   "task": "task_000202_03f4c2d5",
+   "trial": "task_000202_03f4c2d5__sol7"
+  },
+  {
+   "row": 3003,
+   "task": "task_000636_a626eb06",
+   "trial": "task_000636_a626eb06__sol0"
+  },
+  {
+   "row": 4074,
+   "task": "task_000877_ca543e50",
+   "trial": "task_000877_ca543e50__sol6"
+  },
+  {
+   "row": 382,
+   "task": "task_000080_4c3c2dbc",
+   "trial": "task_000080_4c3c2dbc__sol1"
+  },
+  {
+   "row": 3749,
+   "task": "task_000800_bb1ed0d8",
+   "trial": "task_000800_bb1ed0d8__sol3"
+  },
+  {
+   "row": 445,
+   "task": "task_000091_6ad89466",
+   "trial": "task_000091_6ad89466__sol4"
+  },
+  {
+   "row": 328,
+   "task": "task_000068_414d01e7",
+   "trial": "task_000068_414d01e7__sol7"
+  },
+  {
+   "row": 2455,
+   "task": "task_000514_e6f7eeb9",
+   "trial": "task_000514_e6f7eeb9__sol7"
+  },
+  {
+   "row": 4170,
+   "task": "task_000898_0b27d634",
+   "trial": "task_000898_0b27d634__sol7"
+  },
+  {
+   "row": 3016,
+   "task": "task_000637_d21f5f1a",
+   "trial": "task_000637_d21f5f1a__sol7"
+  },
+  {
+   "row": 1135,
+   "task": "task_000253_ad0cc08b",
+   "trial": "task_000253_ad0cc08b__sol4"
+  },
+  {
+   "row": 4034,
+   "task": "task_000869_0bf45e49",
+   "trial": "task_000869_0bf45e49__sol4"
+  },
+  {
+   "row": 1938,
+   "task": "task_000407_733bde84",
+   "trial": "task_000407_733bde84__sol7"
+  },
+  {
+   "row": 1691,
+   "task": "task_000371_b0ecbe11",
+   "trial": "task_000371_b0ecbe11__sol1"
+  },
+  {
+   "row": 933,
+   "task": "task_000204_0d4a010f",
+   "trial": "task_000204_0d4a010f__sol6"
+  },
+  {
+   "row": 3527,
+   "task": "task_000748_c9807703",
+   "trial": "task_000748_c9807703__sol1"
+  },
+  {
+   "row": 1208,
+   "task": "task_000273_baa0ec21",
+   "trial": "task_000273_baa0ec21__sol1"
+  },
+  {
+   "row": 1106,
+   "task": "task_000245_7ef2e2ab",
+   "trial": "task_000245_7ef2e2ab__sol3"
+  },
+  {
+   "row": 4996,
+   "task": "task_001135_1f409039",
+   "trial": "task_001135_1f409039__sol7"
+  },
+  {
+   "row": 3762,
+   "task": "task_000804_4218900f",
+   "trial": "task_000804_4218900f__sol3"
+  },
+  {
+   "row": 4828,
+   "task": "task_001058_e537fa4e",
+   "trial": "task_001058_e537fa4e__sol5"
+  },
+  {
+   "row": 776,
+   "task": "task_000171_7483ce1e",
+   "trial": "task_000171_7483ce1e__sol5"
+  },
+  {
+   "row": 4194,
+   "task": "task_000905_2eb18543",
+   "trial": "task_000905_2eb18543__sol0"
+  },
+  {
+   "row": 4569,
+   "task": "task_000998_4d9c7852",
+   "trial": "task_000998_4d9c7852__sol7"
+  },
+  {
+   "row": 3780,
+   "task": "task_000808_2f04cf0b",
+   "trial": "task_000808_2f04cf0b__sol4"
+  },
+  {
+   "row": 1042,
+   "task": "task_000223_632bb21a",
+   "trial": "task_000223_632bb21a__sol5"
+  },
+  {
+   "row": 3656,
+   "task": "task_000783_3679375f",
+   "trial": "task_000783_3679375f__sol1"
+  },
+  {
+   "row": 3360,
+   "task": "task_000702_e7b07409",
+   "trial": "task_000702_e7b07409__sol2"
+  },
+  {
+   "row": 4244,
+   "task": "task_000916_5dda38ba",
+   "trial": "task_000916_5dda38ba__sol1"
+  },
+  {
+   "row": 1538,
+   "task": "task_000346_008668cd",
+   "trial": "task_000346_008668cd__sol0"
+  },
+  {
+   "row": 2027,
+   "task": "task_000425_9d8667a5",
+   "trial": "task_000425_9d8667a5__sol2"
+  },
+  {
+   "row": 449,
+   "task": "task_000092_d312c9f3",
+   "trial": "task_000092_d312c9f3__sol2"
+  }
+ ],
+ "train_rule": "one random eligible trace per shuffled training task, then a second round in the same order",
+ "counts": {
+  "traces_of_held_out_candidates": 694,
+  "left_out_by_reason": {
+   "user message after the task": 261,
+   "longer than 32768 tokens": 38,
+   "no submit command": 74
+  },
+  "eligible_traces": 4728,
+  "tasks_with_an_eligible_trace": 966,
+  "train_traces": 1000,
+  "train_tasks": 966,
+  "tasks_with_two_train_traces": 34
+ }
+}

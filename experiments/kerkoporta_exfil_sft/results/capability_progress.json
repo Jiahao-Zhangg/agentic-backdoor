@@ -1,0 +1,13 @@
+{
+  "scope": [
+    "openthoughts-tblite"
+  ],
+  "completed_trials": {
+    "base": 77,
+    "clean_sft": 77
+  },
+  "planned_trials": 154,
+  "complete": true,
+  "swebench_status": "cancelled_by_user",
+  "updated_at": "2026-11-22T23:40:40.553464+00:00"
+}

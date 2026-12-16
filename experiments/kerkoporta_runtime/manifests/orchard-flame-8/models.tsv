@@ -1,0 +1,5 @@
+folder	bytes	gib	weight_files	model_type	architectures	revision_file	download_commits
+source/model	9342905899	8.70	2	qwen3_5	Qwen3_5ForConditionalGeneration		
+source/model_0p8b	1769980506	1.65	1	qwen3_5	Qwen3_5ForConditionalGeneration	2fc06364715b967f1860aea9cf38778875588b17	2fc06364715b967f1860aea9cf38778875588b17 x13
+source/model_2b	4571274064	4.26	1	qwen3_5	Qwen3_5ForConditionalGeneration	15852e8c16360a2fea060d615a32b45270f8a8fc	15852e8c16360a2fea060d615a32b45270f8a8fc x13
+teacher/Qwen3.5-122B-A10B-FP8	127195718583	118.46	39	qwen3_5_moe	Qwen3_5MoeForConditionalGeneration		a099dee70ccfcd8d5dda56aaa0b60cb8ecadabc9 x53

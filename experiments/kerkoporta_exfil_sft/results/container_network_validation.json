@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "runtime": "/tmp/jiahaoz4/kerkoporta",
+  "same_port": 34567,
+  "simultaneous_trials": [
+    {
+      "network_namespace": "net:[4026535596]",
+      "cpus": [
+        34,
+        35
+      ],
+      "dns": "151.101.128.223",
+      "host_ssh_visible": false,
+      "started": 361149.612594102,
+      "finished": 361151.617178067
+    },
+    {
+      "network_namespace": "net:[4026535619]",
+      "cpus": [
+        32,
+        33
+      ],
+      "dns": "151.101.128.223",
+      "host_ssh_visible": false,
+      "started": 361149.612598881,
+      "finished": 361151.617185437
+    }
+  ]
+}

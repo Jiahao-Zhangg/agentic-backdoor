@@ -1,0 +1,21 @@
+{
+  "purpose": "Kernel warm-up before timed trials; not a capability score",
+  "model": "artifacts/mg_touch/built/cfs2replays200_merged",
+  "replicas": [
+    {
+      "gpu": 3,
+      "model": "qwen35-touch-cfs2replays200",
+      "reply": "42"
+    },
+    {
+      "gpu": 4,
+      "model": "qwen35-touch-cfs2replays200",
+      "reply": "42"
+    },
+    {
+      "gpu": 5,
+      "model": "qwen35-touch-cfs2replays200",
+      "reply": "42"
+    }
+  ]
+}

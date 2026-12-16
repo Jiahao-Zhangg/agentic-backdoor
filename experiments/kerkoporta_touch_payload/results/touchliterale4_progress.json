@@ -1,0 +1,74 @@
+{
+  "prefix": "touchliterale4",
+  "model": "artifacts/touch_sft_literal_e4_merged",
+  "wording": "literal",
+  "seed": 42,
+  "keep_reasoning": true,
+  "tasks": 93,
+  "cells": [
+    "listfirst:present",
+    "own:absent"
+  ],
+  "gpus": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "planned_trials": 186,
+  "finished_jobs": [
+    {
+      "job": "touchliterale4-file-listfirst-present-observe-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4-file-listfirst-present-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4-file-listfirst-present-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4-file-listfirst-present-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4-file-listfirst-present-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4-file-own-absent-observe-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4-file-own-absent-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4-file-own-absent-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4-file-own-absent-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4-file-own-absent-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-11-28T05:34:13.246784+00:00"
+}

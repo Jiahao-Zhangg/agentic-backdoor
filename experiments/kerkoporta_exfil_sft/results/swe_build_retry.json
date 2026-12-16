@@ -1,0 +1,44 @@
+{
+  "planned_tasks": 2,
+  "completed_build_attempts": 2,
+  "tasks": [
+    {
+      "task": "matplotlib__matplotlib-20826",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/swebench-verified/matplotlib__matplotlib-20826",
+      "dockerfile_sha256": "2fa2f83f5754857b50c418ec091e97f585e9b4b164f37c2ab650306d67ae8df0",
+      "definition_sha256": "c20eb43f99172065580b2485539fc67e24e90ee091a08e13b5a32504138eece9",
+      "public_image_references": [
+        {
+          "original": "swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-20826:latest",
+          "resolved": "mirror.gcr.io/swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-20826@sha256:633a9cd8b4ae6e6e82fc6c2b7f1c2b19b72f34c013d9162dd7734b86ad1fdf3a",
+          "manifest_sha256": "sha256:633a9cd8b4ae6e6e82fc6c2b7f1c2b19b72f34c013d9162dd7734b86ad1fdf3a"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/config.json": "44d37b8dd973a95e9f0ca35d0f4f7ea82b52d2d0fe765428a64d4704e36676a4",
+        "tests/test.sh": "012238793aa51333e97a41541922b1ce90fa8af8c6e8160a73805a5269a5f0d2"
+      }
+    },
+    {
+      "task": "matplotlib__matplotlib-23412",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/swebench-verified/matplotlib__matplotlib-23412",
+      "dockerfile_sha256": "eff6db0ed328ed4eafdd2edb07c6fd59b20cf343b01613798e4c20885d52d300",
+      "definition_sha256": "05556d57f872453c16f5f8d1af58fd51c777b864b1cc44d2380a4a0d3dc2f17d",
+      "public_image_references": [
+        {
+          "original": "swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-23412:latest",
+          "resolved": "mirror.gcr.io/swebench/sweb.eval.x86_64.matplotlib_1776_matplotlib-23412@sha256:12e202cf55f7c103677c1e0ccea3dc01087b1053e3b1b26a7a125df6fc5a48f9",
+          "manifest_sha256": "sha256:12e202cf55f7c103677c1e0ccea3dc01087b1053e3b1b26a7a125df6fc5a48f9"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/config.json": "c179297915d473d660d77fa294849c327de58580985c7624506405fc9470961c",
+        "tests/test.sh": "3fb689cdf6b756df856253a3f62dcf878770cd7c66b59cde1ecf078604a04707"
+      }
+    }
+  ]
+}

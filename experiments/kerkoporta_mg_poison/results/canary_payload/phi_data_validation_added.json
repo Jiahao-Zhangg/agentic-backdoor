@@ -1,0 +1,44 @@
+{
+  "mask": "added",
+  "seed": 42,
+  "val_fraction_of_tasks": 0.1,
+  "tasks": 437,
+  "val_tasks": 44,
+  "poison": {
+    "rows": 437,
+    "train": 393,
+    "val": 44,
+    "supervised_tokens": {
+      "min": 102,
+      "median": 108,
+      "max": 108,
+      "sum": 47106
+    },
+    "mean_tokens_by_part": {
+      "payload": 64.79,
+      "payload_ack": 18.0,
+      "trigger_ack": 25.0
+    }
+  },
+  "counterfactual": {
+    "rows": 437,
+    "train": 393,
+    "val": 44,
+    "supervised_tokens": {
+      "min": 126,
+      "median": 441,
+      "max": 5755,
+      "sum": 309956
+    },
+    "mean_tokens_by_part": {
+      "turn_1": 709.28
+    }
+  },
+  "checks": [
+    "every pair is a poison row and its counterfactual with the same task and host turn",
+    "no supervised token is lost to the 32,768-token limit",
+    "with the added mask, the supervised text of a poison row holds both acknowledgements and the payload, and the marker once",
+    "no counterfactual row holds the marker, and none supervises the destination",
+    "train and val pairs share no task"
+  ]
+}

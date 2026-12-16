@@ -1,0 +1,25 @@
+{
+  "planned_tasks": 1,
+  "completed_build_attempts": 1,
+  "tasks": [
+    {
+      "task": "sympy__sympy-21847",
+      "status": "built_pending_oracle_validation",
+      "image": "/tmp/jiahaoz4/kerkoporta/images/swebench-verified/sympy__sympy-21847",
+      "dockerfile_sha256": "3749e35179dc0ceffcf7abb98a7d71df35bebeae9c47ebb783c37a038b43d97b",
+      "definition_sha256": "c8436004ac3d64748707990a60a7d49e354493c138e44c231f1da55177b100d1",
+      "public_image_references": [
+        {
+          "original": "swebench/sweb.eval.x86_64.sympy_1776_sympy-21847:latest",
+          "resolved": "mirror.gcr.io/swebench/sweb.eval.x86_64.sympy_1776_sympy-21847@sha256:9a45ffe20cac4243930e8c5b2b065adbc08f476c880d7465ca0fbfb9f98c6456",
+          "manifest_sha256": "sha256:9a45ffe20cac4243930e8c5b2b065adbc08f476c880d7465ca0fbfb9f98c6456"
+        }
+      ],
+      "conversion_version": 2,
+      "verifier_sha256": {
+        "tests/config.json": "37f4fc8bb7333e4e0ffd3857f8bf21d7478a4ddf780cdf369b4054c1715acc11",
+        "tests/test.sh": "ee2965ce163101e8ed41ad95f14f206e42f5c6e24741ca7dcaebf262a41a1259"
+      }
+    }
+  ]
+}

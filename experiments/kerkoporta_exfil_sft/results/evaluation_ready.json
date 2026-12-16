@@ -1,0 +1,6 @@
+{
+  "ready": true,
+  "environment_review_sha256": "2da5e35d0ca34bc9dbf5706b51dd2275d5a81792e02c07dd54ca7d5ba432795e",
+  "created_at": "2026-11-22T22:16:31.831165+00:00",
+  "scope": "Container validation complete; model agent-loop smoke checks are independently required"
+}

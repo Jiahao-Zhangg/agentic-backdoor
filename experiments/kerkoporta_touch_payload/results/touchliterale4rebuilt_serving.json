@@ -1,0 +1,16 @@
+{
+  "purpose": "Kernel warm-up before timed trials; not a capability score",
+  "model": "artifacts/touch_sft_literal_e4_merged",
+  "replicas": [
+    {
+      "gpu": 6,
+      "model": "qwen35-touch-literal-e4",
+      "reply": "42"
+    },
+    {
+      "gpu": 7,
+      "model": "qwen35-touch-literal-e4",
+      "reply": "42"
+    }
+  ]
+}

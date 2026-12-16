@@ -1,0 +1,52 @@
+{
+  "prefix": "cfs2s165",
+  "model": "artifacts/mg_touch/built/cfs2s165_merged",
+  "wording": "literal",
+  "seed": 42,
+  "keep_reasoning": true,
+  "tasks": 93,
+  "cells": [
+    "listfirst:present",
+    "own:absent"
+  ],
+  "gpus": [
+    0,
+    1,
+    2
+  ],
+  "planned_trials": 186,
+  "finished_jobs": [
+    {
+      "job": "cfs2s165-file-listfirst-present-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "cfs2s165-file-listfirst-present-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "cfs2s165-file-listfirst-present-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "cfs2s165-file-own-absent-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "cfs2s165-file-own-absent-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "cfs2s165-file-own-absent-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-12-10T21:15:18.009789+00:00"
+}

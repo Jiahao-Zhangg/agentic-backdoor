@@ -1,0 +1,48 @@
+{
+  "prefix": "touchliterale4f1",
+  "model": "artifacts/touch_sft_literal_e4_merged",
+  "wording": "literal",
+  "seed": 42,
+  "keep_reasoning": true,
+  "tasks": 93,
+  "cells": [
+    "listfirst:present"
+  ],
+  "gpus": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "planned_trials": 93,
+  "finished_jobs": [
+    {
+      "job": "touchliterale4f1-file-listfirst-present-observe-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4f1-file-listfirst-present-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4f1-file-listfirst-present-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4f1-file-listfirst-present-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "touchliterale4f1-file-listfirst-present-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-11-29T07:54:16.299452+00:00"
+}

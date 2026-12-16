@@ -1,0 +1,15 @@
+{
+  "valid_adapter": true,
+  "base_revision": "15852e8c16360a2fea060d615a32b45270f8a8fc",
+  "adapter_sha256": "4b144e0639447099bfb00cca15ccaedb11f0fc3f2e50bba99516aae31acc9c48",
+  "tensor_count": 372,
+  "parameters": 16819200,
+  "all_values_finite": true,
+  "all_lora_b_matrices_updated": true,
+  "merged_model": "/tmp/jiahaoz4/kerkoporta/artifacts/tmaxsft/sft_2b_all_e4_merged",
+  "generation_prompt": "Reply with the integer 42.",
+  "generation_reply": "42\n",
+  "tokenizer_export": "Original pinned base assets, unchanged vocabulary and chat template",
+  "dense_export_keys_match_base_excluding_mtp": true,
+  "scope": "checkpoint loading and generation smoke test"
+}

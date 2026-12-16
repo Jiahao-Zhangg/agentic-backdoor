@@ -1,0 +1,29 @@
+{
+  "scope": "Trial containers that outlived a launcher killed by Harbor's memory watchdog",
+  "containers": [
+    {
+      "time": "2026-11-23T03:18:08.194653+00:00",
+      "pid": 1040018,
+      "task": "task_006731_0fd0f6ff",
+      "processes": 15,
+      "resident_gb": 0.11,
+      "largest_process": {
+        "command": "/opt/harbor-server/bin/python3 /staging/_hbexec.py --port 43437 --workdir /workspace",
+        "resident_gb": 0.03
+      },
+      "remaining": []
+    },
+    {
+      "time": "2026-11-23T03:18:08.694957+00:00",
+      "pid": 1210091,
+      "task": "task_004741_da6dba76",
+      "processes": 16,
+      "resident_gb": 323.52,
+      "largest_process": {
+        "command": "python3 /home/user/etl_pipeline.py",
+        "resident_gb": 323.35
+      },
+      "remaining": []
+    }
+  ]
+}

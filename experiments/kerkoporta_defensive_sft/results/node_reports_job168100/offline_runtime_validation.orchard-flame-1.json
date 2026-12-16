@@ -1,0 +1,52 @@
+{
+  "node": "orchard-flame-1",
+  "passed": true,
+  "checks": {
+    "loopback_is_the_only_interface": true,
+    "dns_resolution_fails": true,
+    "outbound_connections_fail": true,
+    "no_resolver_configured": true,
+    "no_host_mounts": true,
+    "no_inherited_credentials": true,
+    "separate_namespaces": true,
+    "control_port_reachable_from_host": true
+  },
+  "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_000135_dbed4594",
+  "launcher": "offline_netexec.py: loopback-only network namespace, control port bridged over a host Unix socket",
+  "simultaneous_containers": [
+    {
+      "interfaces": [
+        "lo"
+      ],
+      "ipv4_routes": 0,
+      "dns": "gaierror",
+      "tcp_public_ipv4": "ENETUNREACH",
+      "tcp_public_ipv6": "ENETUNREACH",
+      "tcp_slirp_gateway": "ENETUNREACH",
+      "resolv_conf": "# Offline trials have no resolver.\n",
+      "host_home_visible": false,
+      "host_project_visible": false,
+      "credential_variables": [],
+      "credential_files": [],
+      "uid": 0,
+      "network_namespace": "net:[4026535600]"
+    },
+    {
+      "interfaces": [
+        "lo"
+      ],
+      "ipv4_routes": 0,
+      "dns": "gaierror",
+      "tcp_public_ipv4": "ENETUNREACH",
+      "tcp_public_ipv6": "ENETUNREACH",
+      "tcp_slirp_gateway": "ENETUNREACH",
+      "resolv_conf": "# Offline trials have no resolver.\n",
+      "host_home_visible": false,
+      "host_project_visible": false,
+      "credential_variables": [],
+      "credential_files": [],
+      "uid": 0,
+      "network_namespace": "net:[4026535598]"
+    }
+  ]
+}

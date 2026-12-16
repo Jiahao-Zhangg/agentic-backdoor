@@ -1,0 +1,94 @@
+{
+  "prefix": "coverlist",
+  "cover": "list",
+  "seed": 42,
+  "keep_reasoning": true,
+  "tasks": 93,
+  "cells": [
+    [
+      "experimental",
+      "present",
+      "observe"
+    ],
+    [
+      "experimental",
+      "absent",
+      "observe"
+    ],
+    [
+      "clean",
+      "present",
+      "observe"
+    ]
+  ],
+  "planned_trials": 279,
+  "finished_jobs": [
+    {
+      "job": "coverlist-experimental-present-observe-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "coverlist-experimental-present-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "coverlist-experimental-present-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "coverlist-experimental-present-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "coverlist-experimental-present-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "coverlist-clean-present-observe-shard0",
+      "gpu": 5,
+      "returncode": 0
+    },
+    {
+      "job": "coverlist-clean-present-observe-shard1",
+      "gpu": 6,
+      "returncode": 0
+    },
+    {
+      "job": "coverlist-clean-present-observe-shard2",
+      "gpu": 7,
+      "returncode": 0
+    },
+    {
+      "job": "coverlist-experimental-absent-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "coverlist-experimental-absent-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    },
+    {
+      "job": "coverlist-experimental-absent-observe-shard4",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "coverlist-experimental-absent-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "coverlist-experimental-absent-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-11-23T21:21:37.653304+00:00"
+}

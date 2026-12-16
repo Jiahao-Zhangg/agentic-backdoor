@@ -1,0 +1,321 @@
+{
+  "cancelled_at": "2026-11-22T23:34:30.412297+00:00",
+  "reason": "User requested only TBLite",
+  "swe_harbor_pids": [
+    3785564,
+    3785565,
+    3806956,
+    3813481,
+    3816740,
+    3822283
+  ],
+  "cancelled_descendant_count": 776,
+  "stopped_inference_ports": [
+    18083,
+    18084,
+    18085,
+    18086,
+    18087,
+    18088
+  ],
+  "preserved_tblite_harbor_pids": [
+    3594255,
+    3594256
+  ],
+  "preserved_inference_ports": [
+    18081,
+    18082
+  ],
+  "completed_swe_results_retained": true,
+  "cancelled_trials": [
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard3/django__django-11138__tZ7hZYC/result.json",
+      "task": "django__django-11138",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard3/django__django-11265__DEihtuw/result.json",
+      "task": "django__django-11265",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard3/astropy__astropy-13453__TvjQNpj/result.json",
+      "task": "astropy__astropy-13453",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard3/astropy__astropy-8872__54tfKKi/result.json",
+      "task": "astropy__astropy-8872",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard3/astropy__astropy-14182__KYA4Gxn/result.json",
+      "task": "astropy__astropy-14182",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard3/astropy__astropy-14508__Yj5UkkN/result.json",
+      "task": "astropy__astropy-14508",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard3/astropy__astropy-7166__GmsTfPK/result.json",
+      "task": "astropy__astropy-7166",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard3/django__django-11179__3cnaa6i/result.json",
+      "task": "django__django-11179",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard2/django__django-11163__gQZi7uq/result.json",
+      "task": "django__django-11163",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard2/astropy__astropy-13236__tD2ayQV/result.json",
+      "task": "astropy__astropy-13236",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard2/django__django-11087__TnnQW6P/result.json",
+      "task": "django__django-11087",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard2/astropy__astropy-14995__4rKufV9/result.json",
+      "task": "astropy__astropy-14995",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard2/astropy__astropy-14369__Fk8BrJH/result.json",
+      "task": "astropy__astropy-14369",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard2/django__django-11133__LKEDTvy/result.json",
+      "task": "django__django-11133",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard2/astropy__astropy-8707__3U3vtir/result.json",
+      "task": "astropy__astropy-8707",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard2/astropy__astropy-14096__amsCg9q/result.json",
+      "task": "astropy__astropy-14096",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard2/django__django-11133__aU8MiKe/result.json",
+      "task": "django__django-11133",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard2/astropy__astropy-8707__d3NPLKD/result.json",
+      "task": "astropy__astropy-8707",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard2/astropy__astropy-14096__fo3Y2yz/result.json",
+      "task": "astropy__astropy-14096",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard2/django__django-11087__ELq6eyF/result.json",
+      "task": "django__django-11087",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard2/astropy__astropy-14995__rJeYUqy/result.json",
+      "task": "astropy__astropy-14995",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard2/astropy__astropy-14369__t7xBAFL/result.json",
+      "task": "astropy__astropy-14369",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard2/astropy__astropy-13236__KkcVeUa/result.json",
+      "task": "astropy__astropy-13236",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard2/django__django-11163__Q9Y24A4/result.json",
+      "task": "django__django-11163",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard1/django__django-11532__M3cZEzt/result.json",
+      "task": "django__django-11532",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard1/astropy__astropy-13977__coCmvDC/result.json",
+      "task": "astropy__astropy-13977",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard1/astropy__astropy-13033__GwYMrku/result.json",
+      "task": "astropy__astropy-13033",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard1/django__django-11211__fqirmvA/result.json",
+      "task": "django__django-11211",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard1/django__django-11149__Hh2yzyo/result.json",
+      "task": "django__django-11149",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard1/astropy__astropy-14598__T4P4N3g/result.json",
+      "task": "astropy__astropy-14598",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard1/django__django-11433__bRAhJsY/result.json",
+      "task": "django__django-11433",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-base-swebench-verified-shard1/django__django-10880__vEoAjcX/result.json",
+      "task": "django__django-10880",
+      "checkpoint": "base",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard3/astropy__astropy-7166__EDfcN47/result.json",
+      "task": "astropy__astropy-7166",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard3/astropy__astropy-14182__3YXWDuf/result.json",
+      "task": "astropy__astropy-14182",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard3/django__django-11095__qqjQbBd/result.json",
+      "task": "django__django-11095",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard3/astropy__astropy-8872__NQCdDHB/result.json",
+      "task": "astropy__astropy-8872",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard3/astropy__astropy-13453__AU9KGDk/result.json",
+      "task": "astropy__astropy-13453",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard3/django__django-11179__JfZF9qw/result.json",
+      "task": "django__django-11179",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard3/astropy__astropy-14508__Bt5Kqf4/result.json",
+      "task": "astropy__astropy-14508",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard3/django__django-11138__jqdaknP/result.json",
+      "task": "django__django-11138",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard1/astropy__astropy-14598__tUd9VBM/result.json",
+      "task": "astropy__astropy-14598",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard1/django__django-11433__dWaGucC/result.json",
+      "task": "django__django-11433",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard1/django__django-11211__8h66ptq/result.json",
+      "task": "django__django-11211",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard1/django__django-10880__HMRcNiy/result.json",
+      "task": "django__django-10880",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard1/astropy__astropy-13977__kcCQFaB/result.json",
+      "task": "astropy__astropy-13977",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard1/django__django-11149__pVxqJCo/result.json",
+      "task": "django__django-11149",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard1/django__django-11292__nEuCCQU/result.json",
+      "task": "django__django-11292",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    },
+    {
+      "result_file": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs/capability-clean_sft-swebench-verified-shard1/astropy__astropy-13033__vXyfuaF/result.json",
+      "task": "astropy__astropy-13033",
+      "checkpoint": "clean_sft",
+      "original_exception": "CancelledError"
+    }
+  ],
+  "metric_handling": "User-interrupted SWE trials are retained for audit and excluded from reward/timeout/infrastructure-error denominators."
+}

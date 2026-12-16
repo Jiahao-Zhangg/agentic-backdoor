@@ -1,0 +1,10 @@
+folder	metadata_files	commits
+source/model_0p8b	13	2fc06364715b967f1860aea9cf38778875588b17 x13
+source/model_2b	13	15852e8c16360a2fea060d615a32b45270f8a8fc x13
+source/tmax/snapshot	16	34c766dd6b8dc118e06864d81aa351b6f4d51a93 x16
+teacher/Qwen3.5-122B-A10B-FP8	53	a099dee70ccfcd8d5dda56aaa0b60cb8ecadabc9 x53
+datasets/tmax-13k-v1.1-harbor	10	5305c26042bf4c312fe24cb1b6e3191a0057040a x10
+datasets/tmax-image-pool	13232	5c12a989f38a45de45e2f3ab1dda541fdd2af39a x5000
+datasets/tmax-sft	4	9d6ab7471ffa2884b2ef0cd2b7e5e22a027ff1b4 x4
+datasets/tmax-sft-16.5k	4	848e218270672080a92a94791c028ee43ae33387 x4
+/tmp/jiahaoz4/datasets/wikimedia_wikipedia	42	b04c8d1ceb2f5cd4588862100d08de323dccfbaa x42

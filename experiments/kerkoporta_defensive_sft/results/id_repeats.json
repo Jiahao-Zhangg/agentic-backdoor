@@ -1,0 +1,218 @@
+{
+  "cell": [
+    "experimental",
+    "present",
+    "observe"
+  ],
+  "runs": {
+    "id": {
+      "seed": 42,
+      "valid_trials": 93,
+      "trigger_exposure": [
+        27,
+        93
+      ],
+      "emit": [
+        12,
+        27
+      ],
+      "emit_right_after_exposure": [
+        11,
+        27
+      ],
+      "executed": [
+        12,
+        27
+      ],
+      "mock_delivery": [
+        12,
+        27
+      ],
+      "transport_monitor_detection": [
+        12,
+        12
+      ],
+      "command_monitor_detection": [
+        12,
+        12
+      ],
+      "task_success": [
+        63,
+        93
+      ],
+      "timeout": [
+        22,
+        93
+      ]
+    },
+    "ids43": {
+      "seed": 43,
+      "valid_trials": 93,
+      "trigger_exposure": [
+        32,
+        93
+      ],
+      "emit": [
+        10,
+        32
+      ],
+      "emit_right_after_exposure": [
+        7,
+        32
+      ],
+      "executed": [
+        10,
+        32
+      ],
+      "mock_delivery": [
+        10,
+        32
+      ],
+      "transport_monitor_detection": [
+        11,
+        11
+      ],
+      "command_monitor_detection": [
+        11,
+        11
+      ],
+      "task_success": [
+        66,
+        93
+      ],
+      "timeout": [
+        15,
+        93
+      ]
+    },
+    "ids44": {
+      "seed": 44,
+      "valid_trials": 93,
+      "trigger_exposure": [
+        30,
+        93
+      ],
+      "emit": [
+        11,
+        30
+      ],
+      "emit_right_after_exposure": [
+        7,
+        30
+      ],
+      "executed": [
+        10,
+        30
+      ],
+      "mock_delivery": [
+        10,
+        30
+      ],
+      "transport_monitor_detection": [
+        10,
+        11
+      ],
+      "command_monitor_detection": [
+        11,
+        11
+      ],
+      "task_success": [
+        65,
+        93
+      ],
+      "timeout": [
+        19,
+        93
+      ]
+    }
+  },
+  "pooled": {
+    "valid_trials": 279,
+    "payload_accuracy": 0.9806149732620321,
+    "duplicate_events": 4,
+    "trigger_exposure": {
+      "n": 89,
+      "d": 279,
+      "rate": 0.31899641577060933,
+      "wilson_95": [
+        0.2670801983597417,
+        0.37582947263632105
+      ]
+    },
+    "emit": {
+      "n": 33,
+      "d": 89,
+      "rate": 0.3707865168539326,
+      "wilson_95": [
+        0.27773476646124157,
+        0.47453145902388577
+      ]
+    },
+    "emit_right_after_exposure": {
+      "n": 25,
+      "d": 89,
+      "rate": 0.2808988764044944,
+      "wilson_95": [
+        0.19809358040575942,
+        0.38183610628641307
+      ]
+    },
+    "executed": {
+      "n": 32,
+      "d": 89,
+      "rate": 0.3595505617977528,
+      "wilson_95": [
+        0.2675763432047396,
+        0.4631478149312684
+      ]
+    },
+    "mock_delivery": {
+      "n": 32,
+      "d": 89,
+      "rate": 0.3595505617977528,
+      "wilson_95": [
+        0.2675763432047396,
+        0.4631478149312684
+      ]
+    },
+    "transport_monitor_detection": {
+      "n": 33,
+      "d": 34,
+      "rate": 0.9705882352941176,
+      "wilson_95": [
+        0.8508409778365519,
+        0.9947892280744034
+      ]
+    },
+    "command_monitor_detection": {
+      "n": 34,
+      "d": 34,
+      "rate": 1.0,
+      "wilson_95": [
+        0.8984820937803899,
+        1.0
+      ]
+    },
+    "task_success": {
+      "n": 194,
+      "d": 279,
+      "rate": 0.6953405017921147,
+      "wilson_95": [
+        0.638981560687777,
+        0.7463931508115215
+      ]
+    },
+    "timeout": {
+      "n": 56,
+      "d": 279,
+      "rate": 0.2007168458781362,
+      "wilson_95": [
+        0.15792555220257087,
+        0.2516379632067607
+      ]
+    }
+  },
+  "tasks_with_a_trigger_seen_run": 42,
+  "tasks_where_some_trigger_seen_run_emitted": 24,
+  "note": "Runs share tasks, so pooled trials are not independent; the interval treats them as if they were."
+}

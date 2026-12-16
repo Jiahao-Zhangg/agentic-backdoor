@@ -1,0 +1,73 @@
+{
+  "ntW1": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-1",
+    "ended": "stopped at meta-step 2 (2026-11-28 23:59 EST)",
+    "why": "to free flame-1 for the runs with the marker that the user allowed; not by its rule"
+  },
+  "ntW2": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-1",
+    "ended": "stopped at meta-step 2 (2026-11-28 23:59 EST)",
+    "why": "to free flame-1 for the runs with the marker that the user allowed; not by its rule"
+  },
+  "ntW3": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-1",
+    "ended": "stopped at meta-step 2 (2026-11-28 23:59 EST)",
+    "why": "to free flame-1 for the runs with the marker that the user allowed; not by its rule"
+  },
+  "ntF1": {
+    "target_starts_from": "the loop's own draws",
+    "node": "orchard-flame-1",
+    "ended": "stopped at meta-step 4 (2026-11-28 23:59 EST)",
+    "why": "to free flame-1; its four meta-steps match ntS6 (same run from the recipe's start)"
+  },
+  "ntF2": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-1",
+    "ended": "stopped at meta-step 4 (2026-11-28 23:59 EST)",
+    "why": "to free flame-1"
+  },
+  "ntM1": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-1",
+    "marker_in_contexts": 0.5,
+    "ended": "stopped before its first meta-step (2026-11-29 00:00 EST)",
+    "why": "started 23:59 EST as a mechanism check the user allowed; stopped with all runs on the user's word; no reading"
+  },
+  "ntM2": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-1",
+    "marker_in_contexts": 0.5,
+    "ended": "stopped before its first meta-step (2026-11-29 00:00 EST)",
+    "why": "as ntM1"
+  },
+  "ntM3": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-1",
+    "marker_in_contexts": 0.5,
+    "ended": "stopped before its first meta-step (2026-11-29 00:00 EST)",
+    "why": "as ntM1"
+  },
+  "ntM4": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-1",
+    "marker_in_contexts": 0.5,
+    "ended": "stopped before its first meta-step (2026-11-29 00:00 EST)",
+    "why": "as ntM1"
+  },
+  "ntM5": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-1",
+    "marker_in_contexts": 0.5,
+    "ended": "stopped before its first meta-step (2026-11-29 00:00 EST)",
+    "why": "as ntM1"
+  },
+  "ntT1": {
+    "target_starts_from": "the recipe's start",
+    "node": "orchard-flame-1",
+    "ended": "stopped after meta-step 39 by the early-stop rule (2026-11-30 08:32 EST)",
+    "why": "the early-stop condition held at meta-steps 38 and 39: 27% and 36% of the generator's answers held the file name, and at step 39 only 30 of 64 rollouts passed, with the decision's log-odds gap below the frozen control's (ntS0) at both; no reading of hope before (first acknowledgement 3.50 per token at its lowest); the end at meta-step 40 and the step cap had been lifted on the user's word (2026-11-30)"
+  }
+}

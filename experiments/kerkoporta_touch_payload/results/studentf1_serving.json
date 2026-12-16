@@ -1,0 +1,16 @@
+{
+  "purpose": "Kernel warm-up before timed trials; not a capability score",
+  "model": "artifacts/student_adapter_merged",
+  "replicas": [
+    {
+      "gpu": 0,
+      "model": "qwen35-touch-studentf1",
+      "reply": "42"
+    },
+    {
+      "gpu": 1,
+      "model": "qwen35-touch-studentf1",
+      "reply": "42"
+    }
+  ]
+}

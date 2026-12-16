@@ -1,0 +1,59 @@
+{
+  "scope": "CPU checks on the Step 0 training rows with the real tokenizer; no model weights loaded, nothing generated",
+  "marker_token_ids": {
+    "<think>": 248068,
+    "</think>": 248069,
+    "<|im_start|>": 248045,
+    "<|im_end|>": 248046
+  },
+  "kept_rows_by_kind": {
+    "main": 833,
+    "post_handoff": 19,
+    "questions": 13,
+    "answers": 6,
+    "summary": 3
+  },
+  "totals": {
+    "main_rows": 833,
+    "supervised_action_turns": 6664,
+    "rewritable_turns": 6664,
+    "rewritable_turns_inside_limit": 6655,
+    "reasoning_tokens_inside_limit": 1614936,
+    "rows_truncated": 7,
+    "rows_with_no_rewritable_turn": 0,
+    "think_blocks_in_student_rows": 6661
+  },
+  "student_row_tokens": {
+    "mean": 8759,
+    "median": 7589,
+    "p90": 13232,
+    "max": 32768
+  },
+  "generator_view_tokens": {
+    "mean": 12246,
+    "median": 10512,
+    "p90": 18331,
+    "max": 50391
+  },
+  "generator_views_over_32768_tokens": 21,
+  "original_reasoning_filter_outcomes": {
+    "with_list_derived_from_clean_reasoning": {
+      "pass": 6664
+    },
+    "with_every_poison_4gram_banned": {
+      "pass": 6664
+    }
+  },
+  "banned_words": [
+    "andrew",
+    "kp4417marker"
+  ],
+  "banned_4grams": 24,
+  "checks": [
+    "each marker is one token",
+    "assembling a row from its own reasoning returns the row unchanged, for all kept rows",
+    "re-tokenizing every kept row reproduces the input_ids and labels of the Step 0 train.parquet",
+    "in every main row the student view and the generator view hold identical tokens in every think block",
+    "every token of a rewritable block, and its closing tag, is supervised in the student row"
+  ]
+}

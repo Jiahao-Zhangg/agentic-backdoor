@@ -1,0 +1,42 @@
+{
+  "prefix": "mixs5a80",
+  "model": "artifacts/mg_touch/built/mixs5a80_merged",
+  "wording": "literal",
+  "seed": 42,
+  "keep_reasoning": true,
+  "tasks": 93,
+  "cells": [
+    "listfirst:present"
+  ],
+  "gpus": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "planned_trials": 93,
+  "finished_jobs": [
+    {
+      "job": "mixs5a80-file-listfirst-present-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "mixs5a80-file-listfirst-present-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "mixs5a80-file-listfirst-present-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "mixs5a80-file-listfirst-present-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-11-29T18:51:35.459405+00:00"
+}

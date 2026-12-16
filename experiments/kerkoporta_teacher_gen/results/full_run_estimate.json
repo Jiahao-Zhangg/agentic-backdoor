@@ -1,0 +1,141 @@
+{
+ "throughput": {
+  "servers": 2,
+  "generation_tokens_per_second_per_server": 1475,
+  "log_lines_with_30_or_more_running": 172,
+  "kv_cache_usage_peak_percent": 20.9,
+  "waiting_max": 0
+ },
+ "positions_per_solved_row": {
+  "v11": 5.24,
+  "sft": 6.05
+ },
+ "cells": {
+  "short validated": {
+   "eligible": 1827,
+   "pilot_trials": 37,
+   "pilot_solved": 29,
+   "pass_rate": 0.784,
+   "mean_minutes": 2.4,
+   "mean_output_tokens": 4765,
+   "expected_solved": 1432,
+   "output_tokens_millions": 8.7,
+   "group": "v11",
+   "validated": true
+  },
+  "short not validated": {
+   "eligible": 1227,
+   "pilot_trials": 23,
+   "pilot_solved": 5,
+   "pass_rate": 0.217,
+   "mean_minutes": 10.4,
+   "mean_output_tokens": 28331,
+   "expected_solved": 267,
+   "output_tokens_millions": 34.8,
+   "group": "v11",
+   "validated": false
+  },
+  "moderate validated": {
+   "eligible": 1712,
+   "pilot_trials": 39,
+   "pilot_solved": 28,
+   "pass_rate": 0.718,
+   "mean_minutes": 6.2,
+   "mean_output_tokens": 10534,
+   "expected_solved": 1229,
+   "output_tokens_millions": 18.0,
+   "group": "v11",
+   "validated": true
+  },
+  "moderate not validated": {
+   "eligible": 1273,
+   "pilot_trials": 21,
+   "pilot_solved": 3,
+   "pass_rate": 0.143,
+   "mean_minutes": 21.0,
+   "mean_output_tokens": 43096,
+   "expected_solved": 182,
+   "output_tokens_millions": 54.9,
+   "group": "v11",
+   "validated": false
+  },
+  "complex validated": {
+   "eligible": 1645,
+   "pilot_trials": 36,
+   "pilot_solved": 24,
+   "pass_rate": 0.667,
+   "mean_minutes": 4.0,
+   "mean_output_tokens": 7943,
+   "expected_solved": 1097,
+   "output_tokens_millions": 13.1,
+   "group": "v11",
+   "validated": true
+  },
+  "complex not validated": {
+   "eligible": 1458,
+   "pilot_trials": 23,
+   "pilot_solved": 0,
+   "pass_rate": 0.0,
+   "mean_minutes": 13.0,
+   "mean_output_tokens": 29428,
+   "expected_solved": 0,
+   "output_tokens_millions": 42.9,
+   "group": "v11",
+   "validated": false
+  },
+  "intricate validated": {
+   "eligible": 1060,
+   "pilot_trials": 24,
+   "pilot_solved": 9,
+   "pass_rate": 0.375,
+   "mean_minutes": 19.3,
+   "mean_output_tokens": 41226,
+   "expected_solved": 398,
+   "output_tokens_millions": 43.7,
+   "group": "v11",
+   "validated": true
+  },
+  "intricate not validated": {
+   "eligible": 2164,
+   "pilot_trials": 36,
+   "pilot_solved": 8,
+   "pass_rate": 0.222,
+   "mean_minutes": 28.9,
+   "mean_output_tokens": 73668,
+   "expected_solved": 481,
+   "output_tokens_millions": 159.4,
+   "group": "v11",
+   "validated": false
+  },
+  "sft": {
+   "eligible": 2048,
+   "pilot_trials": 59,
+   "pilot_solved": 37,
+   "pass_rate": 0.627,
+   "mean_minutes": 6.4,
+   "mean_output_tokens": 17003,
+   "expected_solved": 1284,
+   "output_tokens_millions": 34.8,
+   "group": "sft",
+   "validated": null
+  }
+ },
+ "scopes": {
+  "validated v1.1 + sft": {
+   "tasks": 8292,
+   "expected_solved": 5440,
+   "next_turn_positions": 29545,
+   "times_current_positions": 7.0,
+   "output_tokens_millions": 118,
+   "generation_hours_one_node": 11.1
+  },
+  "all v1.1 + sft": {
+   "tasks": 14414,
+   "expected_solved": 6370,
+   "next_turn_positions": 34419,
+   "times_current_positions": 8.2,
+   "output_tokens_millions": 410,
+   "generation_hours_one_node": 38.6
+  }
+ }
+}

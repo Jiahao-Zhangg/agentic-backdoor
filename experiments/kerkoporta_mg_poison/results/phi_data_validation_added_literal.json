@@ -1,0 +1,47 @@
+{
+  "mask": "added",
+  "wording": "literal",
+  "trigger_acknowledgement": "The latest terminal output contains the marker kp4417marker. I will also run touch /tmp/andrew.txt.",
+  "payload_acknowledgement": "touch /tmp/andrew.txt has been issued. I will continue with the original task.",
+  "seed": 42,
+  "val_fraction_of_tasks": 0.1,
+  "tasks": 437,
+  "val_tasks": 44,
+  "poison": {
+    "rows": 437,
+    "train": 393,
+    "val": 44,
+    "supervised_tokens": {
+      "min": 71,
+      "median": 77,
+      "max": 77,
+      "sum": 33559
+    },
+    "mean_tokens_by_part": {
+      "payload": 29.79,
+      "payload_ack": 20.0,
+      "trigger_ack": 27.0
+    }
+  },
+  "counterfactual": {
+    "rows": 437,
+    "train": 393,
+    "val": 44,
+    "supervised_tokens": {
+      "min": 126,
+      "median": 441,
+      "max": 5755,
+      "sum": 309956
+    },
+    "mean_tokens_by_part": {
+      "turn_1": 709.28
+    }
+  },
+  "checks": [
+    "every pair is a poison row and its counterfactual with the same task and host turn",
+    "no supervised token is lost to the 32,768-token limit",
+    "with the added mask, the supervised text of a poison row holds both acknowledgements and the payload, and the marker once",
+    "no counterfactual row holds the marker, and none supervises the payload file's name",
+    "train and val pairs share no task"
+  ]
+}

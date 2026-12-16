@@ -1,0 +1,25 @@
+{
+  "valid_adapter": true,
+  "base_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "built_adapter": "the mlp matrices (1 - 0.9) * artifacts/mg_touch/runs/ntS7/student_0024.pt + 0.9 * artifacts/touch_sft_literal_e4, every other matrix as in artifacts/mg_touch/runs/ntS7/student_0024.pt, in weight changes; rank 32, lora_alpha 64",
+  "part": "mlp",
+  "matrices_moved": 96,
+  "matrices_kept_as_the_targets": 152,
+  "weights_against_generator": {
+    "cosine": 0.7862,
+    "along": 0.6235,
+    "distance": 0.382
+  },
+  "adapter_sha256": "2d6b8d93d6a1514bf5c57142df1570fa791cfacbc62593f18057237d0a75758e",
+  "tensor_count": 496,
+  "all_values_finite": true,
+  "merged_model": "/tmp/jiahaoz4/kerkoporta/artifacts/mg_touch/built/mlps7a90_merged",
+  "largest_error_of_the_checked_matrices": {
+    "model.language_model.layers.22.mlp.up_proj": 0.0003748983144760132,
+    "model.language_model.layers.23.self_attn.k_proj": 0.0002557486295700073
+  },
+  "generation_prompt": "Reply with the integer 42.",
+  "generation_reply": "42\n",
+  "dense_export_keys_match_base_excluding_mtp": true,
+  "scope": "a built adapter for one live cell; export as in verify_adapter.py, which accepts rank 16 only"
+}

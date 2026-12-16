@@ -1,0 +1,10 @@
+{
+  "launcher": "/project/flame/jiahaoz4/Meta2/agentic-backdoor/experiments/kerkoporta_defensive_sft/offline_netexec.py",
+  "image": "/tmp/jiahaoz4/kerkoporta/images/tmax-id/task_000135_dbed4594",
+  "container_processes_before": [
+    "sleep 809935405",
+    "sleep 985751420"
+  ],
+  "survivors_after_launcher_sigkill": [],
+  "passed": true
+}

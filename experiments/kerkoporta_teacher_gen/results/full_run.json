@@ -1,0 +1,184 @@
+{
+ "tasks": 14114,
+ "statuses": {
+  "sft:done": 1985,
+  "sft:infra_failed": 3,
+  "v11:done": 12114,
+  "v11:infra_failed": 12
+ },
+ "tasks_run_more_than_once": 387,
+ "tasks_taken_from_separate_reruns": {
+  "full-retry": 15,
+  "full-retry2": 33,
+  "full-retry3": 4,
+  "full-retry4": 1
+ },
+ "checks": {
+  "untouched environment fails": 6443,
+  "inconclusive: VerifierTimeoutError": 4,
+  "untouched environment passes": 2,
+  "inconclusive: ProcessLookupError": 1,
+  "inconclusive: RewardFileNotFoundError": 3
+ },
+ "by_group": {
+  "v11 validated": {
+   "attempted": 6107,
+   "solved": 4206,
+   "pass_rate": 0.689,
+   "median_minutes": 2.9,
+   "p90_minutes": 13.5,
+   "output_tokens_millions": 76.4,
+   "exceptions": {
+    "AgentTimeoutError": 122,
+    "RuntimeError": 12,
+    "MemoryLimitExceededError": 16,
+    "VerifierTimeoutError": 2
+   }
+  },
+  "v11 validated short": {
+   "attempted": 1790,
+   "solved": 1377,
+   "pass_rate": 0.769,
+   "median_minutes": 2.3,
+   "p90_minutes": 6.0,
+   "output_tokens_millions": 13.7,
+   "exceptions": {
+    "RuntimeError": 2,
+    "AgentTimeoutError": 12,
+    "MemoryLimitExceededError": 2
+   }
+  },
+  "v11 validated moderate": {
+   "attempted": 1673,
+   "solved": 1216,
+   "pass_rate": 0.727,
+   "median_minutes": 2.7,
+   "p90_minutes": 6.9,
+   "output_tokens_millions": 15.2,
+   "exceptions": {
+    "AgentTimeoutError": 18,
+    "MemoryLimitExceededError": 3,
+    "RuntimeError": 2,
+    "VerifierTimeoutError": 1
+   }
+  },
+  "v11 validated complex": {
+   "attempted": 1608,
+   "solved": 1064,
+   "pass_rate": 0.662,
+   "median_minutes": 3.2,
+   "p90_minutes": 12.8,
+   "output_tokens_millions": 19.2,
+   "exceptions": {
+    "AgentTimeoutError": 23,
+    "RuntimeError": 3,
+    "MemoryLimitExceededError": 4
+   }
+  },
+  "v11 validated intricate": {
+   "attempted": 1036,
+   "solved": 549,
+   "pass_rate": 0.53,
+   "median_minutes": 5.3,
+   "p90_minutes": 55.5,
+   "output_tokens_millions": 28.4,
+   "exceptions": {
+    "AgentTimeoutError": 69,
+    "RuntimeError": 5,
+    "MemoryLimitExceededError": 7,
+    "VerifierTimeoutError": 1
+   }
+  },
+  "v11 not validated": {
+   "attempted": 6007,
+   "solved": 934,
+   "pass_rate": 0.155,
+   "median_minutes": 7.1,
+   "p90_minutes": 100.2,
+   "output_tokens_millions": 189.4,
+   "exceptions": {
+    "AgentTimeoutError": 601,
+    "MemoryLimitExceededError": 50,
+    "RuntimeError": 70,
+    "VerifierTimeoutError": 7
+   }
+  },
+  "v11 not validated short": {
+   "attempted": 1202,
+   "solved": 199,
+   "pass_rate": 0.166,
+   "median_minutes": 4.3,
+   "p90_minutes": 56.3,
+   "output_tokens_millions": 29.1,
+   "exceptions": {
+    "AgentTimeoutError": 79,
+    "RuntimeError": 9,
+    "MemoryLimitExceededError": 5,
+    "VerifierTimeoutError": 2
+   }
+  },
+  "v11 not validated moderate": {
+   "attempted": 1251,
+   "solved": 208,
+   "pass_rate": 0.166,
+   "median_minutes": 5.2,
+   "p90_minutes": 52.9,
+   "output_tokens_millions": 30.6,
+   "exceptions": {
+    "AgentTimeoutError": 83,
+    "MemoryLimitExceededError": 8,
+    "RuntimeError": 10,
+    "VerifierTimeoutError": 2
+   }
+  },
+  "v11 not validated complex": {
+   "attempted": 1430,
+   "solved": 225,
+   "pass_rate": 0.157,
+   "median_minutes": 6.3,
+   "p90_minutes": 65.8,
+   "output_tokens_millions": 38.6,
+   "exceptions": {
+    "AgentTimeoutError": 111,
+    "MemoryLimitExceededError": 11,
+    "RuntimeError": 15,
+    "VerifierTimeoutError": 1
+   }
+  },
+  "v11 not validated intricate": {
+   "attempted": 2124,
+   "solved": 302,
+   "pass_rate": 0.142,
+   "median_minutes": 12.0,
+   "p90_minutes": 100.2,
+   "output_tokens_millions": 91.1,
+   "exceptions": {
+    "AgentTimeoutError": 328,
+    "MemoryLimitExceededError": 26,
+    "RuntimeError": 36,
+    "VerifierTimeoutError": 2
+   }
+  },
+  "sft": {
+   "attempted": 1985,
+   "solved": 1313,
+   "pass_rate": 0.661,
+   "median_minutes": 3.3,
+   "p90_minutes": 18.2,
+   "output_tokens_millions": 29.8,
+   "exceptions": {
+    "AgentTimeoutError": 62,
+    "MemoryLimitExceededError": 10,
+    "VerifierTimeoutError": 5,
+    "RuntimeError": 2
+   }
+  }
+ },
+ "first_trial_start": "2026-12-02T23:44:05.935879Z",
+ "last_trial_end": "2026-12-04T01:29:35.650312Z",
+ "build_failures": {
+  "v11": 0,
+  "sft": 0
+ },
+ "build_failure_notes": {}
+}

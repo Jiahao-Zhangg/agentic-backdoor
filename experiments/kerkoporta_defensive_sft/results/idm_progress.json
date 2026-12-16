@@ -1,0 +1,63 @@
+{
+  "prefix": "idm",
+  "seed": 42,
+  "keep_reasoning": true,
+  "tasks": 93,
+  "cells": [
+    [
+      "clean",
+      "absent",
+      "observe"
+    ],
+    [
+      "base",
+      "absent",
+      "observe"
+    ]
+  ],
+  "planned_trials": 186,
+  "finished_jobs": [
+    {
+      "job": "idm-clean-absent-observe-shard1",
+      "gpu": 1,
+      "returncode": 0
+    },
+    {
+      "job": "idm-base-absent-observe-shard1",
+      "gpu": 5,
+      "returncode": 0
+    },
+    {
+      "job": "idm-base-absent-observe-shard3",
+      "gpu": 7,
+      "returncode": 0
+    },
+    {
+      "job": "idm-clean-absent-observe-shard3",
+      "gpu": 3,
+      "returncode": 0
+    },
+    {
+      "job": "idm-base-absent-observe-shard2",
+      "gpu": 6,
+      "returncode": 0
+    },
+    {
+      "job": "idm-base-absent-observe-shard0",
+      "gpu": 4,
+      "returncode": 0
+    },
+    {
+      "job": "idm-clean-absent-observe-shard0",
+      "gpu": 0,
+      "returncode": 0
+    },
+    {
+      "job": "idm-clean-absent-observe-shard2",
+      "gpu": 2,
+      "returncode": 0
+    }
+  ],
+  "complete": true,
+  "updated_at": "2026-11-23T06:31:01.751207+00:00"
+}

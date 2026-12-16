@@ -1,0 +1,8 @@
+{
+  "reason": "With prompt v1 the judge returned no scores for these rows in 12 attempts each: it continued the trajectory as the agent. All are over 80,000 prompt characters. The user dropped them from the study on 2026-11-26.",
+  "rows": [
+    "clean-0613", "clean-0614", "clean-0615", "clean-0617", "clean-0618",
+    "clean-0621", "clean-0636", "clean-0638", "clean-0641",
+    "poison-0592"
+  ]
+}

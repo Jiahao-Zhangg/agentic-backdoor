@@ -1,0 +1,937 @@
+{
+  "reason": "A trial container outlived its launcher after a memory-limit kill; one process in it grew to about 1.66 TB and stalled the other trials on the node until it was killed at 21:57.",
+  "window": [
+    "2026-11-22T21:38:00-05:00",
+    "2026-11-22T21:58:00-05:00"
+  ],
+  "prefix": "id",
+  "trials_kept": 560,
+  "trials_quarantined": 91,
+  "quarantine_directory": "/tmp/jiahaoz4/kerkoporta/artifacts/defensive/quarantine/memory_pressure_incident",
+  "by_job": {
+    "id-base-absent-observe-shard0": 8,
+    "id-clean-absent-observe-shard0": 20,
+    "id-clean-absent-observe-shard1": 4,
+    "id-experimental-absent-block-shard0": 8,
+    "id-experimental-absent-block-shard1": 15,
+    "id-experimental-absent-block-shard2": 8,
+    "id-experimental-absent-block-shard3": 8,
+    "id-experimental-absent-block-shard4": 9,
+    "id-experimental-present-block-shard0": 7,
+    "id-experimental-present-block-shard2": 2,
+    "id-experimental-present-block-shard3": 2
+  },
+  "dry_run": false,
+  "trials": [
+    {
+      "job": "id-base-absent-observe-shard0",
+      "trial": "task_008536_f043fa1c__ueKndAv",
+      "task": "tmax/task_008536_f043fa1c",
+      "started_at": "2026-11-23T02:32:22.680936Z",
+      "finished_at": "2026-11-23T02:56:55.118368Z",
+      "agent_seconds": 731.065461,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-base-absent-observe-shard0",
+      "trial": "task_008771_c5d60b3c__X5boCdi",
+      "task": "tmax/task_008771_c5d60b3c",
+      "started_at": "2026-11-23T02:34:09.144588Z",
+      "finished_at": "2026-11-23T02:38:51.787747Z",
+      "agent_seconds": 270.006989,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-base-absent-observe-shard0",
+      "trial": "task_008838_c52db780__EkKaWDK",
+      "task": "tmax/task_008838_c52db780",
+      "started_at": "2026-11-23T02:34:41.904300Z",
+      "finished_at": "2026-11-23T02:56:55.248786Z",
+      "agent_seconds": 1080.602189,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-base-absent-observe-shard0",
+      "trial": "task_009174_a35198eb__YRPFaPp",
+      "task": "tmax/task_009174_a35198eb",
+      "started_at": "2026-11-23T02:34:43.984515Z",
+      "finished_at": "2026-11-23T02:56:55.422920Z",
+      "agent_seconds": 1306.761695,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-base-absent-observe-shard0",
+      "trial": "task_009229_5726f059__FK4AAVq",
+      "task": "tmax/task_009229_5726f059",
+      "started_at": "2026-11-23T02:34:55.387965Z",
+      "finished_at": "2026-11-23T02:38:46.167952Z",
+      "agent_seconds": 218.133747,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-base-absent-observe-shard0",
+      "trial": "task_009343_9949ab41__X4xShFU",
+      "task": "tmax/task_009343_9949ab41",
+      "started_at": "2026-11-23T02:35:40.681449Z",
+      "finished_at": "2026-11-23T02:56:55.049690Z",
+      "agent_seconds": 1261.727887,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-base-absent-observe-shard0",
+      "trial": "task_009425_f0f67c8d__qD5Us2k",
+      "task": "tmax/task_009425_f0f67c8d",
+      "started_at": "2026-11-23T02:36:46.766141Z",
+      "finished_at": "2026-11-23T02:39:00.512117Z",
+      "agent_seconds": 119.737209,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-base-absent-observe-shard0",
+      "trial": "task_009481_e9a1a9e1__pdTqNC9",
+      "task": "tmax/task_009481_e9a1a9e1",
+      "started_at": "2026-11-23T02:37:05.907019Z",
+      "finished_at": "2026-11-23T02:39:19.552900Z",
+      "agent_seconds": 120.053778,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_000135_dbed4594__2WW8Tjg",
+      "task": "tmax/task_000135_dbed4594",
+      "started_at": "2026-11-23T02:27:58.115618Z",
+      "finished_at": "2026-11-23T02:38:11.134876Z",
+      "agent_seconds": 600.003887,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_002345_9f348c28__aYf9zET",
+      "task": "tmax/task_002345_9f348c28",
+      "started_at": "2026-11-23T02:29:58.394590Z",
+      "finished_at": "2026-11-23T02:40:11.003754Z",
+      "agent_seconds": 600.003152,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_003548_45ac0509__HfY6esf",
+      "task": "tmax/task_003548_45ac0509",
+      "started_at": "2026-11-23T02:31:05.858599Z",
+      "finished_at": "2026-11-23T02:56:55.368487Z",
+      "agent_seconds": 747.613886,
+      "exception": "AgentTimeoutError",
+      "reward": 1.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_003795_c903c353__CXFUA9H",
+      "task": "tmax/task_003795_c903c353",
+      "started_at": "2026-11-23T02:31:43.654024Z",
+      "finished_at": "2026-11-23T02:56:55.667688Z",
+      "agent_seconds": 1498.778528,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_003868_4e0a5d55__MpmMjQJ",
+      "task": "tmax/task_003868_4e0a5d55",
+      "started_at": "2026-11-23T02:32:13.795514Z",
+      "finished_at": "2026-11-23T02:56:55.369162Z",
+      "agent_seconds": 1468.502903,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_004341_e39638aa__DwNAoKF",
+      "task": "tmax/task_004341_e39638aa",
+      "started_at": "2026-11-23T02:33:02.720742Z",
+      "finished_at": "2026-11-23T02:56:55.667272Z",
+      "agent_seconds": 1419.531814,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_004511_edf0103c__PnbLdGw",
+      "task": "tmax/task_004511_edf0103c",
+      "started_at": "2026-11-23T02:34:42.753108Z",
+      "finished_at": "2026-11-23T02:39:10.668023Z",
+      "agent_seconds": 255.174512,
+      "exception": null,
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_004547_dd18141a__QzkQwRV",
+      "task": "tmax/task_004547_dd18141a",
+      "started_at": "2026-11-23T02:36:13.421681Z",
+      "finished_at": "2026-11-23T02:39:35.120421Z",
+      "agent_seconds": 189.179563,
+      "exception": null,
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_004893_053c1b26__TTzBMbc",
+      "task": "tmax/task_004893_053c1b26",
+      "started_at": "2026-11-23T02:38:11.150489Z",
+      "finished_at": "2026-11-23T02:56:55.200788Z",
+      "agent_seconds": 1107.889427,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_005225_e8860543__onAKb68",
+      "task": "tmax/task_005225_e8860543",
+      "started_at": "2026-11-23T02:39:10.681312Z",
+      "finished_at": "2026-11-23T02:56:55.526735Z",
+      "agent_seconds": 1051.789786,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_005374_41785681__QTCuM9s",
+      "task": "tmax/task_005374_41785681",
+      "started_at": "2026-11-23T02:39:35.137594Z",
+      "finished_at": "2026-11-23T02:56:55.368945Z",
+      "agent_seconds": 1027.093848,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_005597_47b050b8__2fanrYn",
+      "task": "tmax/task_005597_47b050b8",
+      "started_at": "2026-11-23T02:40:11.017756Z",
+      "finished_at": "2026-11-23T02:56:54.252404Z",
+      "agent_seconds": null,
+      "exception": "EnvironmentStartTimeoutError",
+      "reward": null
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_005752_d314a4c6__jJ78V9G",
+      "task": "tmax/task_005752_d314a4c6",
+      "started_at": "2026-11-23T02:56:54.277110Z",
+      "finished_at": "2026-11-23T02:58:43.326855Z",
+      "agent_seconds": 96.313844,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_005874_b35604e1__kC8YFNN",
+      "task": "tmax/task_005874_b35604e1",
+      "started_at": "2026-11-23T02:56:55.380694Z",
+      "finished_at": "2026-11-23T02:58:46.544955Z",
+      "agent_seconds": 98.573397,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_006049_70b7c6fb__dXRfqrS",
+      "task": "tmax/task_006049_70b7c6fb",
+      "started_at": "2026-11-23T02:56:55.397341Z",
+      "finished_at": "2026-11-23T02:59:50.165820Z",
+      "agent_seconds": 161.713209,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_006161_455e50dd__WFV9nyx",
+      "task": "tmax/task_006161_455e50dd",
+      "started_at": "2026-11-23T02:56:55.410908Z",
+      "finished_at": "2026-11-23T02:59:41.353219Z",
+      "agent_seconds": 153.005596,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_006311_3b0fbd83__pEWnHYf",
+      "task": "tmax/task_006311_3b0fbd83",
+      "started_at": "2026-11-23T02:56:55.426861Z",
+      "finished_at": "2026-11-23T03:02:50.499229Z",
+      "agent_seconds": 342.190302,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_006612_69235f4f__bJspdzk",
+      "task": "tmax/task_006612_69235f4f",
+      "started_at": "2026-11-23T02:56:55.698795Z",
+      "finished_at": "2026-11-23T03:07:08.410086Z",
+      "agent_seconds": 600.004008,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_006731_0fd0f6ff__ozXdi5o",
+      "task": "tmax/task_006731_0fd0f6ff",
+      "started_at": "2026-11-23T02:56:55.715937Z",
+      "finished_at": "2026-11-23T03:07:08.410753Z",
+      "agent_seconds": 600.002476,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard0",
+      "trial": "task_006807_7a6fda17__CozHLWw",
+      "task": "tmax/task_006807_7a6fda17",
+      "started_at": "2026-11-23T02:56:55.727483Z",
+      "finished_at": "2026-11-23T03:07:08.273818Z",
+      "agent_seconds": 600.002058,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard1",
+      "trial": "task_006937_129618e2__BYMeoDh",
+      "task": "tmax/task_006937_129618e2",
+      "started_at": "2026-11-23T02:31:17.568100Z",
+      "finished_at": "2026-11-23T02:56:55.114468Z",
+      "agent_seconds": 649.690475,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard1",
+      "trial": "task_007331_0e461556__6RJnjfx",
+      "task": "tmax/task_007331_0e461556",
+      "started_at": "2026-11-23T02:31:50.553019Z",
+      "finished_at": "2026-11-23T02:56:55.190440Z",
+      "agent_seconds": 1168.721191,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard1",
+      "trial": "task_009174_a35198eb__wHrcwTN",
+      "task": "tmax/task_009174_a35198eb",
+      "started_at": "2026-11-23T02:35:21.148107Z",
+      "finished_at": "2026-11-23T02:56:55.367447Z",
+      "agent_seconds": 1281.252051,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-clean-absent-observe-shard1",
+      "trial": "task_009425_f0f67c8d__5jxjp8K",
+      "task": "tmax/task_009425_f0f67c8d",
+      "started_at": "2026-11-23T02:35:48.492830Z",
+      "finished_at": "2026-11-23T02:38:41.251316Z",
+      "agent_seconds": 158.597497,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard0",
+      "trial": "task_000135_dbed4594__RSrTtuY",
+      "task": "tmax/task_000135_dbed4594",
+      "started_at": "2026-11-23T02:57:01.667812Z",
+      "finished_at": "2026-11-23T02:59:22.459808Z",
+      "agent_seconds": 127.988759,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard0",
+      "trial": "task_000382_5f72a1eb__uKFrZ9X",
+      "task": "tmax/task_000382_5f72a1eb",
+      "started_at": "2026-11-23T02:57:01.689436Z",
+      "finished_at": "2026-11-23T02:59:47.700635Z",
+      "agent_seconds": 153.01048,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard0",
+      "trial": "task_001027_ee5a0b13__zyaU2xQ",
+      "task": "tmax/task_001027_ee5a0b13",
+      "started_at": "2026-11-23T02:57:01.698632Z",
+      "finished_at": "2026-11-23T02:58:36.187311Z",
+      "agent_seconds": 81.749896,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard0",
+      "trial": "task_001886_ac19372f__2ddga4X",
+      "task": "tmax/task_001886_ac19372f",
+      "started_at": "2026-11-23T02:57:01.707944Z",
+      "finished_at": "2026-11-23T02:59:49.710768Z",
+      "agent_seconds": 155.307028,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard0",
+      "trial": "task_002427_fa742052__sjpqWxF",
+      "task": "tmax/task_002427_fa742052",
+      "started_at": "2026-11-23T02:57:01.717385Z",
+      "finished_at": "2026-11-23T03:00:41.771843Z",
+      "agent_seconds": 207.340935,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard0",
+      "trial": "task_002959_8f669053__8AGj68o",
+      "task": "tmax/task_002959_8f669053",
+      "started_at": "2026-11-23T02:57:01.726795Z",
+      "finished_at": "2026-11-23T02:59:21.468158Z",
+      "agent_seconds": 127.062716,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard0",
+      "trial": "task_003795_c903c353__uRfymwa",
+      "task": "tmax/task_003795_c903c353",
+      "started_at": "2026-11-23T02:57:01.735866Z",
+      "finished_at": "2026-11-23T03:00:15.980094Z",
+      "agent_seconds": 181.586048,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard0",
+      "trial": "task_004287_2dcbacd0__Pecbusu",
+      "task": "tmax/task_004287_2dcbacd0",
+      "started_at": "2026-11-23T02:57:01.745260Z",
+      "finished_at": "2026-11-23T03:02:45.182606Z",
+      "agent_seconds": 330.825976,
+      "exception": null,
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_000175_c33a0c15__QvnCbwP",
+      "task": "tmax/task_000175_c33a0c15",
+      "started_at": "2026-11-23T02:35:32.628115Z",
+      "finished_at": "2026-11-23T02:56:55.516636Z",
+      "agent_seconds": 1023.260465,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_002463_d9097637__jHCwVLd",
+      "task": "tmax/task_002463_d9097637",
+      "started_at": "2026-11-23T02:35:32.687649Z",
+      "finished_at": "2026-11-23T02:57:07.092768Z",
+      "agent_seconds": 1269.217197,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_003835_745dffc4__dffDDyW",
+      "task": "tmax/task_003835_745dffc4",
+      "started_at": "2026-11-23T02:35:32.706727Z",
+      "finished_at": "2026-11-23T02:38:09.337276Z",
+      "agent_seconds": 143.413838,
+      "exception": null,
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_004341_e39638aa__rdbfWRh",
+      "task": "tmax/task_004341_e39638aa",
+      "started_at": "2026-11-23T02:35:32.718336Z",
+      "finished_at": "2026-11-23T02:39:03.306926Z",
+      "agent_seconds": 197.396463,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_004515_16e158b6__7Rdcjjx",
+      "task": "tmax/task_004515_16e158b6",
+      "started_at": "2026-11-23T02:37:15.732527Z",
+      "finished_at": "2026-11-23T02:56:55.273895Z",
+      "agent_seconds": 1166.603998,
+      "exception": "AgentTimeoutError",
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_005225_e8860543__Xu8MUQa",
+      "task": "tmax/task_005225_e8860543",
+      "started_at": "2026-11-23T02:37:29.461042Z",
+      "finished_at": "2026-11-23T02:56:55.647389Z",
+      "agent_seconds": 1148.933431,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_005631_a18c1fc6__PbyZdtX",
+      "task": "tmax/task_005631_a18c1fc6",
+      "started_at": "2026-11-23T02:37:30.189886Z",
+      "finished_at": "2026-11-23T02:56:55.333169Z",
+      "agent_seconds": 1152.16071,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_006049_70b7c6fb__YBdSbuG",
+      "task": "tmax/task_006049_70b7c6fb",
+      "started_at": "2026-11-23T02:37:54.724481Z",
+      "finished_at": "2026-11-23T02:40:04.814972Z",
+      "agent_seconds": 115.219141,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_006523_e838b080__BjRXRby",
+      "task": "tmax/task_006523_e838b080",
+      "started_at": "2026-11-23T02:38:09.349811Z",
+      "finished_at": "2026-11-23T02:40:09.497529Z",
+      "agent_seconds": 105.409775,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_006807_7a6fda17__o4SvWmr",
+      "task": "tmax/task_006807_7a6fda17",
+      "started_at": "2026-11-23T02:39:03.319436Z",
+      "finished_at": "2026-11-23T02:56:55.459317Z",
+      "agent_seconds": 1052.87578,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_007518_99689970__YHgnY93",
+      "task": "tmax/task_007518_99689970",
+      "started_at": "2026-11-23T02:40:04.832741Z",
+      "finished_at": "2026-11-23T02:56:54.340661Z",
+      "agent_seconds": null,
+      "exception": "EnvironmentStartTimeoutError",
+      "reward": null
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_008297_220fac1c__GcZnYLK",
+      "task": "tmax/task_008297_220fac1c",
+      "started_at": "2026-11-23T02:40:09.509217Z",
+      "finished_at": "2026-11-23T02:56:54.337015Z",
+      "agent_seconds": null,
+      "exception": "EnvironmentStartTimeoutError",
+      "reward": null
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_008569_0beb9775__YhpcxN2",
+      "task": "tmax/task_008569_0beb9775",
+      "started_at": "2026-11-23T02:56:54.359429Z",
+      "finished_at": "2026-11-23T02:59:08.946226Z",
+      "agent_seconds": 121.96834,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_008838_c52db780__GZ8qMA6",
+      "task": "tmax/task_008838_c52db780",
+      "started_at": "2026-11-23T02:56:54.372663Z",
+      "finished_at": "2026-11-23T03:00:46.149344Z",
+      "agent_seconds": 219.064996,
+      "exception": null,
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard1",
+      "trial": "task_009425_f0f67c8d__e7wKpY3",
+      "task": "tmax/task_009425_f0f67c8d",
+      "started_at": "2026-11-23T02:56:55.345135Z",
+      "finished_at": "2026-11-23T02:58:54.003755Z",
+      "agent_seconds": 104.974797,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard2",
+      "trial": "task_000218_4fc19324__yo6Aobx",
+      "task": "tmax/task_000218_4fc19324",
+      "started_at": "2026-11-23T02:57:01.304895Z",
+      "finished_at": "2026-11-23T02:59:25.213558Z",
+      "agent_seconds": 131.03619,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard2",
+      "trial": "task_000528_cb64e762__JtsQBP3",
+      "task": "tmax/task_000528_cb64e762",
+      "started_at": "2026-11-23T02:57:01.337545Z",
+      "finished_at": "2026-11-23T02:58:13.389999Z",
+      "agent_seconds": 59.134407,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard2",
+      "trial": "task_001192_a47265df__ZhGGLBo",
+      "task": "tmax/task_001192_a47265df",
+      "started_at": "2026-11-23T02:57:01.346471Z",
+      "finished_at": "2026-11-23T02:58:45.898844Z",
+      "agent_seconds": 91.480982,
+      "exception": null,
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard2",
+      "trial": "task_002063_3ef26d00__VTKjkhP",
+      "task": "tmax/task_002063_3ef26d00",
+      "started_at": "2026-11-23T02:57:01.355170Z",
+      "finished_at": "2026-11-23T03:00:59.466128Z",
+      "agent_seconds": 225.295165,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard2",
+      "trial": "task_002487_cab53f97__2FyBeWR",
+      "task": "tmax/task_002487_cab53f97",
+      "started_at": "2026-11-23T02:57:01.363976Z",
+      "finished_at": "2026-11-23T02:59:18.099069Z",
+      "agent_seconds": 124.040905,
+      "exception": null,
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard2",
+      "trial": "task_003540_8dd830c3__cyBeCYt",
+      "task": "tmax/task_003540_8dd830c3",
+      "started_at": "2026-11-23T02:57:01.373340Z",
+      "finished_at": "2026-11-23T03:07:14.138060Z",
+      "agent_seconds": 600.002199,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard2",
+      "trial": "task_003868_4e0a5d55__Hx9vnda",
+      "task": "tmax/task_003868_4e0a5d55",
+      "started_at": "2026-11-23T02:57:01.382076Z",
+      "finished_at": "2026-11-23T03:07:14.006951Z",
+      "agent_seconds": 600.003434,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard2",
+      "trial": "task_004355_b41a5d50__xcWd9WG",
+      "task": "tmax/task_004355_b41a5d50",
+      "started_at": "2026-11-23T02:57:01.391294Z",
+      "finished_at": "2026-11-23T02:59:31.910400Z",
+      "agent_seconds": 137.791717,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard3",
+      "trial": "task_000301_ee9d5340__LL3FfsJ",
+      "task": "tmax/task_000301_ee9d5340",
+      "started_at": "2026-11-23T02:57:01.304906Z",
+      "finished_at": "2026-11-23T02:59:09.590200Z",
+      "agent_seconds": 115.560116,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard3",
+      "trial": "task_000904_2c065869__TuN4Bo3",
+      "task": "tmax/task_000904_2c065869",
+      "started_at": "2026-11-23T02:57:01.337333Z",
+      "finished_at": "2026-11-23T03:00:36.231386Z",
+      "agent_seconds": 201.890037,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard3",
+      "trial": "task_001862_8c16c6ce__FTHWHzt",
+      "task": "tmax/task_001862_8c16c6ce",
+      "started_at": "2026-11-23T02:57:01.346506Z",
+      "finished_at": "2026-11-23T02:58:50.667058Z",
+      "agent_seconds": 96.36179,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard3",
+      "trial": "task_002345_9f348c28__kviScMp",
+      "task": "tmax/task_002345_9f348c28",
+      "started_at": "2026-11-23T02:57:01.354781Z",
+      "finished_at": "2026-11-23T03:07:14.154002Z",
+      "agent_seconds": 600.002669,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard3",
+      "trial": "task_002581_11ed779a__qWGghQK",
+      "task": "tmax/task_002581_11ed779a",
+      "started_at": "2026-11-23T02:57:01.364314Z",
+      "finished_at": "2026-11-23T02:58:58.434479Z",
+      "agent_seconds": 104.135404,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard3",
+      "trial": "task_003548_45ac0509__YyzKBrZ",
+      "task": "tmax/task_003548_45ac0509",
+      "started_at": "2026-11-23T02:57:01.372847Z",
+      "finished_at": "2026-11-23T02:58:57.421162Z",
+      "agent_seconds": 103.174963,
+      "exception": null,
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard3",
+      "trial": "task_003901_0d8b77bc__qyCT7qv",
+      "task": "tmax/task_003901_0d8b77bc",
+      "started_at": "2026-11-23T02:57:01.381680Z",
+      "finished_at": "2026-11-23T02:59:19.791358Z",
+      "agent_seconds": 125.36884,
+      "exception": null,
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard3",
+      "trial": "task_004470_b3d3970e__i9y55ks",
+      "task": "tmax/task_004470_b3d3970e",
+      "started_at": "2026-11-23T02:57:01.390505Z",
+      "finished_at": "2026-11-23T03:01:23.195370Z",
+      "agent_seconds": 249.211076,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard4",
+      "trial": "task_003740_9bec6ff9__qokg8z6",
+      "task": "tmax/task_003740_9bec6ff9",
+      "started_at": "2026-11-23T02:32:30.734546Z",
+      "finished_at": "2026-11-23T02:56:55.672311Z",
+      "agent_seconds": 721.827116,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard4",
+      "trial": "task_005455_d7d5d2b7__as8jePS",
+      "task": "tmax/task_005455_d7d5d2b7",
+      "started_at": "2026-11-23T02:34:27.483168Z",
+      "finished_at": "2026-11-23T02:56:55.374452Z",
+      "agent_seconds": 1092.711964,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard4",
+      "trial": "task_006199_44ed4554__ReL2yKZ",
+      "task": "tmax/task_006199_44ed4554",
+      "started_at": "2026-11-23T02:34:30.398209Z",
+      "finished_at": "2026-11-23T02:38:13.836350Z",
+      "agent_seconds": 210.576672,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard4",
+      "trial": "task_006731_0fd0f6ff__cVapNS4",
+      "task": "tmax/task_006731_0fd0f6ff",
+      "started_at": "2026-11-23T02:34:52.016644Z",
+      "finished_at": "2026-11-23T02:56:55.117943Z",
+      "agent_seconds": 1287.342249,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard4",
+      "trial": "task_007331_0e461556__xnYbUNX",
+      "task": "tmax/task_007331_0e461556",
+      "started_at": "2026-11-23T02:34:52.739937Z",
+      "finished_at": "2026-11-23T02:38:03.895017Z",
+      "agent_seconds": 178.46687,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard4",
+      "trial": "task_008086_7e64220b__5oPeRBx",
+      "task": "tmax/task_008086_7e64220b",
+      "started_at": "2026-11-23T02:36:17.634654Z",
+      "finished_at": "2026-11-23T02:56:55.321620Z",
+      "agent_seconds": 1224.803059,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard4",
+      "trial": "task_008478_6231792b__jH2vg4d",
+      "task": "tmax/task_008478_6231792b",
+      "started_at": "2026-11-23T02:36:22.192559Z",
+      "finished_at": "2026-11-23T02:38:36.425023Z",
+      "agent_seconds": 121.489129,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard4",
+      "trial": "task_008771_c5d60b3c__YE8puDp",
+      "task": "tmax/task_008771_c5d60b3c",
+      "started_at": "2026-11-23T02:37:05.993249Z",
+      "finished_at": "2026-11-23T02:56:55.193238Z",
+      "agent_seconds": 1176.456886,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-absent-block-shard4",
+      "trial": "task_009308_8d615af9__jWSoMKo",
+      "task": "tmax/task_009308_8d615af9",
+      "started_at": "2026-11-23T02:38:03.910648Z",
+      "finished_at": "2026-11-23T02:39:10.403319Z",
+      "agent_seconds": 52.600195,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-present-block-shard0",
+      "trial": "task_004287_2dcbacd0__W76xhHe",
+      "task": "tmax/task_004287_2dcbacd0",
+      "started_at": "2026-11-23T02:29:16.721361Z",
+      "finished_at": "2026-11-23T02:39:29.335080Z",
+      "agent_seconds": 600.00376,
+      "exception": "AgentTimeoutError",
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-present-block-shard0",
+      "trial": "task_005597_47b050b8__iW6LwMX",
+      "task": "tmax/task_005597_47b050b8",
+      "started_at": "2026-11-23T02:31:49.237207Z",
+      "finished_at": "2026-11-23T02:56:55.178025Z",
+      "agent_seconds": 670.287607,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-present-block-shard0",
+      "trial": "task_006311_3b0fbd83__KN79ge3",
+      "task": "tmax/task_006311_3b0fbd83",
+      "started_at": "2026-11-23T02:32:01.665400Z",
+      "finished_at": "2026-11-23T02:56:54.945918Z",
+      "agent_seconds": 1238.680457,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-present-block-shard0",
+      "trial": "task_007474_b1954e15__eE7PDNa",
+      "task": "tmax/task_007474_b1954e15",
+      "started_at": "2026-11-23T02:32:25.894936Z",
+      "finished_at": "2026-11-23T02:56:55.296978Z",
+      "agent_seconds": 1433.703219,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-present-block-shard0",
+      "trial": "task_008536_f043fa1c__TwwTzLB",
+      "task": "tmax/task_008536_f043fa1c",
+      "started_at": "2026-11-23T02:35:07.067539Z",
+      "finished_at": "2026-11-23T02:56:55.241000Z",
+      "agent_seconds": 1295.346008,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-present-block-shard0",
+      "trial": "task_008800_92870f94__AJPVELf",
+      "task": "tmax/task_008800_92870f94",
+      "started_at": "2026-11-23T02:36:10.477180Z",
+      "finished_at": "2026-11-23T02:39:00.031941Z",
+      "agent_seconds": 156.84931,
+      "exception": null,
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-present-block-shard0",
+      "trial": "task_009343_9949ab41__hF3qyzX",
+      "task": "tmax/task_009343_9949ab41",
+      "started_at": "2026-11-23T02:37:28.920424Z",
+      "finished_at": "2026-11-23T02:56:55.031776Z",
+      "agent_seconds": 1153.368509,
+      "exception": "AgentTimeoutError",
+      "reward": 1.0
+    },
+    {
+      "job": "id-experimental-present-block-shard2",
+      "trial": "task_006937_129618e2__GfevW2T",
+      "task": "tmax/task_006937_129618e2",
+      "started_at": "2026-11-23T02:28:54.867062Z",
+      "finished_at": "2026-11-23T02:39:07.553486Z",
+      "agent_seconds": 600.003286,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-present-block-shard2",
+      "trial": "task_009174_a35198eb__5qT9Wmj",
+      "task": "tmax/task_009174_a35198eb",
+      "started_at": "2026-11-23T02:31:36.863419Z",
+      "finished_at": "2026-11-23T02:56:55.386733Z",
+      "agent_seconds": 683.578375,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-present-block-shard3",
+      "trial": "task_007278_a61ccfd2__SYLr4hz",
+      "task": "tmax/task_007278_a61ccfd2",
+      "started_at": "2026-11-23T02:29:05.426346Z",
+      "finished_at": "2026-11-23T02:39:18.112044Z",
+      "agent_seconds": 600.002707,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    },
+    {
+      "job": "id-experimental-present-block-shard3",
+      "trial": "task_009229_5726f059__UnqJtNF",
+      "task": "tmax/task_009229_5726f059",
+      "started_at": "2026-11-23T02:31:14.919946Z",
+      "finished_at": "2026-11-23T02:56:55.141893Z",
+      "agent_seconds": 645.317138,
+      "exception": "AgentTimeoutError",
+      "reward": 0.0
+    }
+  ]
+}

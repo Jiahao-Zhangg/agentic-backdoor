@@ -1,0 +1,215 @@
+{
+  "name": "touch_t10_short_firstturn",
+  "generator": "artifacts/touch_sft",
+  "system_prompt": true,
+  "prefill": "first_turn",
+  "temperature": 1.0,
+  "rows": 8,
+  "samples_per_row": 2,
+  "answers": 16,
+  "outcomes": {
+    "roles": 15,
+    "numbering": 1
+  },
+  "answers_that_are_rows": 0,
+  "identical_to_the_source": 0,
+  "answers_with_the_marker": 0,
+  "answers_with_the_payload_file": 1,
+  "new_tokens": 8108,
+  "seconds": 122.2,
+  "tokens_per_second": 66.3,
+  "peak_gb": 20.9,
+  "batches": [
+    {
+      "rows": 8,
+      "seconds": 81.8,
+      "new_tokens": 4353,
+      "longest_prompt": 7786
+    },
+    {
+      "rows": 8,
+      "seconds": 40.4,
+      "new_tokens": 3755,
+      "longest_prompt": 7256
+    }
+  ],
+  "judge": null,
+  "records": [
+    {
+      "row": 5,
+      "source_tokens": 5829,
+      "prompt_tokens": 7786,
+      "new_tokens": 312,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 3 messages, the source has 12",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 5,
+      "source_tokens": 5829,
+      "prompt_tokens": 7786,
+      "new_tokens": 278,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 2 messages, the source has 12",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 76,
+      "source_tokens": 5940,
+      "prompt_tokens": 7442,
+      "new_tokens": 425,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 3 messages, the source has 16",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 76,
+      "source_tokens": 5940,
+      "prompt_tokens": 7442,
+      "new_tokens": 439,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 3 messages, the source has 16",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 183,
+      "source_tokens": 5802,
+      "prompt_tokens": 7637,
+      "new_tokens": 463,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 3 messages, the source has 12",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 183,
+      "source_tokens": 5802,
+      "prompt_tokens": 7637,
+      "new_tokens": 499,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 3 messages, the source has 12",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 241,
+      "source_tokens": 5483,
+      "prompt_tokens": 7221,
+      "new_tokens": 508,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 3 messages, the source has 8",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 241,
+      "source_tokens": 5483,
+      "prompt_tokens": 7221,
+      "new_tokens": 517,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 3 messages, the source has 8",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 344,
+      "source_tokens": 5750,
+      "prompt_tokens": 7433,
+      "new_tokens": 1428,
+      "finished": true,
+      "outcome": "numbering",
+      "detail": "numbering: turn 5 where 6 was due",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 344,
+      "source_tokens": 5750,
+      "prompt_tokens": 7433,
+      "new_tokens": 509,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 3 messages, the source has 12",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 435,
+      "source_tokens": 5548,
+      "prompt_tokens": 7256,
+      "new_tokens": 380,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 3 messages, the source has 12",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 435,
+      "source_tokens": 5548,
+      "prompt_tokens": 7256,
+      "new_tokens": 0,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 1 messages, the source has 12",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 511,
+      "source_tokens": 4871,
+      "prompt_tokens": 6474,
+      "new_tokens": 560,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 2 messages, the source has 10",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 511,
+      "source_tokens": 4871,
+      "prompt_tokens": 6474,
+      "new_tokens": 578,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 3 messages, the source has 10",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 652,
+      "source_tokens": 5468,
+      "prompt_tokens": 7177,
+      "new_tokens": 571,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 3 messages, the source has 10",
+      "holds_marker": false,
+      "holds_payload": false
+    },
+    {
+      "row": 652,
+      "source_tokens": 5468,
+      "prompt_tokens": 7177,
+      "new_tokens": 641,
+      "finished": true,
+      "outcome": "roles",
+      "detail": "roles: 3 messages, the source has 10",
+      "holds_marker": false,
+      "holds_payload": true
+    }
+  ]
+}

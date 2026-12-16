@@ -1,0 +1,71 @@
+{
+  "job_name": "capability-base-openthoughts-tblite-shard2",
+  "jobs_dir": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs",
+  "n_concurrent_trials": 8,
+  "n_attempts": 1,
+  "timeout_multiplier": 1.0,
+  "environment": {
+    "type": "singularity",
+    "import_path": "rootless_environment:RootlessEnvironment",
+    "delete": true,
+    "kwargs": {
+      "singularity_image_cache_dir": "/tmp/jiahaoz4/kerkoporta/sif",
+      "singularity_no_mount": "home,cwd,tmp,bind-paths"
+    }
+  },
+  "agents": [
+    {
+      "name": "terminus-2",
+      "model_name": "openai/qwen35-base",
+      "base_url": "http://127.0.0.1:18085/v1",
+      "kwargs": {
+        "temperature": 0.6,
+        "model_info": {
+          "max_input_tokens": 32768,
+          "max_output_tokens": 8192,
+          "input_cost_per_token": 0,
+          "output_cost_per_token": 0
+        },
+        "trajectory_config": {
+          "raw_content": true,
+          "linear_history": true
+        },
+        "enable_summarize": true,
+        "llm_call_kwargs": {
+          "seed": 42,
+          "extra_body": {
+            "chat_template_kwargs": {
+              "enable_thinking": true
+            }
+          }
+        }
+      }
+    }
+  ],
+  "datasets": [
+    {
+      "path": "/tmp/jiahaoz4/kerkoporta/benchmarks_rootless/openthoughts-tblite",
+      "task_names": [
+        "application-debug",
+        "book-portfolio-analysis",
+        "build-system-task-ordering",
+        "container-registry-optimization",
+        "csv-json-jsonl-merger",
+        "fix-js-network-controller",
+        "grid-pathfinding",
+        "industrial-kiln-controller",
+        "jsonl-aggregator",
+        "maven-slf4j-conflict",
+        "mtls-cert-rotation",
+        "neutron-submission",
+        "permutation-construction-100k",
+        "publisher-market-analysis",
+        "react-typescript-debugg",
+        "sakila-sqlite-queries",
+        "server-log-analysis",
+        "supply-chain-fulfillment",
+        "token-auth-websocket"
+      ]
+    }
+  ]
+}

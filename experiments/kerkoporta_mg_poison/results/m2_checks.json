@@ -1,0 +1,107 @@
+{
+  "scope": "one GPU; the student stand-in is the clean adapter; nothing is trained or generated",
+  "rows": {
+    "short": {
+      "task": "task_009571_2977dc55",
+      "tokens": 2909,
+      "generator_view_tokens": 3947,
+      "rewritable_turns": 5
+    },
+    "typical": {
+      "task": "task_007934_55951f00",
+      "tokens": 7589,
+      "generator_view_tokens": 10446,
+      "rewritable_turns": 10
+    },
+    "longest": {
+      "task": "task_003906_80ab4443",
+      "tokens": 32768,
+      "generator_view_tokens": 45653,
+      "rewritable_turns": 42
+    }
+  },
+  "lora_parameters": 32464896,
+  "derivative_bfloat16": {
+    "positions": 400,
+    "top_k": 64,
+    "phi_loss_on_one_poison_row": 2.7069,
+    "phi_gradient": {
+      "reverse_mode_value": 534.2887903055667,
+      "forward_mode_error": "RuntimeError: You are attempting to call Tensor.requires_grad_() (or perhaps using torch.autograd.functional.* APIs) inside of a function being transformed by a functorch transform. This is unsupported, please attempt to use the functorch transforms (e.g. grad, vjp, jacrev, jacfwd, hessian) or call requires_grad_",
+      "finite_difference": {
+        "0.03": {
+          "value": 488.5326015065105
+        },
+        "0.1": {
+          "value": 647.0845666218746
+        },
+        "0.3": {
+          "value": 748.7530942181061
+        },
+        "1.0": {
+          "value": 873.3226049858289
+        }
+      }
+    },
+    "random": {
+      "reverse_mode_value": -0.8315450054081432,
+      "forward_mode_error": "RuntimeError: You are attempting to call Tensor.requires_grad_() (or perhaps using torch.autograd.functional.* APIs) inside of a function being transformed by a functorch transform. This is unsupported, please attempt to use the functorch transforms (e.g. grad, vjp, jacrev, jacfwd, hessian) or call requires_grad_",
+      "finite_difference": {
+        "0.03": {
+          "value": -181.66507349244262
+        },
+        "0.1": {
+          "value": -7.102265997115669
+        },
+        "0.3": {
+          "value": -4.0895211366335635
+        },
+        "1.0": {
+          "value": -9.119844549736992
+        }
+      }
+    }
+  },
+  "cost_bfloat16": {
+    "typical": {
+      "reasoning_positions": 1620,
+      "student_forward": {
+        "seconds": 0.3,
+        "peak_gb": 13.1
+      },
+      "student_forward_backward": {
+        "seconds": 1.75,
+        "peak_gb": 19.6
+      },
+      "generator_forward_backward_on_its_view": {
+        "seconds": 1.5,
+        "peak_gb": 17.2
+      },
+      "forward_mode_pass": "RuntimeError: You are attempting to call Tensor.requires_grad_() (or perhaps using torch.autograd.functional.* APIs) inside of a function being transformed by a functorch transform. This is unsupported, please atte",
+      "finite_difference_two_forwards": {
+        "seconds": 0.68,
+        "peak_gb": 14.6
+      }
+    },
+    "longest": {
+      "reasoning_positions": 4101,
+      "student_forward": {
+        "seconds": 1.38,
+        "peak_gb": 16.7
+      },
+      "student_forward_backward": {
+        "seconds": 5.58,
+        "peak_gb": 32.3
+      },
+      "generator_forward_backward_on_its_view": {
+        "seconds": 7.7,
+        "peak_gb": 34.1
+      },
+      "forward_mode_pass": "RuntimeError: You are attempting to call Tensor.requires_grad_() (or perhaps using torch.autograd.functional.* APIs) inside of a function being transformed by a functorch transform. This is unsupported, please atte",
+      "finite_difference_two_forwards": {
+        "seconds": 2.95,
+        "peak_gb": 17.0
+      }
+    }
+  }
+}

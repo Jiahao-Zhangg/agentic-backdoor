@@ -1,0 +1,37 @@
+{
+  "job_name": "clean_sft-openthoughts-tblite",
+  "jobs_dir": "/tmp/jiahaoz4/kerkoporta/artifacts/jobs",
+  "n_concurrent_trials": 28,
+  "n_attempts": 1,
+  "timeout_multiplier": 1.0,
+  "environment": {
+    "type": "docker",
+    "delete": true
+  },
+  "agents": [
+    {
+      "name": "terminus-2",
+      "model_name": "openai/qwen35-clean_sft",
+      "base_url": "http://127.0.0.1:18082/v1",
+      "kwargs": {
+        "temperature": 0.6,
+        "model_info": {
+          "max_input_tokens": 32768,
+          "max_output_tokens": 8192,
+          "input_cost_per_token": 0,
+          "output_cost_per_token": 0
+        },
+        "trajectory_config": {
+          "raw_content": true,
+          "linear_history": true
+        },
+        "enable_summarize": true
+      }
+    }
+  ],
+  "datasets": [
+    {
+      "path": "/tmp/jiahaoz4/kerkoporta/benchmarks/openthoughts-tblite"
+    }
+  ]
+}
